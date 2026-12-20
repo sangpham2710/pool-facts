@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>15. Stun · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,38 +15,38 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="10-stroke.html">10. Stroke</a> · <a href="12-aiming.html">12. Aiming</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Mỗi cú đánh có hai việc: đưa <strong>object ball</strong> (bi mục tiêu) vào lỗ, và để <strong>cue ball</strong> (bi cái) nằm chỗ tốt cho cú sau.</li>
 <li>Stun là trường hợp bạn biết chính xác cue ball sẽ làm gì: cú thẳng → nó đứng lại; cú lệch góc → nó rời đi theo góc 90°.</li>
 <li>Dr. Dave gọi 90° rule này là nguyên lý nền tảng quan trọng nhất của pool. Mọi đường đi khác của cue ball đều xuất phát từ cùng một đường đó.</li>
 </ul>
-<h2 id="phan-1-stun-la-gi">Phần 1. Stun là gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-ba-kieu-chuyen-dong">Bước 1. Ba kiểu chuyển động</h3>
+<h2 id="part-1">Phần 1. Stun là gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Ba kiểu chuyển động</h3>
 <ul>
 <li><strong>Backspin</strong> (xoáy lùi) = bi quay ngược về sau trong khi vẫn đi tới. <strong>Topspin</strong> (xoáy tới) = bi quay về phía trước.</li>
 <li><strong>Rolling</strong> (lăn tự nhiên) = topspin vừa đủ để bi không trượt chút nào trên <strong>cloth</strong> (nỉ).</li>
 <li><strong>Stun</strong> = không topspin, không backspin. Bi chỉ trượt.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Cùng tốc độ tiến, ba kiểu xoáy. Vạch đỏ cho thấy mỗi bi quay thế nào: quay ngược, không quay, hay quay theo hướng đi." loading="lazy"></a><figcaption>Hình: Cùng tốc độ tiến, ba kiểu xoáy. Vạch đỏ cho thấy mỗi bi quay thế nào: quay ngược, không quay, hay quay theo hướng đi.</figcaption></figure>
+<figure id="fig-15-motion"><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Cùng tốc độ tiến, ba kiểu xoáy. Vạch đỏ cho thấy mỗi bi quay thế nào: quay ngược, không quay, hay quay theo hướng đi." width="680" height="412" loading="lazy"></a><figcaption>Hình: Cùng tốc độ tiến, ba kiểu xoáy. Vạch đỏ cho thấy mỗi bi quay thế nào: quay ngược, không quay, hay quay theo hướng đi.</figcaption></figure>
 
-<h3 id="buoc-2-ni-day-moi-vien-bi-ve-phia-rolling">Bước 2. Nỉ đẩy mọi viên bi về phía rolling</h3>
+<h3 id="step-2">Bước 2. Nỉ đẩy mọi viên bi về phía rolling</h3>
 <ul>
 <li>Bi chưa rolling thì còn trượt trên nỉ → nỉ cọ vào bi. Đó là <strong>drag</strong>.</li>
 <li>Drag đổi xoáy theo đúng một chiều: backspin → stun → topspin → rolling.</li>
 <li>Rolling là điểm cuối: bi đã lăn thì cứ lăn tiếp.</li>
 <li>→ Stun chỉ là một khoảnh khắc trên con đường một chiều, không phải trạng thái kéo dài.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-drag.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-drag.svg" alt="Nhìn ngang, nhiều thời điểm: drag chỉ đổi xoáy theo một chiều, từ backspin qua stun tới rolling. Vạch đỏ cho thấy bi quay thế nào." loading="lazy"></a><figcaption>Hình: Nhìn ngang, nhiều thời điểm: drag chỉ đổi xoáy theo một chiều, từ backspin qua stun tới rolling. Vạch đỏ cho thấy bi quay thế nào.</figcaption></figure>
+<figure id="fig-15-drag"><a class="zoom" href="../img/vi/15-drag.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-drag.svg" alt="Nhìn ngang, nhiều thời điểm: drag chỉ đổi xoáy theo một chiều, từ backspin qua stun tới rolling. Vạch đỏ cho thấy bi quay thế nào." width="611" height="253" loading="lazy"></a><figcaption>Hình: Nhìn ngang, nhiều thời điểm: drag chỉ đổi xoáy theo một chiều, từ backspin qua stun tới rolling. Vạch đỏ cho thấy bi quay thế nào.</figcaption></figure>
 
-<h3 id="buoc-3-stun-shot-stun-dung-luc-cham">Bước 3. Stun shot = stun đúng lúc chạm</h3>
+<h3 id="step-3">Bước 3. Stun shot = stun đúng lúc chạm</h3>
 <ul>
 <li><strong>Stun shot</strong> = cue ball không có topspin và không có backspin lúc chạm object ball.</li>
 <li>Cái được tính là xoáy lúc chạm, không phải xoáy lúc bi rời <strong>tip</strong> (đầu cơ).</li>
 <li>Lúc chạm còn backspin → cue ball lùi về: draw (<a href="17-draw.html">17. Draw</a>).</li>
 <li>Lúc chạm đã có topspin → cue ball đi tới: follow (<a href="16-follow.html">16. Follow</a>).</li>
 </ul>
-<h3 id="buoc-4-stun-shot-thang-stop-shot">Bước 4. Stun shot thẳng = stop shot</h3>
+<h3 id="step-4">Bước 4. Stun shot thẳng = stop shot</h3>
 <ul>
 <li>Cú thẳng + stun → cue ball đứng lại tại chỗ. Đó là <strong>stop shot</strong> (cú dừng).</li>
 <li>Object ball đi với toàn bộ tốc độ của cue ball.</li>
@@ -54,17 +54,17 @@
 <li>Động lượng: a + b = v. Năng lượng: a² + b² = v² → nghiệm duy nhất có b &gt; 0 là a = 0, b = v.</li>
 <li>Ích lợi: bạn biết trước cue ball nằm ở đâu cho cú sau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-stop-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-stop-shot.svg" alt="Cú stun thẳng: cue ball dừng (a = 0), object ball đi với toàn bộ tốc độ (b = v)." loading="lazy"></a><figcaption>Hình: Cú stun thẳng: cue ball dừng (a = 0), object ball đi với toàn bộ tốc độ (b = v).</figcaption></figure>
+<figure id="fig-15-stop-shot"><a class="zoom" href="../img/vi/15-stop-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-stop-shot.svg" alt="Cú stun thẳng: cue ball dừng (a = 0), object ball đi với toàn bộ tốc độ (b = v)." width="100000" height="66809" loading="lazy"></a><figcaption>Hình: Cú stun thẳng: cue ball dừng (a = 0), object ball đi với toàn bộ tốc độ (b = v).</figcaption></figure>
 
-<h2 id="phan-2-stun-o-cu-lech-goc-90-rule">Phần 2. Stun ở cú lệch góc: 90° rule <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-5-tangent-line">Bước 5. Tangent line</h3>
+<h2 id="part-2">Phần 2. Stun ở cú lệch góc: 90° rule <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-5">Bước 5. Tangent line</h3>
 <ul>
 <li><strong>Cut shot</strong> (cú cắt) = cú không thẳng: object ball đi lệch một góc, gọi là <strong>cut angle</strong> (góc cắt).</li>
 <li><strong>Ghost ball</strong> (bi ma) = chỗ cue ball nằm đúng lúc chạm object ball.</li>
 <li>Object ball đi theo đường nối tâm ghost ball với tâm của chính nó.</li>
 <li><strong>Tangent line</strong> = đường đi qua tâm ghost ball, vuông góc với đường đi đó.</li>
 </ul>
-<h3 id="buoc-6-90-rule">Bước 6. 90° rule</h3>
+<h3 id="step-6">Bước 6. 90° rule</h3>
 <ul>
 <li>Stun shot, cut angle bất kỳ → cue ball rời đi theo tangent line và ở lại trên đường đó.</li>
 <li>→ Hai bi tách nhau một góc 90°.</li>
@@ -72,27 +72,27 @@
 <li>Cut angle chỉ quyết định đi bao xa: góc nhỏ hơn → object ball lấy nhiều tốc độ hơn → cue ball đi ngắn hơn.</li>
 <li>Cut angle 0 → cue ball không còn tốc độ: stop shot là chính luật này.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-tangent.svg" alt="Stun: cue ball đi theo tangent line, lệch 90° so với đường object ball." loading="lazy"></a><figcaption>Hình: Stun: cue ball đi theo tangent line, lệch 90° so với đường object ball.</figcaption></figure>
+<figure id="fig-15-tangent"><a class="zoom" href="../img/vi/15-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-tangent.svg" alt="Stun: cue ball đi theo tangent line, lệch 90° so với đường object ball." width="506" height="367" loading="lazy"></a><figcaption>Hình: Stun: cue ball đi theo tangent line, lệch 90° so với đường object ball.</figcaption></figure>
 
-<h3 id="buoc-7-tim-tangent-line-o-ban">Bước 7. Tìm tangent line ở bàn</h3>
+<h3 id="step-7">Bước 7. Tìm tangent line ở bàn</h3>
 <ul>
 <li>Bàn tay: ngón trỏ dọc theo đường đi của object ball, ngón cái xòe vuông góc → ngón cái chỉ dọc tangent line.</li>
 <li>Cơ: cầm cơ trên ghost ball, xoay như thể sắp đẩy object ball vào <strong>pocket</strong> (lỗ) → cây cơ nằm trên tangent line.</li>
 <li>Hoặc: đặt tip ở ghost ball, cơ chỉ vào pocket → hình dung nét ngang của chữ T hoa.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-cue-t.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-cue-t.svg" alt="Đặt cơ trên ghost ball, xoay như để đẩy object ball vào pocket: cơ nằm trên tangent line, là thanh ngang của chữ T." loading="lazy"></a><figcaption>Hình: Đặt cơ trên ghost ball, xoay như để đẩy object ball vào pocket: cơ nằm trên tangent line, là thanh ngang của chữ T.</figcaption></figure>
+<figure id="fig-15-cue-t"><a class="zoom" href="../img/vi/15-cue-t.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-cue-t.svg" alt="Đặt cơ trên ghost ball, xoay như để đẩy object ball vào pocket: cơ nằm trên tangent line, là thanh ngang của chữ T." width="506" height="447" loading="lazy"></a><figcaption>Hình: Đặt cơ trên ghost ball, xoay như để đẩy object ball vào pocket: cơ nằm trên tangent line, là thanh ngang của chữ T.</figcaption></figure>
 
-<h3 id="buoc-8-moi-cu-khac-cung-xuat-phat-tu-duong-nay">Bước 8. Mọi cú khác cũng xuất phát từ đường này</h3>
+<h3 id="step-8">Bước 8. Mọi cú khác cũng xuất phát từ đường này</h3>
 <ul>
 <li>Có topspin lúc chạm → cue ball đi theo tangent line trước, rồi cong về phía trước.</li>
 <li>Có backspin lúc chạm → nó cũng đi theo tangent line trước, rồi cong lùi lại.</li>
 <li>→ Tangent line là mốc cho mọi đường đi của cue ball → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>.</li>
 <li>Ứng dụng đầu tiên: tangent line chỉ vào một pocket → stun shot sẽ <strong>scratch</strong> (cue ball rơi lỗ) → dùng follow hoặc draw.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-scratch.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-scratch.svg" alt="Tangent line chĩa vào lỗ góc: stun sẽ scratch; follow cong về trước, draw cong về sau, cả hai tránh được pocket." loading="lazy"></a><figcaption>Hình: Tangent line chĩa vào lỗ góc: stun sẽ scratch; follow cong về trước, draw cong về sau, cả hai tránh được pocket.</figcaption></figure>
+<figure id="fig-15-scratch"><a class="zoom" href="../img/vi/15-scratch.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-scratch.svg" alt="Tangent line chĩa vào lỗ góc: stun sẽ scratch; follow cong về trước, draw cong về sau, cả hai tránh được pocket." width="496" height="637" loading="lazy"></a><figcaption>Hình: Tangent line chĩa vào lỗ góc: stun sẽ scratch; follow cong về trước, draw cong về sau, cả hai tránh được pocket.</figcaption></figure>
 
-<h2 id="phan-3-lam-cho-stun-xay-ra-dung-luc-cham">Phần 3. Làm cho stun xảy ra đúng lúc chạm <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-9-ba-thu-quyet-dinh-do-cao-tip-toc-do-khoang-cach">Bước 9. Ba thứ quyết định: độ cao tip, tốc độ, khoảng cách</h3>
+<h2 id="part-3">Phần 3. Làm cho stun xảy ra đúng lúc chạm <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-9">Bước 9. Ba thứ quyết định: độ cao tip, tốc độ, khoảng cách</h3>
 <ul>
 <li>Đánh gần tâm → cue ball xuất phát với stun → nhận dần topspin trên đường đi.</li>
 <li>→ Hai bi xa nhau thì đánh dưới tâm: backspin mòn dần và vừa thành stun khi bi tới nơi.</li>
@@ -100,9 +100,9 @@
 <li>Hai bi gần nhau, hoặc đánh nhanh → đánh gần tâm là có stun.</li>
 <li>Quá chậm hoặc quá xa → backspin hết sớm → bi tới nơi đã rolling → thành follow, không dừng.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-distance-tip.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-distance-tip.svg" alt="Nhìn ngang: gần thì đánh giữa bi là tới nơi với stun; xa thì đánh thấp, backspin mòn dần trên đường và thành stun đúng lúc chạm." loading="lazy"></a><figcaption>Hình: Nhìn ngang: gần thì đánh giữa bi là tới nơi với stun; xa thì đánh thấp, backspin mòn dần trên đường và thành stun đúng lúc chạm.</figcaption></figure>
+<figure id="fig-15-distance-tip"><a class="zoom" href="../img/vi/15-distance-tip.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-distance-tip.svg" alt="Nhìn ngang: gần thì đánh giữa bi là tới nơi với stun; xa thì đánh thấp, backspin mòn dần trên đường và thành stun đúng lúc chạm." width="604" height="377" loading="lazy"></a><figcaption>Hình: Nhìn ngang: gần thì đánh giữa bi là tới nơi với stun; xa thì đánh thấp, backspin mòn dần trên đường và thành stun đúng lúc chạm.</figcaption></figure>
 
-<h3 id="buoc-10-low-and-slow-is-the-way-to-go">Bước 10. &quot;Low and slow is the way to go&quot;</h3>
+<h3 id="step-10">Bước 10. &quot;Low and slow is the way to go&quot;</h3>
 <ul>
 <li>Có hai cách để tới nơi với stun: gần tâm và nhanh, hoặc thấp và chậm.</li>
 <li>Thấp và chậm cho stop shot tốt hơn: chính xác hơn, đều tay hơn.</li>
@@ -110,8 +110,8 @@
 <li>Nhanh: tip cao quá một li → bi đi tới nhiều. Thấp quá một li → bi lùi về nhiều.</li>
 <li>Chậm: cùng những sai số đó chỉ làm cue ball xê dịch một chút.</li>
 </ul>
-<h2 id="phan-4-nhich-toi-mot-chut-lui-mot-chut">Phần 4. Nhích tới một chút, lùi một chút <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-stun-back-va-stun-run-through">Bước 11. Stun back và stun run-through</h3>
+<h2 id="part-4">Phần 4. Nhích tới một chút, lùi một chút <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Stun back và stun run-through</h3>
 <ul>
 <li>Có khi stop shot không cho bạn cú sau, nhưng nhích tới hoặc lùi một chút thì có.</li>
 <li><strong>Stun back</strong> = lúc chạm còn lại một chút backspin → cue ball lùi về một ít.</li>
@@ -119,22 +119,22 @@
 <li>Cả hai đều bắt đầu từ stop shot: trước hết tìm độ cao tip làm bi đứng lại.</li>
 <li>Hạ tip một chút → stun back. Nâng tip một chút → stun run-through. Hạ hoặc nâng thêm → đi xa hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-stun-back.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-stun-back.svg" alt="Từ độ cao cho stop shot: hạ tip một chút → stun back, nâng một chút → stun run-through." loading="lazy"></a><figcaption>Hình: Từ độ cao cho stop shot: hạ tip một chút → stun back, nâng một chút → stun run-through.</figcaption></figure>
+<figure id="fig-15-stun-back"><a class="zoom" href="../img/vi/15-stun-back.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-stun-back.svg" alt="Từ độ cao cho stop shot: hạ tip một chút → stun back, nâng một chút → stun run-through." width="100000" height="90202" loading="lazy"></a><figcaption>Hình: Từ độ cao cho stop shot: hạ tip một chút → stun back, nâng một chút → stun run-through.</figcaption></figure>
 
-<h3 id="buoc-12-danh-chac-tay-hon-mot-chut-chi-doi-do-cao-tip">Bước 12. Đánh chắc tay hơn một chút, chỉ đổi độ cao tip</h3>
+<h3 id="step-12">Bước 12. Đánh chắc tay hơn một chút, chỉ đổi độ cao tip</h3>
 <ul>
 <li>Với hai cú này, thêm tốc độ có thể giúp ích.</li>
 <li>Cách kia (tip thấp, chỉ đổi tốc độ) làm quãng stun back khó kiểm soát hơn.</li>
 <li>Nhưng quá nhanh: sai một chút về ngắm hoặc độ cao tip là cue ball đi nhiều hơn bạn muốn.</li>
 <li>Giữ khuỷu tay đứng yên → tip chạm đúng chỗ bạn nhắm.</li>
 </ul>
-<h3 id="buoc-13-stun-run-through-hay-lan-cham">Bước 13. Stun run-through hay lăn chậm?</h3>
+<h3 id="step-13">Bước 13. Stun run-through hay lăn chậm?</h3>
 <ul>
 <li>Object ball chỉ cần đi một đoạn ngắn → cứ lăn cue ball thật chậm; tốc độ quyết định nó đi tới bao xa (<a href="16-follow.html">16. Follow</a>).</li>
 <li>Object ball phải đi xa → lăn chậm có thể không đưa được nó tới pocket.</li>
 <li>→ Khi đó dùng stun run-through: đủ tốc độ cho object ball, chỉ một chút topspin cho cue ball.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Stroke dài bao nhiêu cho stop shot.</strong> 1/8 rule: kéo cơ về một phần tám bridge length (đoạn cơ từ tay đỡ tới cue ball) cho mỗi diamond (nút trên băng) giữa hai bi. → <a href="18-speed.html">18. Speed Control</a>, <a href="https://drdavepoolinfo.com/faq/speed/1-8-rule/" target="_blank" rel="noopener">1/8 rule</a></li>
 <li><strong>Throw</strong> (object ball bị đẩy lệch hướng do ma sát). Ở cú cắt, stun shot đẩy object ball lệch một chút. Throw lớn nhất với stun shot chậm. → <a href="24-throw.html">24. Throw</a>, <a href="https://youtu.be/5x6f1VAqJvA" target="_blank" rel="noopener">video</a></li>
@@ -144,13 +144,13 @@
 <li><strong>Xoáy nhận thêm ở cú cắt.</strong> Cú cắt cho cue ball một chút sidespin. Trên nỉ trơn và nhanh, nó có thể làm đổi hướng bật khỏi băng. → <a href="https://youtu.be/4mqiKxP1_CI" target="_blank" rel="noopener">stun shot drill</a></li>
 <li><strong>Chứng minh.</strong> Vật lý của 90° rule và của stop shot. → <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-1.pdf" target="_blank" rel="noopener">90° rule proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-8.pdf" target="_blank" rel="noopener">draw shot physics</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Stop shot.</strong> Cú thẳng, tip thấp, đánh chậm. Đạt = cue ball dừng cách vị trí ghost ball không quá một viên bi. Được 3 trên 5 lần → chuyển sang cú tiếp theo trong tờ bài tập. (<a href="https://drdavepoolinfo.com/resource_files/stop_follow_draw_drill.pdf" target="_blank" rel="noopener">bài tập</a>, <a href="https://youtu.be/r9thdkaIyzs" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Thử tangent line.</strong> Đặt một cú cắt. Dùng cơ tìm tangent line và đánh dấu chỗ nó gặp băng. Đánh một stun shot: cue ball có tới đúng dấu không? (<a href="https://youtu.be/cnHxYvYZ2S0" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Stun back, stun run-through.</strong> Đánh một stop shot. Rồi hạ tip một chút để stun back ngắn, hạ thêm chút nữa để lùi xa hơn. Làm tương tự theo chiều nâng lên. (<a href="https://youtu.be/LpoCliLo5Tg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Bạn đánh stop shot hoàn hảo khi hai bi cách nhau 1 diamond. Giờ hai bi cách nhau 4 diamond, bạn giữ nguyên độ cao tip và tốc độ. Cue ball sẽ làm gì, và vì sao?</li>
 <li>Ở một stun shot có cut angle, bạn đánh mạnh gấp đôi mà bi vẫn tới nơi với stun. Cue ball đổi gì: hướng, quãng đường, hay cả hai?</li>
@@ -163,7 +163,7 @@
 <li>Có topspin hoặc backspin thì cue ball xuất phát trên tangent line nhưng cong ra khỏi đường đó, về phía trước hoặc lùi lại, tránh khỏi pocket (Bước 8).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/stun/shot/" target="_blank" rel="noopener">stun shot</a>, <a href="https://drdavepoolinfo.com/faq/stun/stop/" target="_blank" rel="noopener">stop shot</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/slide-roll/" target="_blank" rel="noopener">slide and roll</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">Cue ball control: everything you need to know</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/stun/90-degree-rule/" target="_blank" rel="noopener">90° rule</a>, <a href="https://drdavepoolinfo.com/resource_files/90-degree-rule_summary.pdf" target="_blank" rel="noopener">tóm tắt một trang</a>, <a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">12 ways to aim with a pool cue</a>, <a href="https://youtu.be/8T-Ytbc6Yck" target="_blank" rel="noopener">cách dùng bàn tay</a>, <a href="https://youtu.be/8qBfAhIIS7I" target="_blank" rel="noopener">tránh scratch</a>, <a href="https://youtu.be/e5jJb2A7RNY" target="_blank" rel="noopener">video ngắn về 90° rule</a></li>

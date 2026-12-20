@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>37. Trick and proposition shots · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,48 +15,48 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="19-30-90-rules.html">19. Luật 30° và 90°</a> · <a href="21-sidespin.html">21. Sidespin</a> · <a href="24-throw.html">24. Throw</a> · <a href="27-frozen.html">27. Frozen balls</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Trick shot</strong> (cú biểu diễn) trông như không thể, nhưng dễ khi bi đã được xếp đúng.</li>
 <li><strong>Proposition shot</strong> (cú cá cược) là một vụ cá: bạn biết một bí mật mà đối thủ không biết.</li>
 <li>Cả hai đều vui, và đều dạy vật lý thật: tangent line, <strong>throw</strong> (object ball bị đẩy lệch hướng do ma sát), và xoáy.</li>
 </ul>
-<h2 id="phan-1-trick-shot">Phần 1. Trick shot <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-xep-bi-la-ca-cu-danh">Bước 1. Xếp bi là cả cú đánh</h3>
+<h2 id="part-1">Phần 1. Trick shot <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Xếp bi là cả cú đánh</h3>
 <ul>
 <li>Ở trick shot, bạn tự đặt bi. Rồi một cú đánh đưa nhiều bi vào lỗ.</li>
 <li>Vị trí và hướng đặt bi là then chốt; cú ra cơ thường đơn giản.</li>
 <li>Gõ nhẹ từng bi vào chỗ: nó để lại vết nhỏ trên <strong>cloth</strong> (nỉ), nên đánh hụt rồi vẫn đặt lại được.</li>
 <li>Hãy chờ sẵn việc chỉnh vị trí giữa các lần thử.</li>
 </ul>
-<h3 id="buoc-2-tangent-line-dan-duong-cho-bi">Bước 2. Tangent line dẫn đường cho bi</h3>
+<h3 id="step-2">Bước 2. Tangent line dẫn đường cho bi</h3>
 <ul>
 <li>Bi chạm bi khác mà không có topspin hay backspin thì rời đi theo <strong>tangent line</strong> (đường vuông góc với hướng đi của object ball). Xem <a href="19-30-90-rules.html">19</a>.</li>
 <li>Nhiều trick shot được xếp sao cho các tangent line này chỉ vào lỗ.</li>
 <li>Ví dụ &quot;Jailed 8-ball&quot;: đánh thẳng vào một bi ở góc → bi 8 đi vuông góc với hướng bạn đánh.</li>
 <li>Bi 8 đi quá → dời bi chuyển hướng lại gần bi 8 một chút. Hụt → làm ngược lại.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-jailed-8.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-jailed-8.svg" alt="Jailed 8: bắn thẳng vào bi 3, bi 8 đi ra vuông góc với đường bắn, vào pocket góc." loading="lazy"></a><figcaption>Hình: Jailed 8: bắn thẳng vào bi 3, bi 8 đi ra vuông góc với đường bắn, vào pocket góc.</figcaption></figure>
+<figure id="fig-37-jailed-8"><a class="zoom" href="../img/vi/37-jailed-8.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-jailed-8.svg" alt="Jailed 8: bắn thẳng vào bi 3, bi 8 đi ra vuông góc với đường bắn, vào pocket góc." width="436" height="357" loading="lazy"></a><figcaption>Hình: Jailed 8: bắn thẳng vào bi 3, bi 8 đi ra vuông góc với đường bắn, vào pocket góc.</figcaption></figure>
 
-<h3 id="buoc-3-throw-lam-lech-moi-bi-frozen">Bước 3. Throw làm lệch mọi bi frozen</h3>
+<h3 id="step-3">Bước 3. Throw làm lệch mọi bi frozen</h3>
 <ul>
 <li><strong>Frozen</strong> (bi nằm sát nhau) = chạm vào bi khác. Bi frozen bị đẩy nhẹ theo hướng bi đang chạm nó di chuyển. Đó là throw, xem <a href="24-throw.html">24</a>.</li>
 <li>→ Đặt mỗi bi frozen lệch nhẹ về phía ngược lại so với nơi bạn muốn nó tới.</li>
 <li>Butterfly shot: các bi bị throw về phía băng dài → nhắm chúng vào phía băng ngắn của lỗ.</li>
 <li>Không chỉnh cho throw thì phần lớn các cú này không thành.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-throw-aim.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-throw-aim.svg" alt="Hai bi frozen: throw kéo bi lệch khỏi line of centers, về phía long rail, nên bi vào." loading="lazy"></a><figcaption>Hình: Hai bi frozen: throw kéo bi lệch khỏi line of centers, về phía long rail, nên bi vào.</figcaption></figure>
+<figure id="fig-37-throw-aim"><a class="zoom" href="../img/vi/37-throw-aim.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-throw-aim.svg" alt="Hai bi frozen: throw kéo bi lệch khỏi line of centers, về phía long rail, nên bi vào." width="426" height="307" loading="lazy"></a><figcaption>Hình: Hai bi frozen: throw kéo bi lệch khỏi line of centers, về phía long rail, nên bi vào.</figcaption></figure>
 
-<h3 id="buoc-4-xoay-truyen-tu-bi-nay-sang-bi-kia">Bước 4. Xoáy truyền từ bi này sang bi kia</h3>
+<h3 id="step-4">Bước 4. Xoáy truyền từ bi này sang bi kia</h3>
 <ul>
 <li>Bi chạm bi khác theo một góc có thể truyền một ít xoáy cho nó. Xoáy đó đổi cách nó dội khỏi băng.</li>
 <li>Line of four balls: chạm bi 3 ngay trước bi 2, từ một góc hơi xiên.</li>
 <li>Bi 3 nhận xoáy → góc dội của nó đổi → nó vào đúng lỗ.</li>
 <li>Bi 3 không vào? Tăng góc của cue ball, hoặc chừa một khe nhỏ giữa bi 2 và 3 để truyền nhiều xoáy hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-line-of-four.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-line-of-four.svg" alt="Line of four: chạm bi 3 ngay trước bi 2; spin của bi 3 đưa nó dội end rail sang pocket góc xa." loading="lazy"></a><figcaption>Hình: Line of four: chạm bi 3 ngay trước bi 2; spin của bi 3 đưa nó dội end rail sang pocket góc xa.</figcaption></figure>
+<figure id="fig-37-line-of-four"><a class="zoom" href="../img/vi/37-line-of-four.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-line-of-four.svg" alt="Line of four: chạm bi 3 ngay trước bi 2; spin của bi 3 đưa nó dội end rail sang pocket góc xa." width="912" height="568" loading="lazy"></a><figcaption>Hình: Line of four: chạm bi 3 ngay trước bi 2; spin của bi 3 đưa nó dội end rail sang pocket góc xa.</figcaption></figure>
 
-<h3 id="buoc-5-co-nhung-cu-la-cu-ky-nang">Bước 5. Có những cú là cú kỹ năng</h3>
+<h3 id="step-5">Bước 5. Có những cú là cú kỹ năng</h3>
 <ul>
 <li>&quot;Follow the rail&quot;: đánh thẳng vào bi 1 (frozen sát end rail) với follow và <strong>sidespin</strong> (xoáy ngang) phải.</li>
 <li>Cue ball chạy dọc băng và đưa bi 9 vào lỗ góc. Xem <a href="21-sidespin.html">21</a>.</li>
@@ -64,54 +64,54 @@
 <li>Cần kỹ thuật massé tốt (<a href="36-masse.html">36</a>): đánh thấp, hoặc thấp lệch trái, ở cú này là running english (video nói phải; phần mô tả video sửa lại là trái).</li>
 <li>→ Với những cú này, tập cú ra cơ; với cú xếp sẵn, tập cách xếp bi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-follow-rail.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-follow-rail.svg" alt="Follow the rail: đánh thẳng vào bi 1 với follow và xoáy phải; cue ball chạy dọc rail và đưa bi 9 vào lỗ." loading="lazy"></a><figcaption>Hình: Follow the rail: đánh thẳng vào bi 1 với follow và xoáy phải; cue ball chạy dọc rail và đưa bi 9 vào lỗ.</figcaption></figure>
+<figure id="fig-37-follow-rail"><a class="zoom" href="../img/vi/37-follow-rail.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-follow-rail.svg" alt="Follow the rail: đánh thẳng vào bi 1 với follow và xoáy phải; cue ball chạy dọc rail và đưa bi 9 vào lỗ." width="401" height="537" loading="lazy"></a><figcaption>Hình: Follow the rail: đánh thẳng vào bi 1 với follow và xoáy phải; cue ball chạy dọc rail và đưa bi 9 vào lỗ.</figcaption></figure>
 
-<figure><a class="zoom" href="../img/vi/37-machine-gun.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-machine-gun.svg" alt="Machine gun: cơ dựng cao, đánh thấp hoặc thấp lệch trái, cue ball draw lùi khỏi bi 1, rồi đi zigzag giữa rail và hàng bi để đưa bi 8 vào lỗ." loading="lazy"></a><figcaption>Hình: Machine gun: cơ dựng cao, đánh thấp hoặc thấp lệch trái, cue ball draw lùi khỏi bi 1, rồi đi zigzag giữa rail và hàng bi để đưa bi 8 vào lỗ.</figcaption></figure>
+<figure id="fig-37-machine-gun"><a class="zoom" href="../img/vi/37-machine-gun.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-machine-gun.svg" alt="Machine gun: cơ dựng cao, đánh thấp hoặc thấp lệch trái, cue ball draw lùi khỏi bi 1, rồi đi zigzag giữa rail và hàng bi để đưa bi 8 vào lỗ." width="396" height="255" loading="lazy"></a><figcaption>Hình: Machine gun: cơ dựng cao, đánh thấp hoặc thấp lệch trái, cue ball draw lùi khỏi bi 1, rồi đi zigzag giữa rail và hàng bi để đưa bi 8 vào lỗ.</figcaption></figure>
 
-<h2 id="phan-2-proposition-shot-bi-mat-nam-o-dau">Phần 2. Proposition shot: bí mật nằm ở đâu <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-6-ma-sat-giua-hai-bi">Bước 6. Ma sát giữa hai bi</h3>
+<h2 id="part-2">Phần 2. Proposition shot: bí mật nằm ở đâu <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-6">Bước 6. Ma sát giữa hai bi</h3>
 <ul>
 <li>Vụ cá bi frozen: không có gì giữa hai bi thì bi 9 bị throw vào băng và dội ra. Bạn thua.</li>
 <li>Bôi chút nước bọt vào điểm chạm → gần như không còn ma sát → không throw → bi 9 vào.</li>
 <li>Lơ ở điểm chạm làm điều ngược lại: throw nhiều hơn hẳn.</li>
 <li>→ Ai chuẩn bị điểm chạm thì người đó quyết định vụ cá.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-spit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-spit.svg" alt="Cut bi frozen sát rail: có spit ở điểm tiếp xúc thì không throw và bi 9 vào; không có spit thì bi bị throw vào cushion." loading="lazy"></a><figcaption>Hình: Cut bi frozen sát rail: có spit ở điểm tiếp xúc thì không throw và bi 9 vào; không có spit thì bi bị throw vào cushion.</figcaption></figure>
+<figure id="fig-37-spit"><a class="zoom" href="../img/vi/37-spit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-spit.svg" alt="Cut bi frozen sát rail: có spit ở điểm tiếp xúc thì không throw và bi 9 vào; không có spit thì bi bị throw vào cushion." width="496" height="335" loading="lazy"></a><figcaption>Hình: Cut bi frozen sát rail: có spit ở điểm tiếp xúc thì không throw và bi 9 vào; không có spit thì bi bị throw vào cushion.</figcaption></figure>
 
-<h3 id="buoc-7-chi-can-cham-ca-hai-cung-luc">Bước 7. &quot;Chỉ cần chạm cả hai cùng lúc&quot;</h3>
+<h3 id="step-7">Bước 7. &quot;Chỉ cần chạm cả hai cùng lúc&quot;</h3>
 <ul>
 <li>Ba bi frozen xếp tam giác. Bi đích chỉ vào khi hai bi phía sau bị chạm đúng cùng một lúc.</li>
 <li>Chạm bi nào trước, dù chỉ một chút → bi đích đi lệch xa.</li>
 <li>Trong video, Sam được mười lần thử và hụt cả mười; lần cuối gần như hoàn hảo mà vẫn chưa đủ.</li>
 <li>Bí mật: đi vào theo một góc và chạm mỏng bi đầu tiên. Tập một chút là dễ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-frozen-triangle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-frozen-triangle.svg" alt="Đánh thẳng vào thì phải chạm bi 11 và 13 cùng lúc; chạm bi nào trước thì bi 9 bị đẩy lệch, ra xa bi đó." loading="lazy"></a><figcaption>Hình: Đánh thẳng vào thì phải chạm bi 11 và 13 cùng lúc; chạm bi nào trước thì bi 9 bị đẩy lệch, ra xa bi đó.</figcaption></figure>
+<figure id="fig-37-frozen-triangle"><a class="zoom" href="../img/vi/37-frozen-triangle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-frozen-triangle.svg" alt="Đánh thẳng vào thì phải chạm bi 11 và 13 cùng lúc; chạm bi nào trước thì bi 9 bị đẩy lệch, ra xa bi đó." width="340" height="352" loading="lazy"></a><figcaption>Hình: Đánh thẳng vào thì phải chạm bi 11 và 13 cùng lúc; chạm bi nào trước thì bi 9 bị đẩy lệch, ra xa bi đó.</figcaption></figure>
 
-<h3 id="buoc-8-goc-tu-nhien-rat-on-dinh">Bước 8. Góc tự nhiên rất ổn định</h3>
+<h3 id="step-8">Bước 8. Góc tự nhiên rất ổn định</h3>
 <ul>
 <li>Với <strong>half-ball hit</strong> (tâm cue ball nhắm vào mép object ball; cut 30°), hướng dội của cue ball gần như không đổi khi ngắm lệch chút ít.</li>
 <li>Vụ cá: bi trên foot spot, được đặt cue ball tùy ý, dội khỏi nó và scratch vào lỗ góc 10 lần liên tiếp.</li>
 <li>Tìm và thử chỗ đặt cue ball đúng trước khi cá → chắc thắng. Xem <a href="19-30-90-rules.html">19</a>.</li>
 <li>Cùng ý đó với kick: đi qua nhiều băng thì các sai số triệt tiêu nhau, và băng cuối làm bi chậm lại.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-half-ball-bet.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-half-ball-bet.svg" alt="Half-ball hit với cue ball đang lăn: bi lệch khoảng 30° và lần nào cũng scratch vào pocket góc." loading="lazy"></a><figcaption>Hình: Half-ball hit với cue ball đang lăn: bi lệch khoảng 30° và lần nào cũng scratch vào pocket góc.</figcaption></figure>
+<figure id="fig-37-half-ball-bet"><a class="zoom" href="../img/vi/37-half-ball-bet.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-half-ball-bet.svg" alt="Half-ball hit với cue ball đang lăn: bi lệch khoảng 30° và lần nào cũng scratch vào pocket góc." width="576" height="431" loading="lazy"></a><figcaption>Hình: Half-ball hit với cue ball đang lăn: bi lệch khoảng 30° và lần nào cũng scratch vào pocket góc.</figcaption></figure>
 
-<h3 id="buoc-9-nhieu-vu-ca-o-quan-la-loi">Bước 9. Nhiều vụ cá ở quán là lỗi</h3>
+<h3 id="step-9">Bước 9. Nhiều vụ cá ở quán là lỗi</h3>
 <ul>
 <li><strong>Push shot</strong> (cú đẩy) = tip chạm bi chậm và dính vào bi suốt lúc ra cơ. Không hợp lệ.</li>
 <li>Cố ý miscue, tip đánh thẳng vào object ball, <strong>double hit</strong> (tip chạm cue ball hai lần): đều không hợp lệ.</li>
 <li>Để biểu diễn thì vui, nhưng trong ván thật là lỗi. Xem <a href="31-foul.html">31. Fouls</a>.</li>
 </ul>
-<h3 id="buoc-10-bang-cung-giup-suc">Bước 10. Băng cũng giúp sức</h3>
+<h3 id="step-10">Bước 10. Băng cũng giúp sức</h3>
 <ul>
 <li>Bi frozen sát băng: một phần của nó nằm dưới mép băng.</li>
 <li>Đánh xuống có tốc độ → bi nảy nhẹ → mép băng đẩy nó ra xa băng.</li>
 <li>Đó là bí mật của vụ cá &quot;draw dọc băng&quot;: kẻ lừa đặt cue ball của người kia sát vào băng.</li>
 <li><strong>Cushion compression</strong> (bi ép lún vào băng) cũng có thể tạo ra góc mà một cú kick với bi frozen cần.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/37-cushion-nose.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-cushion-nose.svg" alt="Mép cushion (nose) cao hơn tâm bi; đánh chúc xuống thì bi nảy lên và nose đẩy bi ra xa rail." loading="lazy"></a><figcaption>Hình: Mép cushion (nose) cao hơn tâm bi; đánh chúc xuống thì bi nảy lên và nose đẩy bi ra xa rail.</figcaption></figure>
+<figure id="fig-37-cushion-nose"><a class="zoom" href="../img/vi/37-cushion-nose.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/37-cushion-nose.svg" alt="Mép cushion (nose) cao hơn tâm bi; đánh chúc xuống thì bi nảy lên và nose đẩy bi ra xa rail." width="480" height="295" loading="lazy"></a><figcaption>Hình: Mép cushion (nose) cao hơn tâm bi; đánh chúc xuống thì bi nảy lên và nose đẩy bi ra xa rail.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Mười trick shot dễ.</strong> Sơ đồ cách đặt từng cú. → <a href="https://drdavepoolinfo.com/resource_files/trick_shot_top_10.pdf" target="_blank" rel="noopener">handout Top 10 trick shots</a></li>
 <li><strong>Cú trong phim.</strong> The Hustler, The Color of Money, Pool Hall Junkies; có cú Dr. Dave mất khoảng 20 lần mới vào. → <a href="https://drdavepoolinfo.com/faq/trick-shot/movie-shots/" target="_blank" rel="noopener">shots from pool movies</a></li>
@@ -119,13 +119,13 @@
 <li><strong>Cá cược với đồng xu.</strong> Đánh văng đồng xu khỏi một bi; cho cue ball nảy qua chồng xu. → <a href="https://drdavepoolinfo.com/bd_articles/2012/jan12.pdf" target="_blank" rel="noopener">bài về coin proposition</a></li>
 <li><strong>Thêm proposition shot.</strong> Frozen double kiss, làm object ball đi cong, cắt hơn 90°, wing shot. → <a href="https://drdavepoolinfo.com/faq/trick-shot/propositions/" target="_blank" rel="noopener">proposition shots</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Two sides and two corners.</strong> Dễ xếp nhất: bốn bi vào bốn lỗ trong một cú. Chỉnh từng bi cho throw. (<a href="https://drdavepoolinfo.com/resource_files/trick_shot_top_10.pdf" target="_blank" rel="noopener">handout</a>, <a href="https://youtu.be/waiTzKVhD2Q" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Jailed 8-ball.</strong> Đưa bi 8 vào từng lỗ bằng cách đánh vào các bi góc khác nhau. (<a href="https://youtu.be/waiTzKVhD2Q" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Vụ cá scratch bằng half-ball.</strong> Tìm chỗ đặt cue ball để lần nào cũng scratch khi dội khỏi bi trên foot spot. (<a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Ở butterfly shot, các bi cứ lệch về phía băng dài của lỗ. Vì sao, và bạn đổi gì?</li>
 <li>Bạn cần một bi frozen đi thẳng theo đường của nó. Đối thủ bôi chút lơ lên điểm chạm trước. Tốt hay xấu cho bạn?</li>
@@ -138,7 +138,7 @@
 <li>Hai bi phải bị chạm gần như đúng cùng lúc; chạm một bi trước dù chút ít là bi đích đi lệch (Bước 7).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/waiTzKVhD2Q" target="_blank" rel="noopener">Top 10 impressive and easy trick shots</a>, <a href="https://drdavepoolinfo.com/resource_files/trick_shot_top_10.pdf" target="_blank" rel="noopener">handout</a>, <a href="https://drdavepoolinfo.com/faq/trick-shot/famous/" target="_blank" rel="noopener">famous trick shots</a></li>
 <li>Phần 2: <a href="https://youtu.be/ynqPyMM5nkk" target="_blank" rel="noopener">Top 10 proposition shots</a>, <a href="https://drdavepoolinfo.com/faq/trick-shot/propositions/" target="_blank" rel="noopener">proposition shots</a>, <a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">FOULS IN POOL</a>, <a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">The half-ball hit is important</a>, <a href="https://youtu.be/ve7qeEhWGMo" target="_blank" rel="noopener">Top 10 shots from famous pool movies</a></li>

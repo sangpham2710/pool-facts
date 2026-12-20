@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>40. Player Ratings · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,68 +15,68 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="38-drill.html">38. Drills</a> · <a href="39-practice.html">39. Practice</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Người chơi tả trình độ bằng số và chữ: &quot;a 550&quot;, &quot;a B player&quot;. Sheet này giải thích chúng nghĩa là gì.</li>
 <li>Một rating làm hai việc: cho bạn biết mình đứng ở đâu, và giúp người khác trình độ đấu với nhau công bằng.</li>
 <li>Có hai cách để có rating: từ kết quả thi đấu, hoặc từ một bài kiểm tra bạn tự làm ở bàn.</li>
 </ul>
-<h2 id="phan-1-rating-tu-ket-qua-thi-dau">Phần 1. Rating từ kết quả thi đấu <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-rating-va-handicap">Bước 1. Rating và handicap</h3>
+<h2 id="part-1">Phần 1. Rating từ kết quả thi đấu <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Rating và handicap</h3>
 <ul>
 <li><strong>Rating</strong> (xếp hạng trình độ) = một con số hay chữ cái đại diện cho trình độ người chơi.</li>
 <li><strong>Handicap</strong> (luật chấp) = đổi luật hoặc cách tính điểm để người khác trình độ đấu với nhau cân bằng hơn.</li>
 <li>Hầu hết các hệ nối hai thứ này: rating chênh càng nhiều, chấp càng nhiều.</li>
 <li>Ví dụ một kiểu chấp: người giỏi hơn phải thắng nhiều ván hơn mới thắng trận.</li>
 </ul>
-<h3 id="buoc-2-fargorate-rating-tu-thang-va-thua">Bước 2. FargoRate: rating từ thắng và thua</h3>
+<h3 id="step-2">Bước 2. FargoRate: rating từ thắng và thua</h3>
 <ul>
 <li><strong>FargoRate</strong> tính rating bằng thống kê, từ kết quả thắng/thua của mọi người chơi trong hệ.</li>
 <li>Nó hoạt động giống hệ Elo của cờ vua.</li>
 <li>Điểm tốt: dựa trên kết quả thi đấu thật, và rating so được với nhau trên toàn thế giới. Ông gọi nó là hệ tốt nhất và phổ biến nhất.</li>
 <li>Điểm yếu: bạn không có rating nếu chưa đấu ở giải hay giải theo mùa có gửi kết quả về hệ.</li>
 </ul>
-<h3 id="buoc-3-thang-fargo-100-diem-2-an-1">Bước 3. Thang Fargo: 100 điểm = 2 ăn 1</h3>
+<h3 id="step-3">Bước 3. Thang Fargo: 100 điểm = 2 ăn 1</h3>
 <ul>
 <li>Thang này là thang logarit, giống thang Richter đo động đất.</li>
 <li>Chênh 100 điểm, ở bất kỳ trình độ nào, dự báo tỉ lệ thắng ván 2 ăn 1.</li>
 <li>→ Người cao hơn 100 điểm giỏi gần gấp đôi.</li>
 <li>Có một trang web tính khả năng một người có rating thắng người kia trong một trận chạm số ván cho trước. (<a href="https://drdavepoolinfo.com/faq/rating/fargorate/" target="_blank" rel="noopener">trang FargoRate</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/40-win-ratio.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/40-win-ratio.svg" alt="Tỉ lệ thắng theo chênh lệch rating: hơn 100 điểm thắng 2 trên 3 ván." loading="lazy"></a><figcaption>Hình: Tỉ lệ thắng theo chênh lệch rating: hơn 100 điểm thắng 2 trên 3 ván.</figcaption></figure>
+<figure id="fig-40-win-ratio"><a class="zoom" href="../img/vi/40-win-ratio.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/40-win-ratio.svg" alt="Tỉ lệ thắng theo chênh lệch rating: hơn 100 điểm thắng 2 trên 3 ván." width="670" height="441" loading="lazy"></a><figcaption>Hình: Tỉ lệ thắng theo chênh lệch rating: hơn 100 điểm thắng 2 trên 3 ván.</figcaption></figure>
 
-<h3 id="buoc-4-cac-con-so-fargo-nghia-la-gi">Bước 4. Các con số Fargo nghĩa là gì</h3>
+<h3 id="step-4">Bước 4. Các con số Fargo nghĩa là gì</h3>
 <ul>
 <li>200: người mới, có lẽ chưa từng dọn hết bàn. 300: mức thường gặp ở người chơi giải theo mùa không cạnh tranh.</li>
 <li>400: hiếm khi dọn hết bàn ngay lượt đầu. 500: người chơi giải địa phương khá, thỉnh thoảng làm được.</li>
 <li>600: đã nhiều lần dọn ba <strong>rack</strong> (ván) liên tiếp. 700: người chơi hàng đầu tới mức pro. 800: pro đẳng cấp thế giới.</li>
 <li>Các dải ước chừng của ông: người mới dưới 350, người chơi giải trung bình 400–500, người chơi giải mạnh 550–650.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/40-fargo-scale.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/40-fargo-scale.svg" alt="Thang Fargo cạnh các mức BU player level; mỗi 100 điểm = tỉ lệ thắng ván 2 ăn 1." loading="lazy"></a><figcaption>Hình: Thang Fargo cạnh các mức BU player level; mỗi 100 điểm = tỉ lệ thắng ván 2 ăn 1.</figcaption></figure>
+<figure id="fig-40-fargo-scale"><a class="zoom" href="../img/vi/40-fargo-scale.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/40-fargo-scale.svg" alt="Thang Fargo cạnh các mức BU player level; mỗi 100 điểm = tỉ lệ thắng ván 2 ăn 1." width="610" height="473" loading="lazy"></a><figcaption>Hình: Thang Fargo cạnh các mức BU player level; mỗi 100 điểm = tỉ lệ thắng ván 2 ăn 1.</figcaption></figure>
 
-<h3 id="buoc-5-handicap-cua-giai-theo-mua">Bước 5. Handicap của giải theo mùa</h3>
+<h3 id="step-5">Bước 5. Handicap của giải theo mùa</h3>
 <ul>
 <li>Trong một giải theo mùa (APA, VNEA, BCAPL và các giải khác), handicap của bạn dùng được như rating giữa các người chơi trong giải.</li>
 <li>Điều đó chỉ đúng khi không ai <strong>sandbagging</strong> (giấu trình độ, hoặc cố tình đánh hụt, để giữ handicap có lợi).</li>
 <li>Handicap không phân biệt tốt giữa những người chơi hàng đầu.</li>
 <li>Ý nghĩa của nó khác nhau nhiều giữa các giải và các vùng, theo trình độ cạnh tranh ở đó.</li>
 </ul>
-<h3 id="buoc-6-cac-chu-abcd">Bước 6. Các chữ ABCD</h3>
+<h3 id="step-6">Bước 6. Các chữ ABCD</h3>
 <ul>
 <li>A: dọn được hầu hết các rack và/hoặc đánh <strong>lock-up safety</strong> (cú phòng thủ không để lại gì cho đối thủ). B: dọn được rack và thỉnh thoảng đánh safety hiệu quả.</li>
 <li>C: ít khi dọn được rack, gần như không có safety. D: lỗi nhiều, không dọn nổi rack dễ, không bao giờ nghĩ tới safety.</li>
 <li>Vấn đề: mỗi người, mỗi vùng hiểu các chữ một khác, và một số giải dùng nhãn khác.</li>
 <li>Có giải dùng nhãn &quot;nịnh&quot; như Master, AA, A: nghe sang, và &quot;Master&quot; gồm người chơi đủ mọi trình độ.</li>
 </ul>
-<h2 id="phan-2-tu-xep-hang-bang-bai-kiem-tra">Phần 2. Tự xếp hạng bằng bài kiểm tra <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-chua-co-rating-lam-mot-bai-kiem-tra-trinh-do">Bước 7. Chưa có rating? Làm một bài kiểm tra trình độ</h3>
+<h2 id="part-2">Phần 2. Tự xếp hạng bằng bài kiểm tra <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Chưa có rating? Làm một bài kiểm tra trình độ</h3>
 <ul>
 <li>Không có FargoRate, không có chữ cái đáng tin → tự xếp hạng bằng một bài kiểm tra bạn làm một mình.</li>
 <li>Ba bài ông đưa ra: các exam của Billiard University, một drill &quot;playing the ghost&quot;, Runout Drill System.</li>
 <li>Bạn có một mức trình độ gần đúng, khách quan, và được tập luyện tốt cùng lúc.</li>
 <li>Ghi lại điểm → thấy được sự tiến bộ theo thời gian. (<a href="https://youtu.be/4ONk7jg5TwM" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h3 id="buoc-8-bu-score-bai-kiem-tra-day-du-nhat">Bước 8. BU score: bài kiểm tra đầy đủ nhất</h3>
+<h3 id="step-8">Bước 8. BU score: bài kiểm tra đầy đủ nhất</h3>
 <ul>
 <li><strong>BU score</strong> = điểm Exam I + Exam II, từ 0 tới 200. Cách các exam vận hành → <a href="38-drill.html">38. Drills</a>, Bước 11 tới 14.</li>
 <li>Chúng kiểm tra mọi kỹ năng quan trọng. Điểm từng drill còn chỉ ra mảng mạnh và yếu của bạn.</li>
@@ -84,14 +84,14 @@
 <li>Ví dụ: 55–69 = lower intermediate (Fargo 350–399, C−). 125–139 = mid advanced (550–599, B). 185–200 = pro đẳng cấp thế giới.</li>
 <li>Điểm yếu: phải sắp bàn một chút, và phần lớn là drill tập trung mà có người không thích.</li>
 </ul>
-<h3 id="buoc-9-rds-mot-muc-trinh-do-tu-viec-don-rack">Bước 9. RDS: một mức trình độ từ việc dọn rack</h3>
+<h3 id="step-9">Bước 9. RDS: một mức trình độ từ việc dọn rack</h3>
 <ul>
 <li><strong>RDS</strong> (Runout Drill System) = 16 mức phá-và-dọn; làm tốt thì lên mức, làm kém thì xuống → <a href="38-drill.html">38. Drills</a>, Bước 17.</li>
 <li>Mức bạn dừng lại sau một buổi là chỉ báo khá tốt về trình độ của bạn.</li>
 <li>Không cần sắp bàn, thế bi luôn mới, và bạn đưa được nhiều bi vào lỗ → ít bực bội.</li>
 <li>Trên bảng, RDS mức 7 ứng với BU 55–69, mức 11 với BU 125–139, mức 16 với pro đẳng cấp thế giới.</li>
 </ul>
-<h3 id="buoc-10-playing-the-ghost">Bước 10. Playing the ghost</h3>
+<h3 id="step-10">Bước 10. Playing the ghost</h3>
 <ul>
 <li><strong>Playing the ghost</strong> (đấu với bóng ma) = bạn chơi một mình với &quot;con ma&quot; không bao giờ đánh hụt.</li>
 <li>Xếp bi, phá, lấy <strong>ball in hand</strong> (được đặt cue ball ở bất cứ đâu), cố dọn hết.</li>
@@ -99,29 +99,29 @@
 <li>Bản 9-ball của ông, 10 rack: số bi vào mỗi rack, +1 nếu bi 9 vào. Tổng 47–54 → rating 5 (C); 89–100 → 10 (A).</li>
 <li>Nó chỉ kiểm tra tấn công: đưa bi vào lỗ, thế bi, cụm bi, cú phá. Nó không kiểm tra <strong>safety</strong> (cú phòng thủ).</li>
 </ul>
-<h3 id="buoc-11-mot-buoi-chua-phai-la-rating">Bước 11. Một buổi chưa phải là rating</h3>
+<h3 id="step-11">Bước 11. Một buổi chưa phải là rating</h3>
 <ul>
 <li>Điểm ghost thay đổi nhiều giữa các buổi. Cụm bi và thế bi lạ mang theo may rủi, cả tốt lẫn xấu.</li>
 <li>10 rack 10-ball là chưa đủ. Tốt hơn: 30 rack, bỏ 10 điểm cao nhất và 10 điểm thấp nhất.</li>
 <li>Qua nhiều buổi, bỏ các điểm thấp và cao: trung vị là thước đo khá chính xác.</li>
 <li>Cỡ bàn cũng ảnh hưởng: các hệ giả định một bàn 9 foot thông thường.</li>
 </ul>
-<h2 id="phan-3-them-hai-thuoc-do">Phần 3. Thêm hai thước đo <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-tpa-ti-le-danh-trung-cua-mot-tran">Bước 12. TPA: &quot;tỉ lệ đánh trúng&quot; của một trận</h3>
+<h2 id="part-3">Phần 3. Thêm hai thước đo <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. TPA: &quot;tỉ lệ đánh trúng&quot; của một trận</h3>
 <ul>
 <li><strong>TPA</strong> (Tournament Performance Average) = số bi vào ÷ (số bi vào + số lỗi).</li>
 <li>Lỗi: đánh hụt một cú, mất thế bi, kick hụt, <strong>scratch</strong> (cue ball rơi lỗ) khi phá, safety hỏng.</li>
 <li>Ví dụ: 100 bi vào, 25 lỗi → 100 ÷ 125 = 0.800, viết là 800.</li>
 <li>Qua một trận dài: trên 850 là mức pro, trên 900 là đẳng cấp thế giới.</li>
 </ul>
-<h3 id="buoc-13-15-ball-rotation-dem-so-lan-ball-in-hand">Bước 13. 15-ball rotation: đếm số lần ball in hand</h3>
+<h3 id="step-13">Bước 13. 15-ball rotation: đếm số lần ball in hand</h3>
 <ul>
 <li>Xếp 15 bi, phá, đánh <strong>rotation</strong> (theo thứ tự số). Lấy ball in hand lúc nào tùy ý, tới khi hết bi. Chơi 10 rack.</li>
 <li>Điểm = điểm phạt: mỗi lần ball in hand tính 1, mỗi <strong>foul</strong> (lỗi) cũng vậy (một foul và lần ball in hand sau nó chỉ tính một lần). Càng ít càng tốt.</li>
 <li>Thang của ông: 0–20 pro, 21–35 A, 36–50 B, 51–65 C, 66–80 D, từ 81 trở lên &quot;banger&quot; (người chỉ đập bi).</li>
 <li>Chạm sai bi trước bị 2 điểm. Luật đầy đủ có trên trang. (<a href="https://drdavepoolinfo.com/faq/rating/15-ball/" target="_blank" rel="noopener">trang 15-ball</a>)</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Bảng so sánh đầy đủ.</strong> Mỗi dải BU kèm dải Fargo, chữ cái, mức RDS, loạt cao nhất ở straight pool và handicap các giải. → <a href="https://billiarduniversity.org/documents/BU_Rating_Comparisons.pdf" target="_blank" rel="noopener">BU Rating Comparisons</a></li>
 <li><strong>Tin BU score tới đâu.</strong> Chính xác vài lần đầu; sau khi tập nhiều, drill đo khả năng thực hiện hơn là trình độ tổng thể. → <a href="https://drdavepoolinfo.com/faq/rating/bu-exams/" target="_blank" rel="noopener">BU rating system</a></li>
@@ -130,13 +130,13 @@
 <li><strong>Thêm drill xếp hạng.</strong> 10-ball ghost (bản ghost được khuyên dùng nhất), loạt cao nhất straight pool, Hopkins Q Skill, PAT, Pool Quotient. → <a href="https://drdavepoolinfo.com/faq/rating/10-ball/" target="_blank" rel="noopener">10-ball ghost</a>, <a href="https://drdavepoolinfo.com/faq/rating/straight-pool/" target="_blank" rel="noopener">straight pool</a>, <a href="https://drdavepoolinfo.com/faq/rating/playing-the-ghost/" target="_blank" rel="noopener">ghost drills</a>, <a href="https://drdavepoolinfo.com/faq/rating/" target="_blank" rel="noopener">mọi trang rating</a></li>
 <li><strong>Table Difficulty Factor.</strong> Một con số tính từ cỡ bàn và số đo lỗ, để so điểm từ các bàn khác nhau. → <a href="https://drdavepoolinfo.com/faq/table/tdf/" target="_blank" rel="noopener">trang TDF</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>9-ball ghost, 10 rack.</strong> Luật và bảng rating nằm trên tờ một trang của ông. Ghi ngày và điểm. (<a href="https://drdavepoolinfo.com/resource_files/nine-ball_drill.pdf" target="_blank" rel="noopener">drill xếp hạng</a>, <a href="https://drdavepoolinfo.com/resource_files/playing_the_ghost_spreadsheet.xlsx" target="_blank" rel="noopener">bảng ghi chép</a>)</li>
 <li><strong>Lặp lại.</strong> Làm cùng drill đó trong nhiều buổi. Lấy trung vị, không lấy ngày đẹp nhất (Bước 11).</li>
 <li><strong>Một buổi RDS.</strong> Ghi mức bạn dừng lại và tra trên bảng (Bước 9). (<a href="https://billiarduniversity.org/documents/BU_Rating_Comparisons.pdf" target="_blank" rel="noopener">bảng</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Người X có rating 600, người Y 500. Số ván thắng của họ so với nhau đại khái thế nào?</li>
 <li>Buổi ghost tốt nhất từ trước tới nay cho bạn điểm ứng với &quot;B&quot;. Đó có phải rating của bạn không? Vì sao?</li>
@@ -149,7 +149,7 @@
 <li>120 ÷ 150 = 0.800, tức 800. Thấp hơn mức 850 ông đưa cho pro qua một trận dài (Bước 12).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/4ONk7jg5TwM" target="_blank" rel="noopener">video Player ratings</a>, <a href="https://drdavepoolinfo.com/bd_articles/2020/dec20.pdf" target="_blank" rel="noopener">bài Player ratings</a>, <a href="https://drdavepoolinfo.com/faq/rating/fargorate/" target="_blank" rel="noopener">FargoRate</a>, <a href="https://drdavepoolinfo.com/faq/rating/elo/" target="_blank" rel="noopener">Elo</a>, <a href="https://drdavepoolinfo.com/faq/rating/abcd/" target="_blank" rel="noopener">ABCD</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a> (handicap, sandbag)</li>
 <li>Phần 2: <a href="https://youtu.be/4ONk7jg5TwM" target="_blank" rel="noopener">video Player ratings</a>, <a href="https://drdavepoolinfo.com/faq/rating/bu-exams/" target="_blank" rel="noopener">BU rating system</a>, <a href="https://billiarduniversity.org/testing/exams/" target="_blank" rel="noopener">trang exams</a>, <a href="https://billiarduniversity.org/documents/BU_Rating_Comparisons.pdf" target="_blank" rel="noopener">BU Rating Comparisons</a>, <a href="https://drdavepoolinfo.com/faq/rating/playing-the-ghost/" target="_blank" rel="noopener">playing the ghost</a>, <a href="https://drdavepoolinfo.com/resource_files/nine-ball_drill.pdf" target="_blank" rel="noopener">drill 9-ball</a>, <a href="https://drdavepoolinfo.com/faq/rating/10-ball/" target="_blank" rel="noopener">10-ball ghost</a></li>

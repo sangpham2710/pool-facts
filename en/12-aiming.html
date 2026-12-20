@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>12. Aiming · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,24 +21,24 @@
 <li>He calls seeing that line the biggest challenge of pool. Most people miss because they do not aim carefully.</li>
 <li>This sheet gives the geometry first, then how to see it at the table, then how good players really aim. Carrying the aim down into your stance is <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>.</li>
 </ul>
-<h2 id="part-1-what-must-be-true-for-the-ball-to-go-in">Part 1. What must be true for the ball to go in <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-the-object-ball-leaves-along-the-line-of-centers">Step 1. The object ball leaves along the line of centers</h3>
+<h2 id="part-1">Part 1. What must be true for the ball to go in <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. The object ball leaves along the line of centers</h3>
 <ul>
 <li>At the hit, the <strong>cue ball</strong> (the white ball) and the object ball touch at one point: the <strong>contact point</strong>.</li>
 <li><strong>Line of centers</strong> (or impact line) = the line through the centers of both balls at that moment.</li>
 <li>The object ball leaves along that line. → To pocket it, the line must point at the pocket.</li>
 <li>Friction between the two balls shifts that path a little (<strong>throw</strong>). The beginner&#39;s version of aiming ignores it → <a href="24-throw.html">24. Throw</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-pocket-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-pocket-line.svg" alt="The object ball leaves along the line of centers; the contact point is the side farthest from the pocket." loading="lazy"></a><figcaption>Figure: The object ball leaves along the line of centers; the contact point is the side farthest from the pocket.</figcaption></figure>
+<figure id="fig-12-pocket-line"><a class="zoom" href="../img/12-pocket-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-pocket-line.svg" alt="The object ball leaves along the line of centers; the contact point is the side farthest from the pocket." width="326" height="256" loading="lazy"></a><figcaption>Figure: The object ball leaves along the line of centers; the contact point is the side farthest from the pocket.</figcaption></figure>
 
-<h3 id="step-2-the-pocket-fixes-the-contact-point">Step 2. The pocket fixes the contact point</h3>
+<h3 id="step-2">Step 2. The pocket fixes the contact point</h3>
 <ul>
 <li>Picture a line from the center of the pocket through the center of the object ball.</li>
 <li>Where that line leaves the object ball, on the far side, is the required contact point.</li>
 <li>Said another way: it is the point on the object ball farthest from the pocket.</li>
 <li>→ The contact point depends only on the object ball and the pocket, not on the cue ball.</li>
 </ul>
-<h3 id="step-3-the-ghost-ball">Step 3. The ghost ball</h3>
+<h3 id="step-3">Step 3. The ghost ball</h3>
 <ul>
 <li><strong>Ghost ball</strong> = the imaginary place where the cue ball must be at the moment it touches the object ball.</li>
 <li>It sits on the pocket line, touching the object ball at the contact point.</li>
@@ -46,9 +46,9 @@
 <li><strong>Aiming line</strong> = the line from the cue ball&#39;s center to the ghost ball&#39;s center. It is the shot line of sheets 06 and 09.</li>
 <li>→ Aim the center of the cue ball at the center of the ghost ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-ghost-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-ghost-ball.svg" alt="Aim the cue ball's center at the ghost ball's center." loading="lazy"></a><figcaption>Figure: Aim the cue ball&#39;s center at the ghost ball&#39;s center.</figcaption></figure>
+<figure id="fig-12-ghost-ball"><a class="zoom" href="../img/12-ghost-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-ghost-ball.svg" alt="Aim the cue ball's center at the ghost ball's center." width="461" height="329" loading="lazy"></a><figcaption>Figure: Aim the cue ball&#39;s center at the ghost ball&#39;s center.</figcaption></figure>
 
-<h3 id="step-4-why-aiming-at-the-contact-point-misses">Step 4. Why aiming at the contact point misses</h3>
+<h3 id="step-4">Step 4. Why aiming at the contact point misses</h3>
 <ul>
 <li>The tempting mistake: point the center of the cue ball straight at the contact point.</li>
 <li>But the aiming line runs to the ghost ball&#39;s center. Unless the shot is straight, that is not through the contact point.</li>
@@ -56,10 +56,10 @@
 <li>→ The hit is too <strong>full</strong> (too head-on): the object ball turns too little. This is an <strong>undercut</strong>.</li>
 <li>The ball does not even come close to the pocket. → Aim at the ghost ball&#39;s center; the contact point is the result.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-contact-miss.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-contact-miss.svg" alt="Aim at the contact point and the hit is too full: a 14° cut instead of 30°, a miss." loading="lazy"></a><figcaption>Figure: Aim at the contact point and the hit is too full: a 14° cut instead of 30°, a miss.</figcaption></figure>
+<figure id="fig-12-contact-miss"><a class="zoom" href="../img/12-contact-miss.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-contact-miss.svg" alt="Aim at the contact point and the hit is too full: a 14° cut instead of 30°, a miss." width="100000" height="131992" loading="lazy"></a><figcaption>Figure: Aim at the contact point and the hit is too full: a 14° cut instead of 30°, a miss.</figcaption></figure>
 
-<h2 id="part-2-measuring-the-cut">Part 2. Measuring the cut <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-5-cut-angle">Step 5. Cut angle</h3>
+<h2 id="part-2">Part 2. Measuring the cut <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-5">Step 5. Cut angle</h3>
 <ul>
 <li><strong>Cut angle</strong> = the angle between the aiming line and the line of centers.</li>
 <li>Both lines the same → cut angle 0, a straight shot. Any other shot is a <strong>cut shot</strong>.</li>
@@ -67,9 +67,9 @@
 <li>A cut to the left: you aim to the right of the object ball&#39;s center. That side is called the <strong>outside</strong>.</li>
 <li>Move the cue ball → the ghost ball stays. Only the aiming line and the cut angle change.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-many-angles.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-many-angles.svg" alt="Three cue ball positions, one ghost ball: only the aiming line and the cut angle change." loading="lazy"></a><figcaption>Figure: Three cue ball positions, one ghost ball: only the aiming line and the cut angle change.</figcaption></figure>
+<figure id="fig-12-many-angles"><a class="zoom" href="../img/12-many-angles.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-many-angles.svg" alt="Three cue ball positions, one ghost ball: only the aiming line and the cut angle change." width="461" height="354" loading="lazy"></a><figcaption>Figure: Three cue ball positions, one ghost ball: only the aiming line and the cut angle change.</figcaption></figure>
 
-<h3 id="step-6-ball-hit-fraction-the-cut-as-the-shooter-sees-it">Step 6. Ball-hit fraction: the cut as the shooter sees it</h3>
+<h3 id="step-6">Step 6. Ball-hit fraction: the cut as the shooter sees it</h3>
 <ul>
 <li>Look from behind the cue ball along the aiming line. At the hit, the cue ball covers part of the object ball.</li>
 <li><strong>Ball-hit fraction</strong> f = the covered width ÷ the ball&#39;s full width. Straight shot: f = 1. Thinnest cut: f near 0.</li>
@@ -77,7 +77,7 @@
 <li>The same as a distance: the aim point lies (1 − f) ball widths to the side of the object ball&#39;s center.</li>
 <li>The contact point is always in the middle of the covered area, at every cut angle.</li>
 </ul>
-<h3 id="step-7-three-reference-hits">Step 7. Three reference hits</h3>
+<h3 id="step-7">Step 7. Three reference hits</h3>
 <ul>
 <li><strong>Half-ball hit</strong>: f = 1/2 → cut angle exactly 30°. The cue ball&#39;s center is aimed exactly at the object ball&#39;s edge.</li>
 <li>→ Very easy to see and aim, so it is a good reference shot.</li>
@@ -85,19 +85,19 @@
 <li>1/4-ball hit: 48.6°, a fairly thin hit. Aim a quarter of a ball outside the object ball&#39;s edge.</li>
 <li>Every shot is close to one of these or between two of them. Use them as benchmarks for judging the rest.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-hit-fractions.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-hit-fractions.svg" alt="The reference hits as the shooter sees them; f = 1 − sin(cut angle)." loading="lazy"></a><figcaption>Figure: The reference hits as the shooter sees them; f = 1 − sin(cut angle).</figcaption></figure>
+<figure id="fig-12-hit-fractions"><a class="zoom" href="../img/12-hit-fractions.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-hit-fractions.svg" alt="The reference hits as the shooter sees them; f = 1 − sin(cut angle)." width="815" height="310" loading="lazy"></a><figcaption>Figure: The reference hits as the shooter sees them; f = 1 − sin(cut angle).</figcaption></figure>
 
-<h2 id="part-3-seeing-the-line-at-the-table">Part 3. Seeing the line at the table <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-8-two-views-in-this-order">Step 8. Two views, in this order</h3>
+<h2 id="part-3">Part 3. Seeing the line at the table <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-8">Step 8. Two views, in this order</h3>
 <ul>
 <li>First, standing: look along the line from the pocket through the object ball. See the contact point and where the ghost ball sits.</li>
 <li>Then go behind the cue ball and see the aiming line to the ghost ball&#39;s center.</li>
 <li>On the way from one view to the other, it can help to keep your eyes on the ghost ball position.</li>
 <li>The second view, still standing, is where the real aiming happens → <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>, Steps 2 and 4.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-two-views.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-two-views.svg" alt="Two views: first behind the object ball, then behind the cue ball." loading="lazy"></a><figcaption>Figure: Two views: first behind the object ball, then behind the cue ball.</figcaption></figure>
+<figure id="fig-12-two-views"><a class="zoom" href="../img/12-two-views.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-two-views.svg" alt="Two views: first behind the object ball, then behind the cue ball." width="561" height="361" loading="lazy"></a><figcaption>Figure: Two views: first behind the object ball, then behind the cue ball.</figcaption></figure>
 
-<h3 id="step-9-give-your-eyes-something-exact-to-hold">Step 9. Give your eyes something exact to hold</h3>
+<h3 id="step-9">Step 9. Give your eyes something exact to hold</h3>
 <ul>
 <li>The ghost ball&#39;s center is a bare point on the <strong>cloth</strong>. On thin cuts the aiming line passes outside the object ball.</li>
 <li>So pick a real target on the aiming line: a spot on the cloth, or a far point on the <strong>rail</strong> (cushion).</li>
@@ -105,9 +105,9 @@
 <li>Or hold the <strong>shot picture</strong>: how much the two balls overlap. It should look the same all the way down.</li>
 <li>Eyes on that target, drop straight down. The <strong>bridge</strong> hand (front hand) must land exactly: he calls that the key to aiming → sheet 09, Step 6.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-rail-target.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-rail-target.svg" alt="Something exact to look at: a spot on the cloth, or a target on the rail." loading="lazy"></a><figcaption>Figure: Something exact to look at: a spot on the cloth, or a target on the rail.</figcaption></figure>
+<figure id="fig-12-rail-target"><a class="zoom" href="../img/12-rail-target.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-rail-target.svg" alt="Something exact to look at: a spot on the cloth, or a target on the rail." width="426" height="362" loading="lazy"></a><figcaption>Figure: Something exact to look at: a spot on the cloth, or a target on the rail.</figcaption></figure>
 
-<h3 id="step-10-let-the-cue-find-the-line">Step 10. Let the cue find the line</h3>
+<h3 id="step-10">Step 10. Let the cue find the line</h3>
 <ul>
 <li><strong>Cue pivot</strong>: lay the cue along the pocket line with the <strong>tip</strong> (the cue&#39;s striking end) on the cloth at the ghost ball&#39;s center.</li>
 <li>That point is half a ball diameter out from the object ball&#39;s edge, on the side away from the pocket. Practise judging that gap.</li>
@@ -115,10 +115,10 @@
 <li>→ The cue now lies on the aiming line. Stay behind the cue while you do this.</li>
 <li><strong>Air cue</strong>: while standing, hold the cue up so you see it pass through the object ball and the pocket.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-cue-pivot.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-cue-pivot.svg" alt="Cue pivot: tip on the ghost ball's center, then swing the back of the cue over the cue ball." loading="lazy"></a><figcaption>Figure: Cue pivot: tip on the ghost ball&#39;s center, then swing the back of the cue over the cue ball.</figcaption></figure>
+<figure id="fig-12-cue-pivot"><a class="zoom" href="../img/12-cue-pivot.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-cue-pivot.svg" alt="Cue pivot: tip on the ghost ball's center, then swing the back of the cue over the cue ball." width="536" height="409" loading="lazy"></a><figcaption>Figure: Cue pivot: tip on the ghost ball&#39;s center, then swing the back of the cue over the cue ball.</figcaption></figure>
 
-<h2 id="part-4-how-good-players-really-aim">Part 4. How good players really aim <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-11-top-players-follow-no-procedure">Step 11. Top players follow no procedure</h3>
+<h2 id="part-4">Part 4. How good players really aim <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-11">Step 11. Top players follow no procedure</h3>
 <ul>
 <li>Top players use no step-by-step aiming system for cut shots. They aim by intuition: they just see the angle and the line.</li>
 <li>Asked how they aim, most cannot give a clear answer, because they do it without thinking.</li>
@@ -126,7 +126,7 @@
 <li><strong>DAM</strong> (Dave&#39;s Aiming Method) is his summary of what they do. He says it is not really a system.</li>
 <li>Its parts, taught in sheets 09 and 11: aim standing, head on the line, drop straight down, check with a still cue, lock the eyes.</li>
 </ul>
-<h3 id="step-12-they-use-everything-they-can-see">Step 12. They use everything they can see</h3>
+<h3 id="step-12">Step 12. They use everything they can see</h3>
 <ul>
 <li>Good shooters use all the visual information available: ghost ball, contact point, line of centers, ball overlap, the angles to the rails.</li>
 <li>He himself mixes plain intuition (&quot;seeing the angle&quot;), the ghost ball and the contact point.</li>
@@ -134,7 +134,7 @@
 <li>While learning: line up step by step with the ghost ball, and use your intuition as a check.</li>
 <li>With experience you see the angle, and may no longer need to picture the ghost ball.</li>
 </ul>
-<h3 id="step-13-ghost-ball-first-as-training-wheels">Step 13. Ghost ball first, as training wheels</h3>
+<h3 id="step-13">Step 13. Ghost ball first, as training wheels</h3>
 <ul>
 <li>He calls the ghost ball the visualization tool most useful to most people.</li>
 <li>Ghost-ball methods are &quot;training wheels&quot;: they help at once, and they lead toward the way most players, pros included, end up aiming.</li>
@@ -142,30 +142,30 @@
 <li>Or mark the ghost ball&#39;s center on the cloth with a hole-reinforcement sticker → an exact point to aim at.</li>
 <li>A striped object ball helps: turn the stripe toward the pocket, with the number at the contact point.</li>
 </ul>
-<h3 id="step-14-the-only-real-system-is-practice">Step 14. The only real system is practice</h3>
+<h3 id="step-14">Step 14. The only real system is practice</h3>
 <ul>
 <li><strong>HAMB</strong> = &quot;hit a million balls&quot;. He says there is no shortcut and no &quot;silver bullet&quot; for aiming.</li>
 <li>The practice must be smart: practise a lot, diagnose each miss, and learn from it.</li>
 <li>Aiming comes fairly naturally to most people. Fundamentals and a good routine do not → put the work there.</li>
 </ul>
-<h3 id="step-15-diagnosing-a-miss">Step 15. Diagnosing a miss</h3>
+<h3 id="step-15">Step 15. Diagnosing a miss</h3>
 <ul>
 <li>His five common causes of a miss: (1) careless aiming, (2) careless cue and tip alignment, (3) head not in the right place over the line.</li>
 <li>(4) No allowance for throw or for <strong>sidespin</strong> (left or right spin), (5) a poor stroke.</li>
 <li>Most people miss for reason 1. Reason 5 is also common.</li>
 <li>Probably the most common cause of bad aim: not aiming while standing, then correcting a lot when down.</li>
 </ul>
-<h2 id="part-5-aiming-systems-an-honest-map">Part 5. Aiming systems: an honest map <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-16-two-families">Step 16. Two families</h3>
+<h2 id="part-5">Part 5. Aiming systems: an honest map <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-16">Step 16. Two families</h3>
 <ul>
 <li>An <strong>aiming system</strong> = a fixed set of steps meant to lead you to the aiming line.</li>
 <li>Family A finds the true ghost ball by another route: cue pivot, parallel lines, double-the-distance. These are the training wheels of Step 13.</li>
 <li>Family B offers a short menu of fixed alignments: fractional-ball aiming, SAM, center-to-edge (CTE).</li>
 <li>The next two steps are about family B. Each named system has one line under Later.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-family-a.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-family-a.svg" alt="Parallel lines and double-the-distance: two routes to the same ghost ball." loading="lazy"></a><figcaption>Figure: Parallel lines and double-the-distance: two routes to the same ghost ball.</figcaption></figure>
+<figure id="fig-12-family-a"><a class="zoom" href="../img/12-family-a.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-family-a.svg" alt="Parallel lines and double-the-distance: two routes to the same ghost ball." width="100000" height="99919" loading="lazy"></a><figcaption>Figure: Parallel lines and double-the-distance: two routes to the same ghost ball.</figcaption></figure>
 
-<h3 id="step-17-a-few-lines-of-aim-cannot-cover-every-shot">Step 17. A few lines of aim cannot cover every shot</h3>
+<h3 id="step-17">Step 17. A few lines of aim cannot cover every shot</h3>
 <ul>
 <li>On a given shot, N lines of aim give the object ball only N directions, assuming you hit where you aim.</li>
 <li>Whether one of them reaches the pocket depends on where the pocket is and how far. A close ball or a big pocket forgives more.</li>
@@ -173,9 +173,9 @@
 <li>With only three lines (15°, 30°, 45°) for cuts from 7.5° to 52.5°: ball under 1 foot from the pocket → every shot goes; over 2 feet → fewer than half.</li>
 <li>→ Between the lines you must adjust, knowingly or not. The system does not do that part for you.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-lines-of-aim.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-lines-of-aim.svg" alt="Two lines of aim 15° apart: close to the pocket both go in, farther away both miss." loading="lazy"></a><figcaption>Figure: Two lines of aim 15° apart: close to the pocket both go in, farther away both miss.</figcaption></figure>
+<figure id="fig-12-lines-of-aim"><a class="zoom" href="../img/12-lines-of-aim.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-lines-of-aim.svg" alt="Two lines of aim 15° apart: close to the pocket both go in, farther away both miss." width="700" height="290" loading="lazy"></a><figcaption>Figure: Two lines of aim 15° apart: close to the pocket both go in, farther away both miss.</figcaption></figure>
 
-<h3 id="step-18-his-verdict">Step 18. His verdict</h3>
+<h3 id="step-18">Step 18. His verdict</h3>
 <ul>
 <li>Systems can help some people: they make you focus on aim and alignment, stay methodical and keep a steady routine.</li>
 <li>But seeing the angle is a skill that comes only from practice and successful experience. A system alone cannot give it.</li>
@@ -183,7 +183,7 @@
 <li>The claim he rejects: a few fixed lines that work on every shot, with no adjustment and no need to know where the pocket is.</li>
 <li>Where he does find systems very useful: cue ball control, aiming with sidespin, kick and bank shots → <a href="20-cue-ball-control.html">20. Cue ball control</a>; more in sheets 19, 21 and 34.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Throw.</strong> Friction pushes the object ball a little off the line of centers, so the true ghost ball shifts slightly. He says most shots can ignore it. → <a href="24-throw.html">24. Throw</a>, <a href="https://drdavepoolinfo.com/tutorial/throw/" target="_blank" rel="noopener">throw tutorial</a></li>
 <li><strong>Aiming with sidespin.</strong> Everything above assumes a hit on the center of the cue ball. Sidespin changes the cue ball&#39;s path to the ghost ball; only throw changes where the ghost ball must be. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/" target="_blank" rel="noopener">aim compensation</a></li>
@@ -203,13 +203,13 @@
 <li><strong>Other kinds of shot.</strong> Frozen balls, combinations, caroms, banks and kicks have their own aiming methods. → <a href="27-frozen.html">27. Frozen balls</a>, <a href="26-combination.html">26. Combinations</a>, <a href="19-30-90-rules.html">19. 30° and 90° rules</a>, <a href="34-bank-kick.html">34. Bank and kick shots</a></li>
 <li><strong>The numbers behind this sheet.</strong> The cut angle for every ball-hit fraction, and how many lines of aim each kind of shot needs. → <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-23.pdf" target="_blank" rel="noopener">fraction and cut angle</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-13.pdf" target="_blank" rel="noopener">number of lines of aim</a>, <a href="https://drdavepoolinfo.com/faq/aiming/lines-of-aim/" target="_blank" rel="noopener">limited lines of aim</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Ghost ball with a helper.</strong> Use a striped object ball: stripe toward the pocket, number at the contact point. Aim and hold still. Your helper sets a second ball in the ghost ball position; correct your aim if needed. The helper takes it away; you shoot. Repeat at many angles and distances. (<a href="https://drdavepoolinfo.com/resource_files/ghost_ball_aiming.pdf" target="_blank" rel="noopener">drill sheet</a>)</li>
 <li><strong>One ghost ball, many angles.</strong> Mark the ghost ball&#39;s center with a hole-reinforcement sticker. Hold the cue over the cue ball with the tip above the sticker to see the aiming line. Shoot from several cue ball positions: the target stays the same. (<a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/ghost_ball_template.pdf" target="_blank" rel="noopener">ghost ball template</a>)</li>
 <li><strong>The three reference hits.</strong> With the object ball on the foot spot, the video shows where to put the cue ball for a 3/4-, a 1/2- and a 1/4-ball hit. Set up each one, picture the overlap while standing, then pocket it. (<a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2026/may26.pdf" target="_blank" rel="noopener">article</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Object ball and pocket stay put. You move the cue ball a hand&#39;s width to one side. Which of these change: contact point, ghost ball, aiming line, cut angle?</li>
 <li>On a cut shot, a beginner aims the center of the cue ball exactly at the required contact point. Is the hit too full or too thin, and why?</li>

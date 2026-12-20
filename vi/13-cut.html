@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>13. Cut shot · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,23 +15,23 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="12-aiming.html">12. Aiming</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Gần như cú nào cũng là <strong>cut shot</strong> (cú cắt): <strong>object ball</strong> (bi mục tiêu) phải đi lệch một góc. Tờ 12 chỉ cách tìm đường ngắm.</li>
 <li>Tờ này hỏi tiếp: góc cắt làm cú đánh khó hơn bao nhiêu, ước lượng góc thế nào, và vì sao cú cắt hụt?</li>
 <li>Biết những điều này, bạn chọn được cú dễ hơn và sửa lỗi đánh hụt đúng hướng.</li>
 </ul>
-<h2 id="phan-1-cu-cat-kho-den-dau">Phần 1. Cú cắt khó đến đâu <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-hai-loai-sai-so">Bước 1. Hai loại sai số</h3>
+<h2 id="part-1">Phần 1. Cú cắt khó đến đâu <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Hai loại sai số</h3>
 <ul>
 <li><strong>Margin for error</strong> (biên sai số cho phép) = đường đi của object ball được lệch khỏi đường lý tưởng bao nhiêu mà vẫn vào, tính bằng góc.</li>
 <li>Đó là sai số của object ball. Sai số của chính bạn nằm ở đường ngắm của <strong>cue ball</strong> (bi cái).</li>
 <li>Cue ball ngắm lệch một chút → object ball đi lệch nhiều hơn hẳn.</li>
 <li>→ Cut angle càng lớn, sai số ngắm của bạn càng bị phóng to.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-aim-error.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-aim-error.svg" alt="Cú cắt 45°, vẽ đúng tỉ lệ (cue ball cách object ball khoảng 14 inch): cue ball ngắm lệch 1° → object ball lệch khoảng 8° và không vào lỗ. Con số 8° đo trên chính hình này; gần hơn hoặc thẳng hơn thì nhỏ hơn." loading="lazy"></a><figcaption>Hình: Cú cắt 45°, vẽ đúng tỉ lệ (cue ball cách object ball khoảng 14 inch): cue ball ngắm lệch 1° → object ball lệch khoảng 8° và không vào lỗ. Con số 8° đo trên chính hình này; gần hơn hoặc thẳng hơn thì nhỏ hơn.</figcaption></figure>
+<figure id="fig-13-aim-error"><a class="zoom" href="../img/vi/13-aim-error.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-aim-error.svg" alt="Cú cắt 45°, vẽ đúng tỉ lệ (cue ball cách object ball khoảng 14 inch): cue ball ngắm lệch 1° → object ball lệch khoảng 8° và không vào lỗ. Con số 8° đo trên chính hình này; gần hơn hoặc thẳng hơn thì nhỏ hơn." width="330" height="280" loading="lazy"></a><figcaption>Hình: Cú cắt 45°, vẽ đúng tỉ lệ (cue ball cách object ball khoảng 14 inch): cue ball ngắm lệch 1° → object ball lệch khoảng 8° và không vào lỗ. Con số 8° đo trên chính hình này; gần hơn hoặc thẳng hơn thì nhỏ hơn.</figcaption></figure>
 
-<h3 id="buoc-2-ba-thu-lam-bien-sai-so-hep-lai">Bước 2. Ba thứ làm biên sai số hẹp lại</h3>
+<h3 id="step-2">Bước 2. Ba thứ làm biên sai số hẹp lại</h3>
 <ul>
 <li>Object ball càng xa <strong>pocket</strong> (lỗ) → biên sai số càng nhỏ.</li>
 <li>Cue ball càng xa object ball → biên càng nhỏ.</li>
@@ -39,92 +39,92 @@
 <li>Cả ba cùng tăng → biên sai số co lại rất mạnh.</li>
 <li>→ Khi được chọn, hãy ưu tiên bi gần và góc nhỏ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-margin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-margin.svg" alt="Hình nêm các đường còn vào lỗ (margin for error): rộng khi object ball gần pocket, hẹp hơn nhiều khi xa gấp ba." loading="lazy"></a><figcaption>Hình: Hình nêm các đường còn vào lỗ (margin for error): rộng khi object ball gần pocket, hẹp hơn nhiều khi xa gấp ba.</figcaption></figure>
+<figure id="fig-13-margin"><a class="zoom" href="../img/vi/13-margin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-margin.svg" alt="Hình nêm các đường còn vào lỗ (margin for error): rộng khi object ball gần pocket, hẹp hơn nhiều khi xa gấp ba." width="204000" height="115344" loading="lazy"></a><figcaption>Hình: Hình nêm các đường còn vào lỗ (margin for error): rộng khi object ball gần pocket, hẹp hơn nhiều khi xa gấp ba.</figcaption></figure>
 
-<h3 id="buoc-3-cu-thang-de-hon-ban-tuong">Bước 3. Cú thẳng dễ hơn bạn tưởng</h3>
+<h3 id="step-3">Bước 3. Cú thẳng dễ hơn bạn tưởng</h3>
 <ul>
 <li>So cho công bằng: cùng khoảng cách cue ball tới object ball, cùng khoảng cách object ball tới pocket.</li>
 <li>Khi đó cú thẳng dễ hơn mọi cú cắt. Không cần ngắm góc: cú thẳng nào cũng như nhau.</li>
 <li>Chúng chỉ có vẻ khó hơn: sai chút nào là lộ ra hết, và bạn bị áp lực vì nghĩ phải vào.</li>
 <li>Người ta còn hay so một cú thẳng dài với một cú cắt ngắn. Như vậy không công bằng.</li>
 </ul>
-<h3 id="buoc-4-cho-kho-nhat-cua-mot-cu-thang">Bước 4. Chỗ khó nhất của một cú thẳng</h3>
+<h3 id="step-4">Bước 4. Chỗ khó nhất của một cú thẳng</h3>
 <ul>
 <li>Với cú thẳng, độ khó tăng theo tích hai khoảng cách: (cue ball tới object ball) × (object ball tới pocket).</li>
 <li>Giữ tổng chiều dài cố định, tích đó lớn nhất khi object ball nằm đúng chính giữa.</li>
 <li>Ví dụ: tổng 6 feet. Chính giữa: 3 × 3 = 9. Object ball cách pocket 1 foot: 1 × 5 = 5.</li>
 <li>→ Cùng chiều dài, nhưng cú ở chính giữa khó gần gấp đôi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-halfway.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-halfway.svg" alt="Cú thẳng, tổng 6 ft: object ball ở chính giữa (3 × 3 = 9) là khó nhất; cách pocket 1 ft thì chỉ 5 × 1 = 5." loading="lazy"></a><figcaption>Hình: Cú thẳng, tổng 6 ft: object ball ở chính giữa (3 × 3 = 9) là khó nhất; cách pocket 1 ft thì chỉ 5 × 1 = 5.</figcaption></figure>
+<figure id="fig-13-halfway"><a class="zoom" href="../img/vi/13-halfway.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-halfway.svg" alt="Cú thẳng, tổng 6 ft: object ball ở chính giữa (3 × 3 = 9) là khó nhất; cách pocket 1 ft thì chỉ 5 × 1 = 5." width="100000" height="103144" loading="lazy"></a><figcaption>Hình: Cú thẳng, tổng 6 ft: object ball ở chính giữa (3 × 3 = 9) là khó nhất; cách pocket 1 ft thì chỉ 5 × 1 = 5.</figcaption></figure>
 
-<h2 id="phan-2-uoc-luong-goc">Phần 2. Ước lượng góc <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-5-ba-goc-moc">Bước 5. Ba góc mốc</h3>
+<h2 id="part-2">Phần 2. Ước lượng góc <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-5">Bước 5. Ba góc mốc</h3>
 <ul>
 <li>Tờ 12 có ba cú chạm mốc: 3/4-ball = 14.5°, 1/2-ball = 30°, 1/4-ball = 48.6°.</li>
 <li>Thuộc kỹ ba góc này giúp bạn ước lượng góc của bất kỳ cú nào.</li>
 <li>Cú nào cũng gần một mốc, hoặc nằm giữa hai mốc.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Ba cú chạm mốc: phần hai bi chồng lên nhau cho biết cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°)." loading="lazy"></a><figcaption>Hình: Ba cú chạm mốc: phần hai bi chồng lên nhau cho biết cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°).</figcaption></figure>
+<figure id="fig-12-hit-fractions"><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Ba cú chạm mốc: phần hai bi chồng lên nhau cho biết cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°)." width="815" height="310" loading="lazy"></a><figcaption>Hình: Ba cú chạm mốc: phần hai bi chồng lên nhau cho biết cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°).</figcaption></figure>
 
-<h3 id="buoc-6-mat-dong-ho">Bước 6. Mặt đồng hồ</h3>
+<h3 id="step-6">Bước 6. Mặt đồng hồ</h3>
 <ul>
 <li>Hình dung một mặt đồng hồ. 12 giờ là thẳng (0°). Mỗi giờ là 30°; mỗi phút là 6°.</li>
 <li>11 và 1 giờ = 30°, tức 1/2-ball hit. 10 và 2 giờ = 60°, khoảng 1/8-ball hit.</li>
 <li>Giữa 12 và 1 = 15°, khoảng 3/4-ball hit. Giữa 1 và 2 = 45°, khoảng 1/4-ball hit.</li>
 <li>Bạn cũng có thể luyện bàn tay để nhận ra các cú 1/4, 1/2 và 3/4-ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-clock.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-clock.svg" alt="Mặt đồng hồ đặt ở ghost ball: 12 giờ là thẳng, mỗi giờ 30°, mỗi phút 6°." loading="lazy"></a><figcaption>Hình: Mặt đồng hồ đặt ở ghost ball: 12 giờ là thẳng, mỗi giờ 30°, mỗi phút 6°.</figcaption></figure>
+<figure id="fig-13-clock"><a class="zoom" href="../img/vi/13-clock.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-clock.svg" alt="Mặt đồng hồ đặt ở ghost ball: 12 giờ là thẳng, mỗi giờ 30°, mỗi phút 6°." width="640" height="429" loading="lazy"></a><figcaption>Hình: Mặt đồng hồ đặt ở ghost ball: 12 giờ là thẳng, mỗi giờ 30°, mỗi phút 6°.</figcaption></figure>
 
-<h3 id="buoc-7-mot-tam-mau-de-luyen">Bước 7. Một tấm mẫu để luyện</h3>
+<h3 id="step-7">Bước 7. Một tấm mẫu để luyện</h3>
 <ul>
 <li>Tài liệu của ông có một tấm mẫu góc cắt in sẵn. Đặt tâm của nó lên vị trí <strong>ghost ball</strong> (bi ma), mũi tên hướng về cue ball.</li>
 <li>Nhìn dọc theo nó về phía pocket → nó cho ra cut angle.</li>
 <li>Video của ông có một tấm mẫu tương tự, cho thêm vị trí trên mặt đồng hồ, độ chồng bi và điểm ngắm.</li>
 <li>Dùng nó khi luyện tập để mắt quen với các góc.</li>
 </ul>
-<h2 id="phan-3-vi-sao-cu-cat-hut">Phần 3. Vì sao cú cắt hụt <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-8-hai-huong-lech">Bước 8. Hai hướng lệch</h3>
+<h2 id="part-3">Phần 3. Vì sao cú cắt hụt <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-8">Bước 8. Hai hướng lệch</h3>
 <ul>
 <li><strong>Undercut</strong> (cắt thiếu) = chạm quá dày: object ball lệch hướng quá ít (tờ 12, Bước 4).</li>
 <li><strong>Overcut</strong> (cắt quá mỏng) = chạm quá mỏng: object ball lệch hướng quá nhiều.</li>
 <li>Trước hết xem mình hụt kiểu nào. Nguyên nhân của hai kiểu khác nhau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-under-over.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-under-over.svg" alt="Undercut: object ball lệch hướng quá ít, đi hụt qua một bên pocket; overcut: lệch hướng quá nhiều, hụt qua bên kia." loading="lazy"></a><figcaption>Hình: Undercut: object ball lệch hướng quá ít, đi hụt qua một bên pocket; overcut: lệch hướng quá nhiều, hụt qua bên kia.</figcaption></figure>
+<figure id="fig-13-under-over"><a class="zoom" href="../img/vi/13-under-over.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-under-over.svg" alt="Undercut: object ball lệch hướng quá ít, đi hụt qua một bên pocket; overcut: lệch hướng quá nhiều, hụt qua bên kia." width="466" height="335" loading="lazy"></a><figcaption>Hình: Undercut: object ball lệch hướng quá ít, đi hụt qua một bên pocket; overcut: lệch hướng quá nhiều, hụt qua bên kia.</figcaption></figure>
 
-<h3 id="buoc-9-nguyen-nhan-cat-thieu">Bước 9. Nguyên nhân cắt thiếu</h3>
+<h3 id="step-9">Bước 9. Nguyên nhân cắt thiếu</h3>
 <ul>
 <li>Nhìn vào contact point thay vì tâm ghost ball → điểm ngắm trôi về phía contact point → quá dày.</li>
 <li><strong>Throw</strong> (object ball bị đẩy lệch hướng do ma sát): ma sát giữa hai bi kéo object ball theo cue ball → nó lệch ít hơn một chút → <a href="24-throw.html">24. Throw</a>.</li>
 <li><strong>Sidespin</strong> (xoáy ngang), nhất là inside spin, thêm các tác động phụ của nó → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 <li>Một cách sửa là dùng outside spin. Ông nói cách này không hợp với mọi người.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-contact-miss.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-contact-miss.svg" alt="Nhắm vào contact point thay vì tâm ghost ball làm cú chạm quá dày: undercut." loading="lazy"></a><figcaption>Hình: Nhắm vào contact point thay vì tâm ghost ball làm cú chạm quá dày: undercut.</figcaption></figure>
+<figure id="fig-12-contact-miss"><a class="zoom" href="../img/vi/12-contact-miss.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-contact-miss.svg" alt="Nhắm vào contact point thay vì tâm ghost ball làm cú chạm quá dày: undercut." width="100000" height="131992" loading="lazy"></a><figcaption>Hình: Nhắm vào contact point thay vì tâm ghost ball làm cú chạm quá dày: undercut.</figcaption></figure>
 
-<h3 id="buoc-10-nguyen-nhan-cat-qua-mong">Bước 10. Nguyên nhân cắt quá mỏng</h3>
+<h3 id="step-10">Bước 10. Nguyên nhân cắt quá mỏng</h3>
 <ul>
 <li>Đôi khi đơn giản là ngắm lệch.</li>
 <li>Có sidespin, nhất là outside spin: cue ball đi cong hoặc throw có thể là thủ phạm.</li>
 <li>Cú follow mạnh và cú nhảy bi: cue ball đang bay lúc chạm → object ball bị cắt mỏng hơn.</li>
 <li>Hiện tượng bay này đáng kể chủ yếu khi hai bi gần nhau, hoặc khi nâng đuôi cơ nhiều.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/35-airborne-cut.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/35-airborne-cut.svg" alt="Cue ball còn bay lúc chạm thì object ball bị cắt mỏng hơn góc 30° đã nhắm trên mặt bàn." loading="lazy"></a><figcaption>Hình: Cue ball còn bay lúc chạm thì object ball bị cắt mỏng hơn góc 30° đã nhắm trên mặt bàn.</figcaption></figure>
+<figure id="fig-35-airborne-cut"><a class="zoom" href="../img/vi/35-airborne-cut.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/35-airborne-cut.svg" alt="Cue ball còn bay lúc chạm thì object ball bị cắt mỏng hơn góc 30° đã nhắm trên mặt bàn." width="100000" height="110760" loading="lazy"></a><figcaption>Hình: Cue ball còn bay lúc chạm thì object ball bị cắt mỏng hơn góc 30° đã nhắm trên mặt bàn.</figcaption></figure>
 
-<h3 id="buoc-11-vi-sao-cu-thang-hut">Bước 11. Vì sao cú thẳng hụt</h3>
+<h3 id="step-11">Bước 11. Vì sao cú thẳng hụt</h3>
 <ul>
 <li><strong>Vision center</strong> (vị trí đầu mà từ đó bạn thấy đường thẳng là thẳng) bị lệch → <a href="11-eyes.html">11. Eyes</a>.</li>
 <li>Tip chạm lệch khỏi đường dọc qua tâm cue ball → sidespin ngoài ý muốn → cả hai bi đi lệch.</li>
 <li>Cơ không nằm ngang hết mức, hoặc ra cơ không thẳng → <a href="10-stroke.html">10. Stroke</a>.</li>
 <li>Chạm đúng tâm cue ball ở cú thẳng → không phải lo các tác động phụ này.</li>
 </ul>
-<h2 id="phan-4-back-cut">Phần 4. Back cut <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-back-cut-la-gi">Bước 12. Back cut là gì</h3>
+<h2 id="part-4">Phần 4. Back cut <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Back cut là gì</h3>
 <ul>
 <li><strong>Back cut</strong> (cú cắt ngược) = cú cắt mà cue ball bị đánh đi xa hẳn khỏi pocket mục tiêu.</li>
 <li>Trường hợp điển hình: cue ball gần băng của pocket hơn object ball. Bạn cắt bi ngược về phía băng đó.</li>
 <li>Lúc cúi xuống, bạn nhìn ra xa pocket: một <strong>blind pocket</strong> (lỗ khuất).</li>
 <li>Bi gần băng, cùng cut angle: băng chỉ ra đường tới pocket. Back cut giữa bàn thì thiếu đường đó.</li>
 </ul>
-<h3 id="buoc-13-vi-sao-back-cut-hay-bi-mong-va-cach-lam">Bước 13. Vì sao back cut hay bị mỏng, và cách làm</h3>
+<h3 id="step-13">Bước 13. Vì sao back cut hay bị mỏng, và cách làm</h3>
 <ul>
 <li>Nhìn ra xa pocket, góc cắt có thể trông lớn hơn thật → đa số người cắt back cut quá mỏng.</li>
 <li>Người mới, chưa nhìn ra góc, thì có khi lại đánh quá dày.</li>
@@ -132,9 +132,9 @@
 <li><strong>Ghost rail</strong> (băng tưởng tượng): đặt cơ từ mép object ball tới mép pocket như một băng giả. Ngắm như cú dọc băng.</li>
 <li>Vào side pocket bị khuất, cắt hơi mỏng tốt hơn cắt thiếu. Cắt thiếu thì không có cơ hội vào.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/13-back-cut.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-back-cut.svg" alt="Cùng cut angle, cùng khoảng cách. A: băng chỉ sẵn đường. B: back cut vào lỗ khuất; cây cơ đặt trên nỉ làm ghost rail." loading="lazy"></a><figcaption>Hình: Cùng cut angle, cùng khoảng cách. A: băng chỉ sẵn đường. B: back cut vào lỗ khuất; cây cơ đặt trên nỉ làm ghost rail.</figcaption></figure>
+<figure id="fig-13-back-cut"><a class="zoom" href="../img/vi/13-back-cut.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/13-back-cut.svg" alt="Cùng cut angle, cùng khoảng cách. A: băng chỉ sẵn đường. B: back cut vào lỗ khuất; cây cơ đặt trên nỉ làm ghost rail." width="512" height="544" loading="lazy"></a><figcaption>Hình: Cùng cut angle, cùng khoảng cách. A: băng chỉ sẵn đường. B: back cut vào lỗ khuất; cây cơ đặt trên nỉ làm ghost rail.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Cắt hơn 90°.</strong> Với outside spin cực mạnh, throw cho phép chạm dày hơn một chút mà vẫn cắt được gần 90°. Có vết chalk ở contact point, ông đạt khoảng 95°. Cú dọc băng, cú nhảy và bank shot cũng cắt quá 90° được. → <a href="https://drdavepoolinfo.com/faq/cut/impossible/" target="_blank" rel="noopener">&quot;impossible&quot; cut shots</a>, <a href="https://youtu.be/vVRyodnmIfc" target="_blank" rel="noopener">video 90°</a></li>
 <li><strong>Các con số về biên sai số.</strong> Có đồ thị biên sai số theo khoảng cách và cut angle, trong một phân tích kỹ thuật. → <a href="https://drdavepoolinfo.com/faq/cut/margin-for-error/" target="_blank" rel="noopener">margin for error</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-4.pdf" target="_blank" rel="noopener">phân tích kỹ thuật</a></li>
@@ -144,13 +144,13 @@
 <li><strong>Rail cut shot.</strong> Bi nằm sát băng có luật riêng. → <a href="25-rail-cut.html">25. Rail cut shots</a></li>
 <li><strong>Độ rộng của pocket.</strong> Độ rộng thật của lỗ đổi theo góc và tốc độ. → <a href="14-pocket.html">14. Pocket</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Thẳng so với cắt.</strong> Object ball giữa bàn, cue ball cách 3 feet, thẳng vào lỗ góc. Đánh nhiều lần và đếm. Rồi đánh cùng số lần với cue ball trên cung tròn 3 feet, cắt ngẫu nhiên tới 30° hoặc 45°, cả hai phía. So sánh. (<a href="https://drdavepoolinfo.com/faq/cut/straight-in/" target="_blank" rel="noopener">straight-in shots</a>)</li>
 <li><strong>Luyện với tấm mẫu.</strong> In tấm mẫu góc cắt. Xếp bi, đọc góc trên tấm mẫu, rồi đánh. (<a href="https://drdavepoolinfo.com/resource_files/cut_angle_template.pdf" target="_blank" rel="noopener">tấm mẫu</a>, <a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cú dọc băng so với back cut.</strong> Xếp hai cú cùng cut angle và cùng khoảng cách, một cú dọc băng, một back cut vào lỗ khuất. Thử ghost rail cho cú thứ hai. (<a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Bạn hụt mãi một cú cắt mỏng và dài. Nêu ba thứ có thể đổi để cú đó dễ hơn, ngoài việc ngắm giỏi hơn.</li>
 <li>Tổng khoảng cách từ cue ball tới pocket là 8 feet, cú thẳng. Object ball nằm đâu thì cú khó nhất, và vì sao?</li>
@@ -163,7 +163,7 @@
 <li>Nhiều khả năng cắt quá mỏng, vì nhìn ra xa pocket thì góc trông lớn hơn thật. Ngắm khi đứng và tin vào nó, hoặc dùng ghost rail (Bước 13).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/bd_articles/2005/jan05.pdf" target="_blank" rel="noopener">Just How Big are the Pockets – Part III</a>, <a href="https://drdavepoolinfo.com/faq/cut/margin-for-error/" target="_blank" rel="noopener">margin for error</a>, <a href="https://drdavepoolinfo.com/faq/cut/straight-in/" target="_blank" rel="noopener">straight-in shots</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/cut/estimating-angle/" target="_blank" rel="noopener">how to estimate a cut angle</a>, <a href="https://drdavepoolinfo.com/faq/cut/ball-hit-fraction/" target="_blank" rel="noopener">ball-hit fraction</a>, <a href="https://drdavepoolinfo.com/resource_files/cut_angle_template.pdf" target="_blank" rel="noopener">tấm mẫu góc cắt</a>, <a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">Aim visualization techniques</a></li>

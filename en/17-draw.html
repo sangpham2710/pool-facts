@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>17. Draw shot · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,63 +21,63 @@
 <li>A <strong>draw shot</strong> is the third one: the cue ball comes back toward you.</li>
 <li>With it, you can send the cue ball to places the other two cannot reach → an easier next shot.</li>
 </ul>
-<h2 id="part-1-how-draw-works">Part 1. How draw works <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-a-low-hit-makes-backspin">Step 1. A low hit makes backspin</h3>
+<h2 id="part-1">Part 1. How draw works <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. A low hit makes backspin</h3>
 <ul>
 <li>The <strong>tip</strong> (the end of the cue) hits the cue ball <strong>below center</strong> → the cue ball gets backspin.</li>
 <li><strong>Backspin</strong> = the ball spins backward while it still slides forward.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-low-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-low-hit.svg" alt="Side view: the tip hits below center, so the cue ball spins backward (the red mark turns back) while it slides forward." loading="lazy"></a><figcaption>Figure: Side view: the tip hits below center, so the cue ball spins backward (the red mark turns back) while it slides forward.</figcaption></figure>
+<figure id="fig-17-low-hit"><a class="zoom" href="../img/17-low-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-low-hit.svg" alt="Side view: the tip hits below center, so the cue ball spins backward (the red mark turns back) while it slides forward." width="693" height="283" loading="lazy"></a><figcaption>Figure: Side view: the tip hits below center, so the cue ball spins backward (the red mark turns back) while it slides forward.</figcaption></figure>
 
-<h3 id="step-2-the-cloth-eats-the-backspin">Step 2. The cloth eats the backspin</h3>
+<h3 id="step-2">Step 2. The cloth eats the backspin</h3>
 <ul>
 <li>On the way, the <strong>cloth</strong> rubs on the ball → the backspin gets weaker.</li>
 <li>Far enough → the backspin is gone → the ball starts rolling forward.</li>
 <li>→ Backspin is like a tank of fuel: every bit of distance costs some.</li>
 </ul>
-<figure><a class="zoom" href="../img/15-drag.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/15-drag.svg" alt="The cloth uses up the backspin on the way: backspin, less backspin, stun, then topspin and rolling." loading="lazy"></a><figcaption>Figure: The cloth uses up the backspin on the way: backspin, less backspin, stun, then topspin and rolling.</figcaption></figure>
+<figure id="fig-15-drag"><a class="zoom" href="../img/15-drag.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/15-drag.svg" alt="The cloth uses up the backspin on the way: backspin, less backspin, stun, then topspin and rolling." width="611" height="253" loading="lazy"></a><figcaption>Figure: The cloth uses up the backspin on the way: backspin, less backspin, stun, then topspin and rolling.</figcaption></figure>
 
-<h3 id="step-3-what-is-left-at-the-hit-decides-everything">Step 3. What is left at the hit decides everything</h3>
+<h3 id="step-3">Step 3. What is left at the hit decides everything</h3>
 <ul>
 <li>The cue ball hits the object ball straight on → its forward motion stops.</li>
 <li>Backspin left → it grips the cloth → the cue ball comes back. That is draw.</li>
 <li>Backspin just used up, ball sliding with no spin → the cue ball stops. That is a <strong>stop shot</strong>.</li>
 <li>Used up early, ball already rolling → the cue ball goes forward. That is follow.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-three-outcomes.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-three-outcomes.svg" alt="Straight shot: backspin left at the hit → draw; no spin, sliding → stop; already rolling → follow." loading="lazy"></a><figcaption>Figure: Straight shot: backspin left at the hit → draw; no spin, sliding → stop; already rolling → follow.</figcaption></figure>
+<figure id="fig-17-three-outcomes"><a class="zoom" href="../img/17-three-outcomes.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-three-outcomes.svg" alt="Straight shot: backspin left at the hit → draw; no spin, sliding → stop; already rolling → follow." width="510" height="196" loading="lazy"></a><figcaption>Figure: Straight shot: backspin left at the hit → draw; no spin, sliding → stop; already rolling → follow.</figcaption></figure>
 
-<h3 id="step-4-so-draw-needs-exactly-two-things">Step 4. So draw needs exactly two things</h3>
+<h3 id="step-4">Step 4. So draw needs exactly two things</h3>
 <ul>
 <li>Thing 1: hit <strong>low</strong> → a full tank.</li>
 <li>Thing 2: enough <strong>speed</strong> → arrive before the tank is empty.</li>
 <li>The farther the object ball → the lower and faster you need to hit.</li>
 <li>Low but too slow → the backspin runs out on the way → no draw.</li>
 </ul>
-<h3 id="step-5-low-and-slow-is-the-way-to-go">Step 5. &quot;Low and slow is the way to go&quot;</h3>
+<h3 id="step-5">Step 5. &quot;Low and slow is the way to go&quot;</h3>
 <ul>
 <li>There are two ways to get the same draw: a very low tip with less speed, or a higher tip with more speed.</li>
 <li>The first is better: less effort, more accurate, easier to repeat.</li>
 <li>A slower ball → the <strong>pocket</strong> accepts it more easily → fewer misses.</li>
 <li>→ Keep the tip low and change only the speed.</li>
 </ul>
-<h2 id="part-2-stroking-it-right">Part 2. Stroking it right <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-6-same-stroke-lower-tip">Step 6. Same stroke, lower tip</h3>
+<h2 id="part-2">Part 2. Stroking it right <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-6">Step 6. Same stroke, lower tip</h3>
 <ul>
 <li>The <strong>stroke</strong> (the cue&#39;s forward delivery) for draw is the same as for any shot. The only difference: a lower tip.</li>
 <li>How low? On a striped ball: no lower than the edge of the stripe.</li>
 <li>Lower than that → a <strong>miscue</strong> (the tip slips off the ball).</li>
 <li><strong>Chalk</strong> before every shot → the tip grips the ball → no miscue.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-lowest-tip.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-lowest-tip.svg" alt="On a striped ball, the lowest tip position is the stripe's lower edge; lower than that miscues." loading="lazy"></a><figcaption>Figure: On a striped ball, the lowest tip position is the stripe&#39;s lower edge; lower than that miscues.</figcaption></figure>
+<figure id="fig-17-lowest-tip"><a class="zoom" href="../img/17-lowest-tip.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-lowest-tip.svg" alt="On a striped ball, the lowest tip position is the stripe's lower edge; lower than that miscues." width="440" height="267" loading="lazy"></a><figcaption>Figure: On a striped ball, the lowest tip position is the stripe&#39;s lower edge; lower than that miscues.</figcaption></figure>
 
-<h3 id="step-7-four-things-that-keep-the-tip-on-target">Step 7. Four things that keep the tip on target</h3>
+<h3 id="step-7">Step 7. Four things that keep the tip on target</h3>
 <ul>
 <li>Keep the cue as level as you can.</li>
 <li>Pull back slowly → do not rush the change of direction → speed up smoothly through the ball.</li>
 <li>Keep the grip and the whole arm relaxed for the entire stroke.</li>
 <li>Keep head, body and elbow still. Finish the stroke before you pull the cue away.</li>
 </ul>
-<h3 id="step-8-mistake-result-fix">Step 8. Mistake → result → fix</h3>
+<h3 id="step-8">Step 8. Mistake → result → fix</h3>
 <ul>
 <li>Tighten the grip → the tip dips → the ball is scooped into the air. Fix: loose grip.</li>
 <li>Tense the whole arm → the cue lifts → the tip hits higher → little or no draw. Fix: relaxed arm.</li>
@@ -85,14 +85,14 @@
 <li>Raise the back of the cue → the ball is driven into the table → backspin is lost at once. Fix: level cue.</li>
 <li>You think you hit low, but you did not. Check: use a striped ball and look at the chalk mark after the shot.</li>
 </ul>
-<h2 id="part-3-how-far-it-comes-back">Part 3. How far it comes back <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-9-longer-stroke-farther-back">Step 9. Longer stroke = farther back</h3>
+<h2 id="part-3">Part 3. How far it comes back <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-9">Step 9. Longer stroke = farther back</h3>
 <ul>
 <li>Longer stroke → more speed → more backspin left at the hit → farther back.</li>
 <li>→ Same low tip on every shot; change only the stroke length.</li>
 <li>Ending within a ball or two of the target is good. Exact draw distance is very hard.</li>
 </ul>
-<h3 id="step-10-the-1-8-rule">Step 10. The 1/8 rule</h3>
+<h3 id="step-10">Step 10. The 1/8 rule</h3>
 <ul>
 <li>Split your <strong>bridge length</strong> (the length of cue from your front hand to the cue ball) into 8 parts.</li>
 <li>Each <strong>diamond</strong> (mark on the rail) between the two balls → pull back 1 more part.</li>
@@ -100,42 +100,42 @@
 <li>Example: balls 2 diamonds apart, come back 1 diamond → 2 + 1 = 3 parts.</li>
 <li>The numbers change with the player and the table → test them on yours.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-eighth-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-eighth-rule.svg" alt="The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls." loading="lazy"></a><figcaption>Figure: The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls.</figcaption></figure>
+<figure id="fig-18-eighth-rule"><a class="zoom" href="../img/18-eighth-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-eighth-rule.svg" alt="The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls." width="100000" height="88348" loading="lazy"></a><figcaption>Figure: The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls.</figcaption></figure>
 
-<h3 id="step-11-when-the-balls-are-close-together">Step 11. When the balls are close together</h3>
+<h3 id="step-11">Step 11. When the balls are close together</h3>
 <ul>
 <li>Balls close together → you can keep the stroke the same and change only the tip height.</li>
 <li>Lower tip → farther back.</li>
 <li>To come back only a little (<strong>stun back</strong>) → find the tip height for a stop shot → lower it a touch → hit a little firmer.</li>
 </ul>
-<h2 id="part-4-which-way-it-comes-back-on-a-cut">Part 4. Which way it comes back on a cut <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-the-two-extremes">Step 12. The two extremes</h3>
+<h2 id="part-4">Part 4. Which way it comes back on a cut <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. The two extremes</h3>
 <ul>
 <li>A <strong>cut shot</strong> = a shot that is not straight: the object ball leaves at an angle. That angle is the <strong>cut angle</strong>.</li>
 <li>Cut angle = 0 → the cue ball comes straight back along the line it came in on.</li>
 <li>The <strong>tangent line</strong> = the line at a right angle to the object ball&#39;s path.</li>
 <li>A very thin cut → backspin does almost nothing → the cue ball follows the tangent line.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-extremes.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-extremes.svg" alt="The two extremes: at cut angle 0 draw comes straight back; on a very thin cut the cue ball stays on the tangent line." loading="lazy"></a><figcaption>Figure: The two extremes: at cut angle 0 draw comes straight back; on a very thin cut the cue ball stays on the tangent line.</figcaption></figure>
+<figure id="fig-17-extremes"><a class="zoom" href="../img/17-extremes.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-extremes.svg" alt="The two extremes: at cut angle 0 draw comes straight back; on a very thin cut the cue ball stays on the tangent line." width="204000" height="72366" loading="lazy"></a><figcaption>Figure: The two extremes: at cut angle 0 draw comes straight back; on a very thin cut the cue ball stays on the tangent line.</figcaption></figure>
 
-<h3 id="step-13-in-between-3-times-the-angle">Step 13. In between: 3-times-the-angle</h3>
+<h3 id="step-13">Step 13. In between: 3-times-the-angle</h3>
 <ul>
 <li>Cut angle from 0 to about 40° → the cue ball comes back <strong>3 × the cut angle</strong> off the line it came in on.</li>
 <li>Example: a 10° cut → it comes back 30° off that line.</li>
 <li>A <strong>half-ball hit</strong> (center of the cue ball aimed at the edge of the object ball) is a 30° cut.</li>
 <li>→ Half-ball hit: 3 × 30 = 90° → the cue ball leaves at a right angle.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-three-times.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-three-times.svg" alt="Good action draw comes back 3 × the cut angle off the line it came in on: 10° → 30°, half-ball (30°) → 90°." loading="lazy"></a><figcaption>Figure: Good action draw comes back 3 × the cut angle off the line it came in on: 10° → 30°, half-ball (30°) → 90°.</figcaption></figure>
+<figure id="fig-17-three-times"><a class="zoom" href="../img/17-three-times.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-three-times.svg" alt="Good action draw comes back 3 × the cut angle off the line it came in on: 10° → 30°, half-ball (30°) → 90°." width="204000" height="91879" loading="lazy"></a><figcaption>Figure: Good action draw comes back 3 × the cut angle off the line it came in on: 10° → 30°, half-ball (30°) → 90°.</figcaption></figure>
 
-<h3 id="step-14-the-condition-good-action-draw">Step 14. The condition: &quot;good action&quot; draw</h3>
+<h3 id="step-14">Step 14. The condition: &quot;good action&quot; draw</h3>
 <ul>
 <li>The rule holds only for &quot;good action&quot; draw.</li>
 <li>&quot;Good action&quot; = enough backspin to get that right angle on a half-ball hit.</li>
 <li>Less backspin → less than 3 times → closer to the tangent line.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-good-action.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-good-action.svg" alt="Good action: 90° on a half-ball hit. Less backspin: less than 3 times, closer to the tangent line." loading="lazy"></a><figcaption>Figure: Good action: 90° on a half-ball hit. Less backspin: less than 3 times, closer to the tangent line.</figcaption></figure>
+<figure id="fig-17-good-action"><a class="zoom" href="../img/17-good-action.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-good-action.svg" alt="Good action: 90° on a half-ball hit. Less backspin: less than 3 times, closer to the tangent line." width="520" height="357" loading="lazy"></a><figcaption>Figure: Good action: 90° on a half-ball hit. Less backspin: less than 3 times, closer to the tangent line.</figcaption></figure>
 
-<h3 id="step-15-how-to-see-it-at-the-table">Step 15. How to see it at the table</h3>
+<h3 id="step-15">Step 15. How to see it at the table</h3>
 <ul>
 <li>The <strong>ghost ball</strong> = where the cue ball will be when it touches the object ball.</li>
 <li>Two lines start there: the line back to the cue ball, and the pocket line extended backward.</li>
@@ -143,9 +143,9 @@
 <li>Copy the slice two more times, continuing on the far side of the pocket line.</li>
 <li>→ The outer edge of the third slice is the direction the cue ball comes back.</li>
 </ul>
-<figure><a class="zoom" href="../img/17-pie-slice.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-pie-slice.svg" alt="Cut c = 15°: copy the slice c two more times; the edge of the 3rd slice is the draw path (3 × 15° = 45°)." loading="lazy"></a><figcaption>Figure: Cut c = 15°: copy the slice c two more times; the edge of the 3rd slice is the draw path (3 × 15° = 45°).</figcaption></figure>
+<figure id="fig-17-pie-slice"><a class="zoom" href="../img/17-pie-slice.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/17-pie-slice.svg" alt="Cut c = 15°: copy the slice c two more times; the edge of the 3rd slice is the draw path (3 × 15° = 45°)." width="696" height="409" loading="lazy"></a><figcaption>Figure: Cut c = 15°: copy the slice c two more times; the edge of the 3rd slice is the draw path (3 × 15° = 45°).</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Power draw.</strong> A long way back from far away. Use a longer bridge. Do not hit at the miscue limit: the most draw comes at about 70–80% of the way from center down to that limit. → <a href="https://drdavepoolinfo.com/faq/draw/power/" target="_blank" rel="noopener">power draw</a>, <a href="https://drdavepoolinfo.com/faq/draw/physics-advice/" target="_blank" rel="noopener">physics-based advice</a></li>
 <li><strong>Cloth.</strong> Slick, clean cloth → less backspin rubbed off → easier draw. Sticky or dirty cloth → the opposite. → <a href="https://drdavepoolinfo.com/faq/draw/cloth-effects/" target="_blank" rel="noopener">cloth effects</a></li>
@@ -153,13 +153,13 @@
 <li><strong>Bridge length.</strong> Longer → more smooth power, but the tip lands less exactly. Each player has their own best length. → <a href="https://drdavepoolinfo.com/faq/draw/bridge-length/" target="_blank" rel="noopener">bridge length</a></li>
 <li><strong>Heavy or light cue.</strong> Makes very little difference. → <a href="https://drdavepoolinfo.com/faq/draw/cue-weight-effects/" target="_blank" rel="noopener">cue weight</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Side pocket drill.</strong> Pocket the object ball in a side pocket and draw the cue ball back into the opposite side pocket. Five in a row → put the balls farther apart. (<a href="https://youtu.be/5WPOf3ECEe4" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Distance ladder.</strong> Same low tip on every shot. Start with a very short stroke → make each one a little longer. Mark each target. (<a href="https://youtu.be/r9thdkaIyzs" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Draw challenge.</strong> Come back a little → back to 1 rail → 2 rails → 3 rails. Build up slowly. (<a href="https://drdavepoolinfo.com/resource_files/draw_challenge_drill.pdf" target="_blank" rel="noopener">drill sheet</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>You aim very low but the cue ball still goes forward after the hit. What are two possible causes?</li>
 <li>The balls are 3 diamonds apart and you want to come back 2 diamonds. By the 1/8 rule, how many parts do you pull back?</li>

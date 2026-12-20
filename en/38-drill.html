@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>38. Drills · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,44 +21,44 @@
 <li>This sheet does not list his drills. It shows how to run a drill so that it teaches, and which few to start with.</li>
 <li>Then it shows how his exams and run-out systems turn drills into a measure of your level.</li>
 </ul>
-<h2 id="part-1-what-a-drill-is-for-and-how-to-run-one">Part 1. What a drill is for, and how to run one <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-a-drill-isolates-one-skill">Step 1. A drill isolates one skill</h3>
+<h2 id="part-1">Part 1. What a drill is for, and how to run one <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. A drill isolates one skill</h3>
 <ul>
 <li>Just running balls → you do not meet the full range of shots that come up in games.</li>
 <li>Just running balls → more time on what you already do well, less on what needs work.</li>
 <li>A drill = structured practice toward one specific goal.</li>
 <li>→ A drill puts your practice time on the skill that helps your game most.</li>
 </ul>
-<h3 id="step-2-the-drill-must-sit-at-your-limit">Step 2. The drill must sit at your limit</h3>
+<h3 id="step-2">Step 2. The drill must sit at your limit</h3>
 <ul>
 <li>Effective practice has two ingredients: repetition, and a challenge at your limits.</li>
 <li>A drill should push you &quot;just beyond your skill level and comfort zone&quot;.</li>
 <li>You fail much more than half of the attempts → the drill is too difficult for you.</li>
 <li>→ It then helps less than a drill that pushes you past your limit, but not too far.</li>
 </ul>
-<h3 id="step-3-progressive-practice-the-drill-finds-your-limit">Step 3. Progressive practice: the drill finds your limit</h3>
+<h3 id="step-3">Step 3. Progressive practice: the drill finds your limit</h3>
 <ul>
 <li><strong>Progressive practice</strong> = a drill whose difficulty adjusts automatically to your ability.</li>
 <li>The rule: success → the next shot is a little harder. Miss → the next shot is a little easier.</li>
 <li>&quot;A little&quot; is one small step: a ball moved one diamond, or half a diamond.</li>
 <li>→ Where you end up after many attempts is a good indicator of your skill at that shot.</li>
 </ul>
-<h3 id="step-4-a-score-written-down">Step 4. A score, written down</h3>
+<h3 id="step-4">Step 4. A score, written down</h3>
 <ul>
 <li>A progressive drill ends in a number: your final position after a set number of shots, such as 10.</li>
 <li>Other drills are scored by counting: successes out of a fixed number of attempts, or successes in a row.</li>
 <li>Log every score with its date → you can see how you improve over time.</li>
 <li>Set a target score → something to work toward, and a little competitive pressure.</li>
 </ul>
-<h3 id="step-5-when-to-move-on-and-what-to-do-when-stuck">Step 5. When to move on, and what to do when stuck</h3>
+<h3 id="step-5">Step 5. When to move on, and what to do when stuck</h3>
 <ul>
 <li>One pass mark he uses: at least 3 successes out of 5 attempts → go on to the next, harder shot.</li>
 <li>A stricter one: 5 in a row. After that, count your longest run and try to beat it next time.</li>
 <li>A shot gives you a lot of trouble → loosen its target. His example: reach within one diamond of the corner, with no need to scratch.</li>
 <li>You routinely score high at one level → skip it in future and go straight to a harder level.</li>
 </ul>
-<h2 id="part-2-first-drills-one-per-basic-skill">Part 2. First drills, one per basic skill <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-6-stroke-mofudat">Step 6. Stroke: MoFUDAT</h3>
+<h2 id="part-2">Part 2. First drills, one per basic skill <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-6">Step 6. Stroke: MoFUDAT</h3>
 <ul>
 <li>Goal: test aim, tip placement and stroke with no object ball. Trains → <a href="10-stroke.html">10. Stroke</a>.</li>
 <li>Setup: shoot the cue ball along a diamond line to the far end rail and back. A golf tee on that rail is the target.</li>
@@ -66,9 +66,9 @@
 <li>Reading a miss: wrong spot on the rail → aim. Right spot, but it returns to one side → sidespin toward that side.</li>
 <li>Score: good hits out of 10. Harder: use backspin, then more speed. (<a href="https://drdavepoolinfo.com/resource_files/MoFUDAT_centerline_stroke_drill.pdf" target="_blank" rel="noopener">drill sheet</a>, <a href="https://youtu.be/D3oj9lte_5o" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-mofudat.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-mofudat.svg" alt="MoFUDAT: up to the far rail and straight back to the tip; sidespin brings it back to that side." loading="lazy"></a><figcaption>Figure: MoFUDAT: up to the far rail and straight back to the tip; sidespin brings it back to that side.</figcaption></figure>
+<figure id="fig-38-mofudat"><a class="zoom" href="../img/38-mofudat.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-mofudat.svg" alt="MoFUDAT: up to the far rail and straight back to the tip; sidespin brings it back to that side." width="912" height="642" loading="lazy"></a><figcaption>Figure: MoFUDAT: up to the far rail and straight back to the tip; sidespin brings it back to that side.</figcaption></figure>
 
-<h3 id="step-7-straight-shots-aim-alignment-and-stroke-together">Step 7. Straight shots: aim, alignment and stroke together</h3>
+<h3 id="step-7">Step 7. Straight shots: aim, alignment and stroke together</h3>
 <ul>
 <li>Goal: deliver a straight line when there is a ball to pocket. Trains → <a href="11-eyes.html">11. Eyes</a>, <a href="12-aiming.html">12. Aiming</a>.</li>
 <li>For beginners: shoot a row of balls into a corner pocket, bridging on the rail. Cannot make 10 in a row → he suggests an instructor.</li>
@@ -76,9 +76,9 @@
 <li>Why a stop shot: aim off → the cue ball does not stop in place. Sidespin → it shows clearly.</li>
 <li>Pass: 10 in a row; any miss → start over. Then add balls and distance. (<a href="https://youtu.be/D3oj9lte_5o" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-stop-check.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-stop-check.svg" alt="A straight stop shot shows every error: a good stroke stops on the spot; drifting sideways means aim was off; spinning in place means sidespin." loading="lazy"></a><figcaption>Figure: A straight stop shot shows every error: a good stroke stops on the spot; drifting sideways means aim was off; spinning in place means sidespin.</figcaption></figure>
+<figure id="fig-38-stop-check"><a class="zoom" href="../img/38-stop-check.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-stop-check.svg" alt="A straight stop shot shows every error: a good stroke stops on the spot; drifting sideways means aim was off; spinning in place means sidespin." width="203000" height="111806" loading="lazy"></a><figcaption>Figure: A straight stop shot shows every error: a good stroke stops on the spot; drifting sideways means aim was off; spinning in place means sidespin.</figcaption></figure>
 
-<h3 id="step-8-stop-follow-draw-one-drill-nine-shots">Step 8. Stop, follow, draw: one drill, nine shots</h3>
+<h3 id="step-8">Step 8. Stop, follow, draw: one drill, nine shots</h3>
 <ul>
 <li>Goal: stop, follow and draw &quot;with accuracy and control&quot;. He calls it the most useful drill in pool.</li>
 <li>Shots 1 to 6: cue ball one diamond in front of a side pocket. Ball 1 at the table center, ball 2 one diamond from the far side pocket.</li>
@@ -86,9 +86,9 @@
 <li>Shots 7 to 9: the same three on a long shot along the table diagonal. See the diagram.</li>
 <li>Pass: 3 out of 5 → next shot. Trains → <a href="15-stun.html">15. Stun</a>, <a href="16-follow.html">16. Follow</a>, <a href="17-draw.html">17. Draw</a>. (<a href="https://drdavepoolinfo.com/resource_files/stop_follow_draw_drill.pdf" target="_blank" rel="noopener">drill sheet</a>, <a href="https://youtu.be/xUA1lsGKEAc" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-stop-follow-draw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-stop-follow-draw.svg" alt="Two set-ups. Shots 1 to 6: from C1 on ball 1 or ball 2 (one at a time) into side pocket P1. Shots 7 to 9: from C2 on ball 3 into corner pocket P3." loading="lazy"></a><figcaption>Figure: Two set-ups. Shots 1 to 6: from C1 on ball 1 or ball 2 (one at a time) into side pocket P1. Shots 7 to 9: from C2 on ball 3 into corner pocket P3.</figcaption></figure>
+<figure id="fig-38-stop-follow-draw"><a class="zoom" href="../img/38-stop-follow-draw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-stop-follow-draw.svg" alt="Two set-ups. Shots 1 to 6: from C1 on ball 1 or ball 2 (one at a time) into side pocket P1. Shots 7 to 9: from C2 on ball 3 into corner pocket P3." width="100000" height="129871" loading="lazy"></a><figcaption>Figure: Two set-ups. Shots 1 to 6: from C1 on ball 1 or ball 2 (one at a time) into side pocket P1. Shots 7 to 9: from C2 on ball 3 into corner pocket P3.</figcaption></figure>
 
-<h3 id="step-9-cue-ball-direction-the-wagon-wheel">Step 9. Cue ball direction: the wagon wheel</h3>
+<h3 id="step-9">Step 9. Cue ball direction: the wagon wheel</h3>
 <ul>
 <li>Goal: pocket the same ball and send the cue ball in ten different directions. Trains → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>.</li>
 <li>Setup: object ball near a side pocket, pocketed in that pocket. Ten target balls sit along the rails: see the diagram.</li>
@@ -96,9 +96,9 @@
 <li>Tools: the peace sign for a rolling cue ball, the tangent line for stun, 3-times-the-angle for draw.</li>
 <li>Score: 2 attempts at each target, 1 point for pocketing the ball and hitting the target. 20 at most. (<a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">exam sheet, drill F7</a>, <a href="https://youtu.be/L4xrprj_t10" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-wagon-wheel.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-wagon-wheel.svg" alt="Wagon wheel (F7): pocket the object ball in the side pocket and send the cue ball to each of ten target balls (white rings)." loading="lazy"></a><figcaption>Figure: Wagon wheel (F7): pocket the object ball in the side pocket and send the cue ball to each of ten target balls (white rings).</figcaption></figure>
+<figure id="fig-38-wagon-wheel"><a class="zoom" href="../img/38-wagon-wheel.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-wagon-wheel.svg" alt="Wagon wheel (F7): pocket the object ball in the side pocket and send the cue ball to each of ten target balls (white rings)." width="686" height="554" loading="lazy"></a><figcaption>Figure: Wagon wheel (F7): pocket the object ball in the side pocket and send the cue ball to each of ten target balls (white rings).</figcaption></figure>
 
-<h3 id="step-10-position-the-target-drill">Step 10. Position: the target drill</h3>
+<h3 id="step-10">Step 10. Position: the target drill</h3>
 <ul>
 <li>Goal: pocket a ball and leave the cue ball in a chosen place. He says: &quot;This is what pool is all about.&quot;</li>
 <li>It needs direction (Step 9) and distance together. Trains → <a href="18-speed.html">18. Speed control</a>, <a href="20-cue-ball-control.html">20. Cue ball control</a>.</li>
@@ -106,17 +106,17 @@
 <li>Setup: one fixed shot into a corner pocket, five target places: see the diagram. Any path, any number of rails.</li>
 <li>Score: 4 attempts at each target. Good = ball pocketed, cue ball within or overlapping the target. 20 at most. (<a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">exam sheet, drill F8</a>, <a href="https://youtu.be/0NQmuVuTD8I" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-target.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-target.svg" alt="Target drill (F8): pocket the 1 in the corner and leave the cue ball on targets 1 to 5; one example path to target 1." loading="lazy"></a><figcaption>Figure: Target drill (F8): pocket the 1 in the corner and leave the cue ball on targets 1 to 5; one example path to target 1.</figcaption></figure>
+<figure id="fig-38-target"><a class="zoom" href="../img/38-target.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-target.svg" alt="Target drill (F8): pocket the 1 in the corner and leave the cue ball on targets 1 to 5; one example path to target 1." width="900" height="555" loading="lazy"></a><figcaption>Figure: Target drill (F8): pocket the 1 in the corner and leave the cue ball on targets 1 to 5; one example path to target 1.</figcaption></figure>
 
-<h2 id="part-3-the-billiard-university-exams-a-test-of-level">Part 3. The Billiard University exams: a test of level <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-11-an-exam-a-fixed-set-of-scored-drills">Step 11. An exam = a fixed set of scored drills</h3>
+<h2 id="part-3">Part 3. The Billiard University exams: a test of level <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-11">Step 11. An exam = a fixed set of scored drills</h3>
 <ul>
 <li>The <strong>Billiard University (BU) exams</strong> are free sets of scored drills. He calls them a &quot;pool workout&quot;.</li>
 <li>The setups and the scoring are fixed → it is the same test every time → you can compare scores over time.</li>
 <li>There are ten exams. Exam I (fundamentals) and Exam II (skills) together give your rating.</li>
 <li>Each of those two takes about 40 to 60 minutes. A 9-foot table is recommended: the exams were designed for one.</li>
 </ul>
-<h3 id="step-12-exam-i-eight-drills-100-points">Step 12. Exam I: eight drills, 100 points</h3>
+<h3 id="step-12">Step 12. Exam I: eight drills, 100 points</h3>
 <ul>
 <li>F1 cut, F2 stop, F3 follow, F4 draw, F5 stun: five progressive drills (Step 3), 10 points each.</li>
 <li>F6 ball pocketing: 10 different shots, one attempt at each, 10 points.</li>
@@ -124,7 +124,7 @@
 <li>→ 5 × 10 + 10 + 20 + 20 = 100.</li>
 <li>They train: F1, F6 → <a href="12-aiming.html">12. Aiming</a>, <a href="13-cut.html">13. Cut shot</a>. F2, F5 → <a href="15-stun.html">15. Stun</a>. F3 → <a href="16-follow.html">16. Follow</a>. F4 → <a href="17-draw.html">17. Draw</a>.</li>
 </ul>
-<h3 id="step-13-the-progressive-scoring-rule-in-numbers">Step 13. The progressive scoring rule, in numbers</h3>
+<h3 id="step-13">Step 13. The progressive scoring rule, in numbers</h3>
 <ul>
 <li>Seven positions, from 1 (easiest) to 7 (hardest). You start at 4 and take 10 shots.</li>
 <li>Success → up one position. Miss → down one. At 7 a success keeps you at 7; at 1 a miss keeps you at 1.</li>
@@ -132,9 +132,9 @@
 <li>Score = position after the 10th shot + bonus, with a maximum of 10.</li>
 <li>Example, F2: position n = cue ball n diamonds from the end rail. The object ball sits half a diamond from the corner pocket.</li>
 </ul>
-<figure><a class="zoom" href="../img/38-progressive.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-progressive.svg" alt="Drill F2: start at position 4; a success moves the cue ball one diamond farther back, a miss one diamond closer." loading="lazy"></a><figcaption>Figure: Drill F2: start at position 4; a success moves the cue ball one diamond farther back, a miss one diamond closer.</figcaption></figure>
+<figure id="fig-38-progressive"><a class="zoom" href="../img/38-progressive.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-progressive.svg" alt="Drill F2: start at position 4; a success moves the cue ball one diamond farther back, a miss one diamond closer." width="912" height="337" loading="lazy"></a><figcaption>Figure: Drill F2: start at position 4; a success moves the cue ball one diamond farther back, a miss one diamond closer.</figcaption></figure>
 
-<h3 id="step-14-from-two-exam-scores-to-a-level">Step 14. From two exam scores to a level</h3>
+<h3 id="step-14">Step 14. From two exam scores to a level</h3>
 <ul>
 <li>Your Exam I score picks your Exam II: 0–49 → Bachelors, 50–69 → Masters, 70–100 → Doctorate.</li>
 <li>Exam II = ten skill drills (S1–S10): line of balls, rail cuts, 9-ball and 8-ball patterns, safety, kick, bank, elevated cue, jump or massé, break.</li>
@@ -142,7 +142,7 @@
 <li><strong>BU score</strong> = Exam I score + Exam II score. The highest possible is 200.</li>
 <li>What a BU score means as a rating → <a href="40-rating.html">40. Player ratings</a>.</li>
 </ul>
-<h3 id="step-15-from-a-score-to-the-next-drill">Step 15. From a score to the next drill</h3>
+<h3 id="step-15">Step 15. From a score to the next drill</h3>
 <ul>
 <li>How to build a session around an exam, and where a novice starts → <a href="05-advice.html">05. Advice</a>, Step 8.</li>
 <li>The score of each drill shows where you are weak. That drill is your next practice.</li>
@@ -150,17 +150,17 @@
 <li>Weak cue ball control → drills F7 and F8.</li>
 <li>Weak position and pattern play → the run-out systems in Part 4.</li>
 </ul>
-<h2 id="part-4-drill-systems-for-running-out">Part 4. Drill systems for running out <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-16-the-simplest-run-out-drill-three-balls">Step 16. The simplest run-out drill: three balls</h3>
+<h2 id="part-4">Part 4. Drill systems for running out <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-16">Step 16. The simplest run-out drill: three balls</h3>
 <ul>
 <li><strong>Run out</strong> = pocket all the balls in one turn. This drill trains → <a href="20-cue-ball-control.html">20. Cue ball control</a>, <a href="28-strategy.html">28. Strategy</a>.</li>
 <li>Throw three balls onto the table at random. Take ball in hand. Pocket them in <strong>rotation</strong> (in numerical order).</li>
 <li>Score: how many layouts you run out of a fixed number, such as 20.</li>
 <li>Pass: 18 to 20 runs out of 20 → add a fourth ball, and later more. (<a href="https://drdavepoolinfo.com/faq/drill/3-ball/" target="_blank" rel="noopener">page</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/38-three-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-three-ball.svg" alt="Three-ball drill: ball in hand, pocket 1, 2, 3 in order, playing position for each next ball." loading="lazy"></a><figcaption>Figure: Three-ball drill: ball in hand, pocket 1, 2, 3 in order, playing position for each next ball.</figcaption></figure>
+<figure id="fig-38-three-ball"><a class="zoom" href="../img/38-three-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/38-three-ball.svg" alt="Three-ball drill: ball in hand, pocket 1, 2, 3 in order, playing position for each next ball." width="912" height="568" loading="lazy"></a><figcaption>Figure: Three-ball drill: ball in hand, pocket 1, 2, 3 in order, playing position for each next ball.</figcaption></figure>
 
-<h3 id="step-17-the-runout-drill-system-the-same-idea-on-a-ladder">Step 17. The Runout Drill System: the same idea on a ladder</h3>
+<h3 id="step-17">Step 17. The Runout Drill System: the same idea on a ladder</h3>
 <ul>
 <li><strong>RDS</strong> (Runout Drill System) = 16 break-and-run challenges, each level harder than the last. It is BU Exam IV.</li>
 <li>Every rack: a <strong>break</strong> (the opening shot), then ball in hand. After that, a miss or a scratch ends the run.</li>
@@ -168,7 +168,7 @@
 <li>You fail 3 racks in a row → down one level. Otherwise you stay.</li>
 <li>A session is 30 minutes to an hour. Your ending level is a good indicator of your playing ability. (<a href="https://billiarduniversity.org/documents/BU_Exam-IV_Runout_Drill_System.pdf" target="_blank" rel="noopener">instructions</a>, <a href="https://youtu.be/zh4Ns_r0zeY" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h3 id="step-18-what-makes-a-level-harder">Step 18. What makes a level harder</h3>
+<h3 id="step-18">Step 18. What makes a level harder</h3>
 <ul>
 <li>Three things change from level to level: how many balls, how many extra times you get ball in hand, and the order.</li>
 <li>Level 2: 6 balls, any order, ball in hand on every shot. Levels 3, 4, 5: only 3, 2, 1 extra times.</li>
@@ -176,7 +176,7 @@
 <li>The other levels mix these: racks of 7, 9 or 15 balls, some of them under 8-ball or 9-ball rules.</li>
 <li>First time: start at a level where you are confident of running 2 racks out of 3.</li>
 </ul>
-<h3 id="step-19-the-placement-pool-challenge-fixed-layouts">Step 19. The Placement Pool Challenge: fixed layouts</h3>
+<h3 id="step-19">Step 19. The Placement Pool Challenge: fixed layouts</h3>
 <ul>
 <li>In RDS the break makes a new layout every time. <strong>PPC</strong> (Placement Pool Challenge, BU Exam V) has 18 fixed layouts, with no break.</li>
 <li>To learn: run one layout as often as you need to get out. Then watch his solution for that layout only. Repeat until confident.</li>
@@ -184,7 +184,7 @@
 <li>A perfect 100 takes 108 shots in a row without a miss.</li>
 <li>Layouts: <a href="https://billiarduniversity.org/documents/BU_Exam-V_Placement_Pool_Challenge.pdf" target="_blank" rel="noopener">exam sheet</a>. Solutions: <a href="https://youtu.be/k0MLqZWPjVM" target="_blank" rel="noopener">part 1</a>, <a href="https://youtu.be/p7jzfMagRIo" target="_blank" rel="noopener">part 2</a>, <a href="https://youtu.be/UUuMRvJ0yGQ" target="_blank" rel="noopener">part 3</a>.</li>
 </ul>
-<h3 id="step-20-every-miss-becomes-a-new-drill">Step 20. Every miss becomes a new drill</h3>
+<h3 id="step-20">Step 20. Every miss becomes a new drill</h3>
 <ul>
 <li>You miss, or get poor <strong>position</strong> (where the cue ball ends up for the next shot) → practise that shot as a separate drill.</li>
 <li>Repeat it until you know why you missed. Change it slightly to get more practice.</li>
@@ -192,7 +192,7 @@
 <li>Keep track of the shots that fail in real games too → they are your next custom drills.</li>
 <li>→ Run-out drills find the weakness; single-skill drills repair it. That is Step 1 again.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Pro version of Exam I.</strong> Keep every bonus point: up to 14 on each progressive drill, 120 in all. Not accepted for a diploma. This is why he scores 12 on a drill in his videos. → <a href="https://billiarduniversity.org/testing/exams/" target="_blank" rel="noopener">exams page</a></li>
 <li><strong>Diplomas.</strong> A BU score of 55 or more earns a diploma, from Bachelors up to Doctorate with Honors (180–200). A Doctorate needs a 9-foot table. → <a href="https://billiarduniversity.org/documents/BU_Exam_Instructions.pdf" target="_blank" rel="noopener">exam instructions</a></li>
@@ -211,14 +211,14 @@
 <li><strong>Other rating drills.</strong> Equal Offense, the Fargo drill, playing the ghost. → <a href="https://drdavepoolinfo.com/faq/drill/equal-offense/" target="_blank" rel="noopener">Equal Offense</a>, <a href="https://drdavepoolinfo.com/faq/drill/fargo/" target="_blank" rel="noopener">Fargo drill</a>, <a href="40-rating.html">40. Player ratings</a></li>
 <li><strong>All his drills, sorted by skill.</strong> → <a href="https://drdavepoolinfo.com/resources/drills/" target="_blank" rel="noopener">drills and exercises</a>, <a href="https://drdavepoolinfo.com/faq/drill/" target="_blank" rel="noopener">drill index</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Mark the table.</strong> Self-adhesive hole-reinforcement labels (&quot;donuts&quot;) mark ball positions you use again. Tap the ball down to dent the cloth, stick the donut on the mark, then roll the ball onto it toward you. They peel off cleanly. (<a href="https://youtu.be/L4xrprj_t10" target="_blank" rel="noopener">video</a>, <a href="https://billiarduniversity.org/documents/BU_Table_Setup_Instructions.pdf" target="_blank" rel="noopener">where the exam donuts go</a>)</li>
 <li><strong>First session.</strong> Steps 6, 7 and 8 in that order: MoFUDAT, the line of stop shots, then shots 1 to 6 of the stop/follow/draw drill. Write every result in a log. (<a href="https://drdavebilliards.com/documents/vepp/drill_log_sheet.pdf" target="_blank" rel="noopener">log sheet</a>)</li>
 <li><strong>One shot, run as a progressive drill.</strong> Take shot 5 of the stop/follow/draw drill. After each success move the object ball half a diamond farther away; after each miss, half a diamond closer. Note where you are after a set number of shots. (<a href="https://youtu.be/xUA1lsGKEAc" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>One RDS session.</strong> Thirty minutes to an hour, by the rules of Steps 17 and 18. Write down your ending level. (<a href="https://billiarduniversity.org/documents/BU_Exam-IV_Runout_Drill_System.pdf" target="_blank" rel="noopener">instructions</a>, <a href="https://billiarduniversity.org/documents/BU_Exam-IV_Historical_Log.pdf" target="_blank" rel="noopener">log</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>In an Exam I progressive drill you make the first eight shots. The rules say you may stop there. Why?</li>
 <li>You try one drill shot ten times and make it twice. What does that tell you, and what are two things he would have you do?</li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>03. Pool rules · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>The &quot;official rules of pool&quot; are the WPA World Standardized Rules: documented, complete, and the same worldwide.</li>
 <li>Bar rules change from bar to bar, and league rules differ a little → learn the official rules first.</li>
 </ul>
-<h2 id="part-1-rules-that-every-game-shares">Part 1. Rules that every game shares <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-a-legal-shot">Step 1. A legal shot</h3>
+<h2 id="part-1">Part 1. Rules that every game shares <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. A legal shot</h3>
 <ul>
 <li>The <strong>tip</strong> (the end of the cue) hits the <strong>cue ball</strong> (the white ball) once only, with a forward stroke.</li>
 <li>The cue ball hits a legal <strong>object ball</strong> (any other ball) first. Which balls are legal depends on the game (Parts 2 and 3).</li>
@@ -30,7 +30,7 @@
 <li>At least one foot touches the floor at the moment of the hit.</li>
 <li>→ A legal shot = all four hold, and nothing in Step 3 happens.</li>
 </ul>
-<h3 id="step-2-a-cushion-after-the-hit-exactly">Step 2. &quot;A cushion after the hit&quot;, exactly</h3>
+<h3 id="step-2">Step 2. &quot;A cushion after the hit&quot;, exactly</h3>
 <ul>
 <li>Order matters: the cushion must be reached after the cue ball hits the object ball.</li>
 <li>Any ball may do it: the cue ball or any object ball.</li>
@@ -38,9 +38,9 @@
 <li>An object ball already <strong>frozen</strong> (touching) to a cushion: that touch does not count. Some ball must reach a cushion after the hit.</li>
 <li>Example: the frozen ball leaves the cushion and comes back to it → legal.</li>
 </ul>
-<figure><a class="zoom" href="../img/03-cushion-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-cushion-rule.svg" alt="After the hit, some ball must reach a cushion; a touch that was there before the hit does not count." loading="lazy"></a><figcaption>Figure: After the hit, some ball must reach a cushion; a touch that was there before the hit does not count.</figcaption></figure>
+<figure id="fig-03-cushion-rule"><a class="zoom" href="../img/03-cushion-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-cushion-rule.svg" alt="After the hit, some ball must reach a cushion; a touch that was there before the hit does not count." width="204000" height="159151" loading="lazy"></a><figcaption>Figure: After the hit, some ball must reach a cushion; a touch that was there before the hit does not count.</figcaption></figure>
 
-<h3 id="step-3-the-common-fouls">Step 3. The common fouls</h3>
+<h3 id="step-3">Step 3. The common fouls</h3>
 <ul>
 <li>Wrong ball first: the cue ball&#39;s first contact is not a legal object ball.</li>
 <li>Nothing pocketed and no cushion after the hit (Step 2).</li>
@@ -48,7 +48,7 @@
 <li>Anything but the tip touches or moves any ball: a hand, the cue, a shirt, hair (Step 15).</li>
 <li>Stroke fouls: double hit, push shot, scoop jump, intentional miscue. → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<h3 id="step-4-what-each-outcome-costs">Step 4. What each outcome costs</h3>
+<h3 id="step-4">Step 4. What each outcome costs</h3>
 <ul>
 <li>Legal shot, a ball legally pocketed → you shoot again.</li>
 <li>Legal shot, nothing pocketed → your <strong>inning</strong> (turn) ends. The opponent plays the cue ball where it lies.</li>
@@ -56,9 +56,9 @@
 <li>Ball in hand is a severe penalty: a foul can often cost the game, especially against a good player.</li>
 <li>→ Bar-room tricks such as a deliberate scratch or a deliberate wrong-ball hit give no advantage under official rules.</li>
 </ul>
-<figure><a class="zoom" href="../img/01-foul-bih.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/01-foul-bih.svg" alt="A foul, here a scratch: the opponent gets ball in hand anywhere on the table." loading="lazy"></a><figcaption>Figure: A foul, here a scratch: the opponent gets ball in hand anywhere on the table.</figcaption></figure>
+<figure id="fig-01-foul-bih"><a class="zoom" href="../img/01-foul-bih.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/01-foul-bih.svg" alt="A foul, here a scratch: the opponent gets ball in hand anywhere on the table." width="204000" height="134647" loading="lazy"></a><figcaption>Figure: A foul, here a scratch: the opponent gets ball in hand anywhere on the table.</figcaption></figure>
 
-<h3 id="step-5-the-break">Step 5. The break</h3>
+<h3 id="step-5">Step 5. The break</h3>
 <ul>
 <li>A game starts with the <strong>break</strong>: the first shot, played from the <strong>kitchen</strong>.</li>
 <li>Kitchen = the area behind the <strong>head string</strong>, a line across the head end of the table. The cue ball&#39;s center must be behind it.</li>
@@ -66,9 +66,9 @@
 <li>What a scratch on the break costs depends on the game (Steps 8 and 13).</li>
 <li>A lag shot often decides who breaks first → <a href="33-lag.html">33. Lag</a>. Break technique → <a href="30-break.html">30. Break</a></li>
 </ul>
-<figure><a class="zoom" href="../img/03-kitchen.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-kitchen.svg" alt="The kitchen: for the break, the cue ball's center must be behind the head string." loading="lazy"></a><figcaption>Figure: The kitchen: for the break, the cue ball&#39;s center must be behind the head string.</figcaption></figure>
+<figure id="fig-03-kitchen"><a class="zoom" href="../img/03-kitchen.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-kitchen.svg" alt="The kitchen: for the break, the cue ball's center must be behind the head string." width="416" height="538" loading="lazy"></a><figcaption>Figure: The kitchen: for the break, the cue ball&#39;s center must be behind the head string.</figcaption></figure>
 
-<h3 id="step-6-calling-shots">Step 6. Calling shots</h3>
+<h3 id="step-6">Step 6. Calling shots</h3>
 <ul>
 <li><strong>Called shot</strong> = you name the ball and the pocket before you shoot (&quot;9-ball in the corner pocket&quot;).</li>
 <li><strong>Slop</strong> = a ball pocketed by accident.</li>
@@ -76,17 +76,17 @@
 <li>No-call game: any ball pocketed on a legal shot keeps your inning going. &quot;Slop counts.&quot;</li>
 <li>8-ball and 10-ball are call-shot games. 9-ball is a no-call game.</li>
 </ul>
-<h2 id="part-2-8-ball-the-official-rules">Part 2. 8-ball: the official rules <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-the-rack-and-the-goal">Step 7. The rack and the goal</h3>
+<h2 id="part-2">Part 2. 8-ball: the official rules <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. The rack and the goal</h3>
 <ul>
 <li>All 15 object balls are racked in a triangle, the front ball on the <strong>foot spot</strong> (the marked point at the foot end).</li>
 <li>Required: the 8 in the middle, a <strong>solid</strong> (1–7) on one back corner, a <strong>stripe</strong> (9–15) on the other.</li>
 <li>The other balls go anywhere.</li>
 <li>Goal: pocket all seven balls of your group (solids or stripes), then the 8. → <a href="04-game.html">04. Games</a></li>
 </ul>
-<figure><a class="zoom" href="../img/04-racks.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/04-racks.svg" alt="The three racks on the foot spot: 8-ball, 9-ball, 10-ball." loading="lazy"></a><figcaption>Figure: The three racks on the foot spot: 8-ball, 9-ball, 10-ball.</figcaption></figure>
+<figure id="fig-04-racks"><a class="zoom" href="../img/04-racks.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/04-racks.svg" alt="The three racks on the foot spot: 8-ball, 9-ball, 10-ball." width="204000" height="209851" loading="lazy"></a><figcaption>Figure: The three racks on the foot spot: 8-ball, 9-ball, 10-ball.</figcaption></figure>
 
-<h3 id="step-8-the-break-in-8-ball">Step 8. The break in 8-ball</h3>
+<h3 id="step-8">Step 8. The break in 8-ball</h3>
 <ul>
 <li>The 8 pocketed on the break is not a win, nor a loss.</li>
 <li>The breaker (the opponent, after a scratch) chooses: spot the 8 and go on, or re-rack and break again.</li>
@@ -94,16 +94,16 @@
 <li>Scratch on the break → the opponent gets ball in hand in the kitchen only.</li>
 <li>From the kitchen, the cue ball must cross the head string before it touches an object ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/03-spot-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-spot-ball.svg" alt="Spotting a ball: on the foot spot, or frozen directly behind the ball that is there, toward the foot rail." loading="lazy"></a><figcaption>Figure: Spotting a ball: on the foot spot, or frozen directly behind the ball that is there, toward the foot rail.</figcaption></figure>
+<figure id="fig-03-spot-ball"><a class="zoom" href="../img/03-spot-ball.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-spot-ball.svg" alt="Spotting a ball: on the foot spot, or frozen directly behind the ball that is there, toward the foot rail." width="100000" height="61716" loading="lazy"></a><figcaption>Figure: Spotting a ball: on the foot spot, or frozen directly behind the ball that is there, toward the foot rail.</figcaption></figure>
 
-<h3 id="step-9-open-table-then-groups">Step 9. Open table, then groups</h3>
+<h3 id="step-9">Step 9. Open table, then groups</h3>
 <ul>
 <li>After the break the table is <strong>open</strong>: nobody owns solids or stripes yet, whatever went in on the break.</li>
 <li>Open table: the cue ball may hit any ball except the 8 first, to pocket any called ball.</li>
 <li>You get a group when you legally pocket a called ball of that group.</li>
 <li>From then on, the cue ball must hit a ball of your group first on every shot.</li>
 </ul>
-<h3 id="step-10-calling-in-8-ball">Step 10. Calling in 8-ball</h3>
+<h3 id="step-10">Step 10. Calling in 8-ball</h3>
 <ul>
 <li>Call the ball and the pocket. An obvious shot needs no words.</li>
 <li>Always call these, even when they look obvious to you: combinations, caroms, kisses, kicks, banks.</li>
@@ -111,7 +111,7 @@
 <li>Called ball not in the called pocket → your inning ends. Any other ball that dropped stays down.</li>
 <li>You may call &quot;safety&quot; before a shot → your inning ends after it, even if you pocket a ball.</li>
 </ul>
-<h3 id="step-11-winning-and-losing">Step 11. Winning and losing</h3>
+<h3 id="step-11">Step 11. Winning and losing</h3>
 <ul>
 <li>Win: your group is cleared, then the 8 goes in the called pocket on a shot with no foul.</li>
 <li>Lose: the 8 is pocketed before your group is cleared.</li>
@@ -119,36 +119,36 @@
 <li>Lose: the 8 is driven off the table at any time.</li>
 <li>Not a loss: you miss the 8 and scratch. That is an ordinary foul.</li>
 </ul>
-<figure><a class="zoom" href="../img/03-8ball-end.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-8ball-end.svg" alt="How an 8-ball game ends: one win, four losses, and a scratch that is only a foul." loading="lazy"></a><figcaption>Figure: How an 8-ball game ends: one win, four losses, and a scratch that is only a foul.</figcaption></figure>
+<figure id="fig-03-8ball-end"><a class="zoom" href="../img/03-8ball-end.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-8ball-end.svg" alt="How an 8-ball game ends: one win, four losses, and a scratch that is only a foul." width="204000" height="414812" loading="lazy"></a><figcaption>Figure: How an 8-ball game ends: one win, four losses, and a scratch that is only a foul.</figcaption></figure>
 
-<h2 id="part-3-9-ball-the-official-rules">Part 3. 9-ball: the official rules <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-the-rack-and-the-goal">Step 12. The rack and the goal</h3>
+<h2 id="part-3">Part 3. 9-ball: the official rules <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. The rack and the goal</h3>
 <ul>
 <li>Balls 1 to 9 only, racked in a diamond shape: the 1 in front, the 9 in the middle, the rest anywhere.</li>
 <li>On every shot the cue ball must hit the lowest-numbered ball on the table first.</li>
 <li>Win: the 9 is pocketed on a legal shot, at any time, even on the break.</li>
 <li>No calling: lowest ball first + any ball in any pocket → you keep shooting.</li>
 </ul>
-<figure><a class="zoom" href="../img/04-nine-combo.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/04-nine-combo.svg" alt="9-ball: hit the lowest ball first; the 9 going in wins, even off another ball." loading="lazy"></a><figcaption>Figure: 9-ball: hit the lowest ball first; the 9 going in wins, even off another ball.</figcaption></figure>
+<figure id="fig-04-nine-combo"><a class="zoom" href="../img/04-nine-combo.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/04-nine-combo.svg" alt="9-ball: hit the lowest ball first; the 9 going in wins, even off another ball." width="516" height="544" loading="lazy"></a><figcaption>Figure: 9-ball: hit the lowest ball first; the 9 going in wins, even off another ball.</figcaption></figure>
 
-<h3 id="step-13-fouls-in-9-ball">Step 13. Fouls in 9-ball</h3>
+<h3 id="step-13">Step 13. Fouls in 9-ball</h3>
 <ul>
 <li>Any foul → ball in hand anywhere on the table. That includes a scratch on the break.</li>
 <li>The 9 pocketed on a shot with a foul, or driven off the table → it is spotted, and the opponent has ball in hand.</li>
 <li><strong>Three-foul rule</strong>: a foul on three consecutive shots → you lose the game.</li>
 <li>→ Good safeties can win a game before the 9 is ever pocketed.</li>
 </ul>
-<h3 id="step-14-the-push-out">Step 14. The push out</h3>
+<h3 id="step-14">Step 14. The push out</h3>
 <ul>
 <li>Only on the first shot after the break, the player at the table may call a <strong>push out</strong>.</li>
 <li>Push out = a legal stroke that sends the cue ball anywhere. No lowest-ball-first rule and no cushion rule.</li>
 <li>Then the opponent chooses: shoot from there, or give the shot back.</li>
 <li>Purpose: the table after a break is somewhat random; the push out gives a choice about facing it.</li>
 </ul>
-<figure><a class="zoom" href="../img/03-push-out.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-push-out.svg" alt="Push out: the cue ball may go anywhere, no ball or cushion needed; then the opponent chooses." loading="lazy"></a><figcaption>Figure: Push out: the cue ball may go anywhere, no ball or cushion needed; then the opponent chooses.</figcaption></figure>
+<figure id="fig-03-push-out"><a class="zoom" href="../img/03-push-out.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/03-push-out.svg" alt="Push out: the cue ball may go anywhere, no ball or cushion needed; then the opponent chooses." width="516" height="544" loading="lazy"></a><figcaption>Figure: Push out: the cue ball may go anywhere, no ball or cushion needed; then the opponent chooses.</figcaption></figure>
 
-<h2 id="part-4-what-changed-in-2025">Part 4. What changed in 2025 <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-15-every-ball-touch-is-a-foul">Step 15. Every ball touch is a foul</h3>
+<h2 id="part-4">Part 4. What changed in 2025 <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-15">Step 15. Every ball touch is a foul</h3>
 <ul>
 <li>Before 2025 the rules allowed &quot;cue ball fouls only&quot; when no referee was present: touching an object ball by accident cost nothing.</li>
 <li>That option is gone. &quot;All ball fouls&quot; is now the only official way.</li>
@@ -156,7 +156,7 @@
 <li>A touch is a foul even if the ball does not move.</li>
 <li>A shot ends only when all balls have stopped → touching a ball while the cue ball still rolls is a foul.</li>
 </ul>
-<h3 id="step-16-doubt-goes-to-the-shooter">Step 16. Doubt goes to the shooter</h3>
+<h3 id="step-16">Step 16. Doubt goes to the shooter</h3>
 <ul>
 <li>If it cannot be determined whether a player fouled → the shot counts as legal.</li>
 <li><strong>Split hit</strong> = the cue ball hits a legal ball and a non-legal ball at almost the same instant.</li>
@@ -164,18 +164,18 @@
 <li>A legal ball and a cushion at almost the same instant → the ball is assumed first.</li>
 <li>How to judge a split hit from the way the cue ball leaves → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<figure><a class="zoom" href="../img/31-split-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-split-hit.svg" alt="Judging a split hit: the side the cue ball goes shows which ball was hit first (sheet 31)." loading="lazy"></a><figcaption>Figure: Judging a split hit: the side the cue ball goes shows which ball was hit first (sheet 31).</figcaption></figure>
+<figure id="fig-31-split-hit"><a class="zoom" href="../img/31-split-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-split-hit.svg" alt="Judging a split hit: the side the cue ball goes shows which ball was hit first (sheet 31)." width="203000" height="104123" loading="lazy"></a><figcaption>Figure: Judging a split hit: the side the cue ball goes shows which ball was hit first (sheet 31).</figcaption></figure>
 
-<h3 id="step-17-cue-hands-and-the-mechanical-bridge">Step 17. Cue, hands and the mechanical bridge</h3>
+<h3 id="step-17">Step 17. Cue, hands and the mechanical bridge</h3>
 <ul>
 <li>You may now take your hands off the cue while it lies on the table.</li>
 <li>You may use your cue and any part of your body to aim and plan a shot.</li>
 <li>Nothing else: no chalk placed on the rail as a target, and no marks on the <strong>cloth</strong> (the table&#39;s fabric).</li>
 <li>With a <strong>mechanical bridge</strong> (a stick with a head that guides the cue), the cue must rest on the head of the bridge.</li>
 </ul>
-<figure><a class="zoom" href="../img/08-mech-bridge.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/08-mech-bridge.svg" alt="A mechanical bridge: the cue rests on its head." loading="lazy"></a><figcaption>Figure: A mechanical bridge: the cue rests on its head.</figcaption></figure>
+<figure id="fig-08-mech-bridge"><a class="zoom" href="../img/08-mech-bridge.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/08-mech-bridge.svg" alt="A mechanical bridge: the cue rests on its head." width="770" height="287" loading="lazy"></a><figcaption>Figure: A mechanical bridge: the cue rests on its head.</figcaption></figure>
 
-<h3 id="step-18-changes-inside-the-games">Step 18. Changes inside the games</h3>
+<h3 id="step-18">Step 18. Changes inside the games</h3>
 <ul>
 <li>9-ball rack: the 9 on the foot spot is now the default. Officials may choose the traditional 1 on the spot.</li>
 <li>9-ball three-ball rule (against soft breaks): at least three balls must be pocketed or pass the head string. Touching the line no longer counts.</li>
@@ -183,7 +183,7 @@
 <li>One-pocket and bank pool now have official rules. → <a href="04-game.html">04. Games</a></li>
 <li>An unintentional miscue that lifts the cue ball off the cloth counts as a normal miscue, not as a scoop foul. → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Bar rules.</strong> No official set; they change with the bar and the opponent. Typical: &quot;take what you make&quot;, the 8 on the break wins, every detail must be called, a scratch gives ball in hand only in the kitchen, safeties are &quot;dirty pool&quot;. → <a href="https://drdavepoolinfo.com/faq/rules/bar-rules/" target="_blank" rel="noopener">bar rules</a></li>
 <li><strong>League rule differences.</strong> APA, CSI/BCAPL/USAPL and VNEA each differ a little from the official rules. All three still enforce only cue ball fouls. → <a href="https://drdavepoolinfo.com/faq/rules/league-rule-differences/" target="_blank" rel="noopener">league differences</a></li>
@@ -199,13 +199,13 @@
 <li><strong>Rules of 10-ball, straight pool and one-pocket.</strong> → <a href="04-game.html">04. Games</a></li>
 <li><strong>Etiquette.</strong> → <a href="05-advice.html">05. Advice</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Rules quiz.</strong> Watch the 100 shots, mark each one foul or legal on the score sheet, then check. (<a href="https://drdavepoolinfo.com/faq/rules/quiz/" target="_blank" rel="noopener">quiz</a>, <a href="https://drdavepoolinfo.com/resource_files/referee_quiz_score_sheet.pdf" target="_blank" rel="noopener">score sheet</a>, <a href="https://drdavepoolinfo.com/resource_files/referee_quiz_answer_sheet.pdf" target="_blank" rel="noopener">answers</a>)</li>
 <li><strong>Cushion examples.</strong> Set up his examples of the cushion rule, with a ball frozen to a cushion and with a kick. Call each one before you check. (<a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">fouls video, 0:32</a>)</li>
 <li><strong>One official game.</strong> Play a game of 8-ball with his summary beside the table. It is older than 2025: Part 4 lists what changed. (<a href="https://drdavepoolinfo.com/resource_files/rules_summary.pdf" target="_blank" rel="noopener">rules summary</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>8-ball, you have stripes. The cue ball touches a solid first and then pockets a stripe. What is the call, what happens to the stripe, and who shoots from where?</li>
 <li>9-ball. The cue ball hits the 1, the lowest ball, first. The 1 stops short of the pocket and no ball reaches a cushion. Legal? What if the 1 started frozen to a cushion and never left it?</li>

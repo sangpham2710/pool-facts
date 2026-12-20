@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>03. Pool rules · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,14 +15,14 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="01-terminology.html">01. Pool terminology</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Sau mỗi cú đánh, luật trả lời ba câu hỏi: cú đó có hợp lệ không, ai đánh tiếp, và đánh từ đâu?</li>
 <li>&quot;Official rules of pool&quot; là bộ WPA World Standardized Rules: có văn bản, đầy đủ, và giống nhau trên toàn thế giới.</li>
 <li>Bar rules mỗi quán một kiểu, luật các league lệch đi một chút → học luật chính thức trước.</li>
 </ul>
-<h2 id="phan-1-luat-chung-cho-moi-game">Phần 1. Luật chung cho mọi game <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-mot-cu-danh-hop-le">Bước 1. Một cú đánh hợp lệ</h3>
+<h2 id="part-1">Phần 1. Luật chung cho mọi game <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Một cú đánh hợp lệ</h3>
 <ul>
 <li><strong>Tip</strong> (đầu cơ) chỉ chạm <strong>cue ball</strong> (bi cái) đúng một lần, bằng một cú ra cơ đi về phía trước.</li>
 <li>Cue ball chạm một <strong>object ball</strong> (bi mục tiêu) hợp lệ trước tiên. Bi nào hợp lệ thì tùy game (Phần 2 và 3).</li>
@@ -30,7 +30,7 @@
 <li>Ít nhất một bàn chân chạm sàn lúc tip chạm bi.</li>
 <li>→ Cú hợp lệ = cả bốn điều trên đều đúng, và không có điều nào ở Bước 3 xảy ra.</li>
 </ul>
-<h3 id="buoc-2-cham-bang-sau-cu-cham-noi-cho-chinh-xac">Bước 2. &quot;Chạm băng sau cú chạm&quot;, nói cho chính xác</h3>
+<h3 id="step-2">Bước 2. &quot;Chạm băng sau cú chạm&quot;, nói cho chính xác</h3>
 <ul>
 <li>Thứ tự là quan trọng: bi phải tới cushion sau khi cue ball đã chạm object ball.</li>
 <li>Bi nào cũng được: cue ball hoặc bất kỳ object ball nào.</li>
@@ -38,9 +38,9 @@
 <li>Object ball đang <strong>frozen</strong> (nằm sát) với cushion: sự tiếp xúc có sẵn đó không tính. Phải có một bi tới cushion sau cú chạm.</li>
 <li>Ví dụ: bi frozen rời cushion rồi quay lại chạm chính cushion đó → hợp lệ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/03-cushion-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-cushion-rule.svg" alt="Sau cú chạm phải có một bi tới cushion; tiếp xúc có sẵn từ trước cú chạm thì không tính." loading="lazy"></a><figcaption>Hình: Sau cú chạm phải có một bi tới cushion; tiếp xúc có sẵn từ trước cú chạm thì không tính.</figcaption></figure>
+<figure id="fig-03-cushion-rule"><a class="zoom" href="../img/vi/03-cushion-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-cushion-rule.svg" alt="Sau cú chạm phải có một bi tới cushion; tiếp xúc có sẵn từ trước cú chạm thì không tính." width="204000" height="159151" loading="lazy"></a><figcaption>Hình: Sau cú chạm phải có một bi tới cushion; tiếp xúc có sẵn từ trước cú chạm thì không tính.</figcaption></figure>
 
-<h3 id="buoc-3-cac-foul-loi-thuong-gap">Bước 3. Các foul (lỗi) thường gặp</h3>
+<h3 id="step-3">Bước 3. Các foul (lỗi) thường gặp</h3>
 <ul>
 <li>Sai bi trước: bi đầu tiên cue ball chạm không phải là object ball hợp lệ.</li>
 <li>Không bi nào vào lỗ và không bi nào tới cushion sau cú chạm (Bước 2).</li>
@@ -48,7 +48,7 @@
 <li>Bất cứ thứ gì ngoài tip chạm hoặc làm xê dịch bất kỳ bi nào: bàn tay, cây cơ, áo, tóc (Bước 15).</li>
 <li>Foul do cú ra cơ: double hit, push shot, scoop jump, miscue cố ý. → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<h3 id="buoc-4-moi-ket-qua-phai-tra-gia-gi">Bước 4. Mỗi kết quả phải trả giá gì</h3>
+<h3 id="step-4">Bước 4. Mỗi kết quả phải trả giá gì</h3>
 <ul>
 <li>Cú hợp lệ, có bi vào lỗ hợp lệ → bạn đánh tiếp.</li>
 <li>Cú hợp lệ, không bi nào vào lỗ → <strong>inning</strong> (lượt đánh) của bạn kết thúc. Đối thủ đánh cue ball từ chỗ nó nằm.</li>
@@ -56,9 +56,9 @@
 <li>Ball in hand là hình phạt nặng: một foul thường có thể làm mất cả ván, nhất là khi gặp người chơi giỏi.</li>
 <li>→ Các mánh kiểu quán bar, như cố ý scratch hay cố ý chạm sai bi, không đem lại lợi gì theo luật chính thức.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-foul-bih.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-foul-bih.svg" alt="Một foul, ở đây là scratch: đối thủ được ball in hand ở bất cứ đâu trên bàn." loading="lazy"></a><figcaption>Hình: Một foul, ở đây là scratch: đối thủ được ball in hand ở bất cứ đâu trên bàn.</figcaption></figure>
+<figure id="fig-01-foul-bih"><a class="zoom" href="../img/vi/01-foul-bih.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-foul-bih.svg" alt="Một foul, ở đây là scratch: đối thủ được ball in hand ở bất cứ đâu trên bàn." width="204000" height="134647" loading="lazy"></a><figcaption>Hình: Một foul, ở đây là scratch: đối thủ được ball in hand ở bất cứ đâu trên bàn.</figcaption></figure>
 
-<h3 id="buoc-5-break">Bước 5. Break</h3>
+<h3 id="step-5">Bước 5. Break</h3>
 <ul>
 <li>Ván bắt đầu bằng <strong>break</strong> (cú phá bi): cú đầu tiên, đánh từ <strong>kitchen</strong>.</li>
 <li>Kitchen = vùng phía sau <strong>head string</strong>, một đường chạy ngang bàn ở đầu head. Tâm cue ball phải nằm sau đường đó.</li>
@@ -66,9 +66,9 @@
 <li>Scratch ở cú break bị phạt thế nào thì tùy game (Bước 8 và 13).</li>
 <li>Thường dùng lag shot để chọn người break trước → <a href="33-lag.html">33. Lag</a>. Kỹ thuật break → <a href="30-break.html">30. Break</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/03-kitchen.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-kitchen.svg" alt="Kitchen: khi break, tâm cue ball phải nằm sau head string." loading="lazy"></a><figcaption>Hình: Kitchen: khi break, tâm cue ball phải nằm sau head string.</figcaption></figure>
+<figure id="fig-03-kitchen"><a class="zoom" href="../img/vi/03-kitchen.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-kitchen.svg" alt="Kitchen: khi break, tâm cue ball phải nằm sau head string." width="416" height="538" loading="lazy"></a><figcaption>Hình: Kitchen: khi break, tâm cue ball phải nằm sau head string.</figcaption></figure>
 
-<h3 id="buoc-6-call-shot">Bước 6. Call shot</h3>
+<h3 id="step-6">Bước 6. Call shot</h3>
 <ul>
 <li><strong>Called shot</strong> = bạn nói trước bi nào, lỗ nào rồi mới đánh (&quot;9-ball in the corner pocket&quot;).</li>
 <li><strong>Slop</strong> = bi vào lỗ do tình cờ.</li>
@@ -76,17 +76,17 @@
 <li>Game không cần call: bi nào vào lỗ trong một cú hợp lệ cũng cho bạn đánh tiếp. &quot;Slop counts.&quot;</li>
 <li>8-ball và 10-ball là game phải call. 9-ball là game không cần call.</li>
 </ul>
-<h2 id="phan-2-8-ball-luat-chinh-thuc">Phần 2. 8-ball: luật chính thức <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-rack-va-muc-tieu">Bước 7. Rack và mục tiêu</h3>
+<h2 id="part-2">Phần 2. 8-ball: luật chính thức <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Rack và mục tiêu</h3>
 <ul>
 <li>Cả 15 object ball được xếp (rack) thành hình tam giác, bi đầu nằm trên <strong>foot spot</strong> (điểm đánh dấu ở đầu foot).</li>
 <li>Bắt buộc: bi 8 ở giữa, một <strong>solid</strong> (bi 1–7) ở một góc sau, một <strong>stripe</strong> (bi 9–15) ở góc sau kia.</li>
 <li>Các bi còn lại xếp tùy ý.</li>
 <li>Mục tiêu: đưa cả bảy bi của nhóm mình (solids hoặc stripes) vào lỗ, rồi tới bi 8. → <a href="04-game.html">04. Games</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/04-racks.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/04-racks.svg" alt="Ba kiểu rack trên foot spot: 8-ball, 9-ball, 10-ball." loading="lazy"></a><figcaption>Hình: Ba kiểu rack trên foot spot: 8-ball, 9-ball, 10-ball.</figcaption></figure>
+<figure id="fig-04-racks"><a class="zoom" href="../img/vi/04-racks.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/04-racks.svg" alt="Ba kiểu rack trên foot spot: 8-ball, 9-ball, 10-ball." width="204000" height="209851" loading="lazy"></a><figcaption>Hình: Ba kiểu rack trên foot spot: 8-ball, 9-ball, 10-ball.</figcaption></figure>
 
-<h3 id="buoc-8-break-trong-8-ball">Bước 8. Break trong 8-ball</h3>
+<h3 id="step-8">Bước 8. Break trong 8-ball</h3>
 <ul>
 <li>Bi 8 vào lỗ ở cú break không phải là thắng, cũng không phải là thua.</li>
 <li>Người break (hoặc đối thủ, nếu người break scratch) chọn: spot bi 8 rồi đánh tiếp, hoặc rack lại và break lại.</li>
@@ -94,16 +94,16 @@
 <li>Scratch ở cú break → đối thủ được ball in hand, nhưng chỉ trong kitchen.</li>
 <li>Đánh từ kitchen, cue ball phải vượt qua head string rồi mới được chạm object ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/03-spot-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-spot-ball.svg" alt="Spot một bi: đặt lên foot spot, hoặc áp sát ngay sau bi đang chiếm chỗ, về phía foot rail." loading="lazy"></a><figcaption>Hình: Spot một bi: đặt lên foot spot, hoặc áp sát ngay sau bi đang chiếm chỗ, về phía foot rail.</figcaption></figure>
+<figure id="fig-03-spot-ball"><a class="zoom" href="../img/vi/03-spot-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-spot-ball.svg" alt="Spot một bi: đặt lên foot spot, hoặc áp sát ngay sau bi đang chiếm chỗ, về phía foot rail." width="100000" height="61716" loading="lazy"></a><figcaption>Hình: Spot một bi: đặt lên foot spot, hoặc áp sát ngay sau bi đang chiếm chỗ, về phía foot rail.</figcaption></figure>
 
-<h3 id="buoc-9-open-table-roi-toi-chia-nhom">Bước 9. Open table, rồi tới chia nhóm</h3>
+<h3 id="step-9">Bước 9. Open table, rồi tới chia nhóm</h3>
 <ul>
 <li>Sau cú break, bàn ở trạng thái <strong>open</strong>: chưa ai giữ solids hay stripes, bất kể bi nào đã vào lỗ ở cú break.</li>
 <li>Open table: cue ball được chạm trước bất kỳ bi nào trừ bi 8, để đưa bất kỳ bi đã call nào vào lỗ.</li>
 <li>Bạn nhận một nhóm khi bạn đưa hợp lệ một bi đã call của nhóm đó vào lỗ.</li>
 <li>Từ đó trở đi, ở mọi cú, cue ball phải chạm một bi thuộc nhóm của bạn trước tiên.</li>
 </ul>
-<h3 id="buoc-10-call-trong-8-ball">Bước 10. Call trong 8-ball</h3>
+<h3 id="step-10">Bước 10. Call trong 8-ball</h3>
 <ul>
 <li>Call bi và lỗ. Cú nào hiển nhiên thì không cần nói.</li>
 <li>Luôn phải call các cú này, kể cả khi bạn thấy hiển nhiên: combination, carom, kiss, kick, bank.</li>
@@ -111,7 +111,7 @@
 <li>Bi đã call không vào đúng lỗ đã call → inning của bạn kết thúc. Bi nào khác đã rơi thì vẫn nằm trong lỗ.</li>
 <li>Bạn được call &quot;safety&quot; trước cú đánh → sau cú đó inning kết thúc, kể cả khi có bi vào lỗ.</li>
 </ul>
-<h3 id="buoc-11-thang-va-thua">Bước 11. Thắng và thua</h3>
+<h3 id="step-11">Bước 11. Thắng và thua</h3>
 <ul>
 <li>Thắng: nhóm của bạn đã hết, rồi bi 8 vào đúng lỗ đã call trong một cú không có foul.</li>
 <li>Thua: bi 8 vào lỗ trước khi nhóm của bạn hết.</li>
@@ -119,36 +119,36 @@
 <li>Thua: bi 8 bị đánh văng khỏi bàn, ở bất kỳ lúc nào.</li>
 <li>Không thua: bạn đánh bi 8 không vào và scratch. Đó chỉ là một foul bình thường.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/03-8ball-end.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-8ball-end.svg" alt="Ván 8-ball kết thúc thế nào: một cách thắng, bốn cách thua, và một cú scratch chỉ là foul." loading="lazy"></a><figcaption>Hình: Ván 8-ball kết thúc thế nào: một cách thắng, bốn cách thua, và một cú scratch chỉ là foul.</figcaption></figure>
+<figure id="fig-03-8ball-end"><a class="zoom" href="../img/vi/03-8ball-end.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-8ball-end.svg" alt="Ván 8-ball kết thúc thế nào: một cách thắng, bốn cách thua, và một cú scratch chỉ là foul." width="204000" height="414812" loading="lazy"></a><figcaption>Hình: Ván 8-ball kết thúc thế nào: một cách thắng, bốn cách thua, và một cú scratch chỉ là foul.</figcaption></figure>
 
-<h2 id="phan-3-9-ball-luat-chinh-thuc">Phần 3. 9-ball: luật chính thức <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-rack-va-muc-tieu">Bước 12. Rack và mục tiêu</h3>
+<h2 id="part-3">Phần 3. 9-ball: luật chính thức <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Rack và mục tiêu</h3>
 <ul>
 <li>Chỉ dùng bi 1 tới 9, xếp hình thoi: bi 1 ở đầu, bi 9 ở giữa, các bi khác tùy ý.</li>
 <li>Ở mọi cú, cue ball phải chạm trước tiên vào bi có số nhỏ nhất còn trên bàn.</li>
 <li>Thắng: bi 9 vào lỗ trong một cú hợp lệ, ở bất kỳ lúc nào, kể cả ở cú break.</li>
 <li>Không cần call: chạm bi nhỏ nhất trước + bất kỳ bi nào vào bất kỳ lỗ nào → bạn đánh tiếp.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/04-nine-combo.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/04-nine-combo.svg" alt="9-ball: chạm bi nhỏ nhất trước; bi 9 vào là thắng, kể cả khi nhờ bi khác đẩy vào." loading="lazy"></a><figcaption>Hình: 9-ball: chạm bi nhỏ nhất trước; bi 9 vào là thắng, kể cả khi nhờ bi khác đẩy vào.</figcaption></figure>
+<figure id="fig-04-nine-combo"><a class="zoom" href="../img/vi/04-nine-combo.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/04-nine-combo.svg" alt="9-ball: chạm bi nhỏ nhất trước; bi 9 vào là thắng, kể cả khi nhờ bi khác đẩy vào." width="516" height="544" loading="lazy"></a><figcaption>Hình: 9-ball: chạm bi nhỏ nhất trước; bi 9 vào là thắng, kể cả khi nhờ bi khác đẩy vào.</figcaption></figure>
 
-<h3 id="buoc-13-foul-trong-9-ball">Bước 13. Foul trong 9-ball</h3>
+<h3 id="step-13">Bước 13. Foul trong 9-ball</h3>
 <ul>
 <li>Foul nào cũng → ball in hand ở bất cứ đâu trên bàn. Kể cả scratch ở cú break.</li>
 <li>Bi 9 vào lỗ trong một cú có foul, hoặc bị đánh văng khỏi bàn → bi 9 được spot lại, và đối thủ có ball in hand.</li>
 <li><strong>Three-foul rule</strong>: phạm foul ở ba cú liên tiếp → bạn thua ván.</li>
 <li>→ Safety (cú phòng thủ) tốt có thể thắng ván trước cả khi bi 9 vào lỗ.</li>
 </ul>
-<h3 id="buoc-14-push-out">Bước 14. Push out</h3>
+<h3 id="step-14">Bước 14. Push out</h3>
 <ul>
 <li>Chỉ ở cú đầu tiên sau cú break, người đang ở bàn được call <strong>push out</strong>.</li>
 <li>Push out = một cú ra cơ hợp lệ đưa cue ball tới bất cứ đâu. Không cần chạm bi nhỏ nhất trước, không cần chạm cushion.</li>
 <li>Sau đó đối thủ chọn: đánh từ thế đó, hoặc trả lượt lại cho bạn.</li>
 <li>Mục đích: bàn sau cú break khá ngẫu nhiên; push out cho người chơi quyền chọn có nhận thế bi đó hay không.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/03-push-out.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-push-out.svg" alt="Push out: cue ball đi đâu cũng được, không cần chạm bi hay cushion; sau đó đối thủ chọn." loading="lazy"></a><figcaption>Hình: Push out: cue ball đi đâu cũng được, không cần chạm bi hay cushion; sau đó đối thủ chọn.</figcaption></figure>
+<figure id="fig-03-push-out"><a class="zoom" href="../img/vi/03-push-out.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/03-push-out.svg" alt="Push out: cue ball đi đâu cũng được, không cần chạm bi hay cushion; sau đó đối thủ chọn." width="516" height="544" loading="lazy"></a><figcaption>Hình: Push out: cue ball đi đâu cũng được, không cần chạm bi hay cushion; sau đó đối thủ chọn.</figcaption></figure>
 
-<h2 id="phan-4-dieu-gi-doi-trong-nam-2025">Phần 4. Điều gì đổi trong năm 2025 <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-15-cham-vao-bi-nao-cung-la-foul">Bước 15. Chạm vào bi nào cũng là foul</h3>
+<h2 id="part-4">Phần 4. Điều gì đổi trong năm 2025 <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-15">Bước 15. Chạm vào bi nào cũng là foul</h3>
 <ul>
 <li>Trước 2025, luật cho phép &quot;cue ball fouls only&quot; khi không có trọng tài: vô ý chạm một object ball thì không bị phạt.</li>
 <li>Lựa chọn đó đã bị bỏ. &quot;All ball fouls&quot; giờ là cách chính thức duy nhất.</li>
@@ -156,7 +156,7 @@
 <li>Chạm là foul, kể cả khi bi không nhúc nhích.</li>
 <li>Cú đánh chỉ kết thúc khi mọi bi đã dừng → chạm một bi trong lúc cue ball còn lăn là foul.</li>
 </ul>
-<h3 id="buoc-16-khong-chac-thi-nguoi-danh-duoc-loi">Bước 16. Không chắc thì người đánh được lợi</h3>
+<h3 id="step-16">Bước 16. Không chắc thì người đánh được lợi</h3>
 <ul>
 <li>Nếu không xác định được người đánh có foul hay không → cú đó tính là hợp lệ.</li>
 <li><strong>Split hit</strong> = cue ball chạm một bi hợp lệ và một bi không hợp lệ gần như cùng lúc.</li>
@@ -164,18 +164,18 @@
 <li>Bi hợp lệ và cushion gần như cùng lúc → coi như bi được chạm trước.</li>
 <li>Cách xét split hit qua hướng cue ball rời đi → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-split-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-split-hit.svg" alt="Phán đoán split hit: cue ball đi về phía nào cho biết bi nào bị chạm trước (bài 31)." loading="lazy"></a><figcaption>Hình: Phán đoán split hit: cue ball đi về phía nào cho biết bi nào bị chạm trước (bài 31).</figcaption></figure>
+<figure id="fig-31-split-hit"><a class="zoom" href="../img/vi/31-split-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-split-hit.svg" alt="Phán đoán split hit: cue ball đi về phía nào cho biết bi nào bị chạm trước (bài 31)." width="203000" height="104123" loading="lazy"></a><figcaption>Hình: Phán đoán split hit: cue ball đi về phía nào cho biết bi nào bị chạm trước (bài 31).</figcaption></figure>
 
-<h3 id="buoc-17-co-tay-va-mechanical-bridge">Bước 17. Cơ, tay và mechanical bridge</h3>
+<h3 id="step-17">Bước 17. Cơ, tay và mechanical bridge</h3>
 <ul>
 <li>Giờ bạn được buông tay khỏi cue khi nó đang nằm trên bàn.</li>
 <li>Bạn được dùng cue và bất kỳ phần nào của cơ thể để ngắm và tính cú đánh.</li>
 <li>Ngoài ra thì không: không đặt chalk (lơ) lên rail làm mốc ngắm, không đánh dấu lên <strong>cloth</strong> (nỉ).</li>
 <li>Với <strong>mechanical bridge</strong> (cây kê cơ), cue phải tựa lên phần đầu của cây kê.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/08-mech-bridge.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/08-mech-bridge.svg" alt="Mechanical bridge: cơ phải tựa trên đầu bridge." loading="lazy"></a><figcaption>Hình: Mechanical bridge: cơ phải tựa trên đầu bridge.</figcaption></figure>
+<figure id="fig-08-mech-bridge"><a class="zoom" href="../img/vi/08-mech-bridge.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/08-mech-bridge.svg" alt="Mechanical bridge: cơ phải tựa trên đầu bridge." width="770" height="287" loading="lazy"></a><figcaption>Hình: Mechanical bridge: cơ phải tựa trên đầu bridge.</figcaption></figure>
 
-<h3 id="buoc-18-thay-doi-trong-tung-game">Bước 18. Thay đổi trong từng game</h3>
+<h3 id="step-18">Bước 18. Thay đổi trong từng game</h3>
 <ul>
 <li>Rack 9-ball: mặc định giờ là bi 9 nằm trên foot spot. Ban tổ chức có thể chọn kiểu truyền thống, bi 1 trên spot.</li>
 <li>Three-ball rule của 9-ball (để chống soft break): ít nhất ba bi phải vào lỗ hoặc vượt qua head string. Chỉ chạm vạch thì không còn tính.</li>
@@ -183,7 +183,7 @@
 <li>One-pocket và bank pool giờ đã có luật chính thức. → <a href="04-game.html">04. Games</a></li>
 <li>Miscue vô ý làm cue ball nảy khỏi mặt bàn được tính như miscue bình thường, không phải scoop foul. → <a href="31-foul.html">31. Fouls</a></li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Bar rules.</strong> Không có bộ luật chính thức; đổi theo quán và theo đối thủ. Thường gặp: &quot;take what you make&quot;, bi 8 vào ở cú break là thắng, phải call mọi chi tiết, scratch chỉ cho ball in hand trong kitchen, safety bị coi là &quot;dirty pool&quot;. → <a href="https://drdavepoolinfo.com/faq/rules/bar-rules/" target="_blank" rel="noopener">bar rules</a></li>
 <li><strong>Khác biệt luật giữa các league.</strong> APA, CSI/BCAPL/USAPL và VNEA mỗi nơi lệch một chút so với luật chính thức. Cả ba vẫn chỉ phạt cue ball foul. → <a href="https://drdavepoolinfo.com/faq/rules/league-rule-differences/" target="_blank" rel="noopener">league differences</a></li>
@@ -199,13 +199,13 @@
 <li><strong>Luật 10-ball, straight pool và one-pocket.</strong> → <a href="04-game.html">04. Games</a></li>
 <li><strong>Etiquette (phép lịch sự ở bàn).</strong> → <a href="05-advice.html">05. Advice</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Rules quiz.</strong> Xem 100 cú đánh, đánh dấu từng cú là foul hay hợp lệ vào bảng chấm, rồi dò đáp án. (<a href="https://drdavepoolinfo.com/faq/rules/quiz/" target="_blank" rel="noopener">quiz</a>, <a href="https://drdavepoolinfo.com/resource_files/referee_quiz_score_sheet.pdf" target="_blank" rel="noopener">bảng chấm</a>, <a href="https://drdavepoolinfo.com/resource_files/referee_quiz_answer_sheet.pdf" target="_blank" rel="noopener">đáp án</a>)</li>
 <li><strong>Các ví dụ về băng.</strong> Xếp lại các ví dụ của ông về luật chạm băng, có bi frozen với cushion và có kick. Tự phán từng cú trước khi xem ông nói. (<a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">video về foul, 0:32</a>)</li>
 <li><strong>Một ván theo luật chính thức.</strong> Chơi một ván 8-ball, để bản tóm tắt của ông cạnh bàn. Bản này có trước 2025: Phần 4 ghi những gì đã đổi. (<a href="https://drdavepoolinfo.com/resource_files/rules_summary.pdf" target="_blank" rel="noopener">rules summary</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>8-ball, bạn giữ stripes. Cue ball chạm một solid trước rồi mới đưa một stripe vào lỗ. Phán thế nào, viên stripe ra sao, ai đánh tiếp và từ đâu?</li>
 <li>9-ball. Cue ball chạm bi 1, bi nhỏ nhất, trước tiên. Bi 1 dừng trước miệng lỗ và không bi nào tới cushion. Hợp lệ không? Nếu bi 1 vốn frozen với cushion và không hề rời nó thì sao?</li>
@@ -218,7 +218,7 @@
 <li>A: foul bình thường; đối thủ được ball in hand và ván tiếp tục. B: bạn thua. Điều kiện thua là &quot;bi 8 vào lỗ trong một cú có foul&quot;, chứ không phải riêng cú scratch (Bước 11).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">Fouls in pool</a>, <a href="https://drdavepoolinfo.com/resource_files/rules_summary.pdf" target="_blank" rel="noopener">rules summary</a>, <a href="https://youtu.be/c-4URzvawhs" target="_blank" rel="noopener">How to play 8-ball</a>, <a href="https://drdavepoolinfo.com/faq/rules/bar-rules/" target="_blank" rel="noopener">bar rules</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a> (legal shot, called shot, slop)</li>
 <li>Phần 2: <a href="https://youtu.be/c-4URzvawhs" target="_blank" rel="noopener">How to play 8-ball</a>, <a href="https://drdavepoolinfo.com/resource_files/rules_summary.pdf" target="_blank" rel="noopener">rules summary</a></li>

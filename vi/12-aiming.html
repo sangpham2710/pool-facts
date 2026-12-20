@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>12. Aiming · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,30 +15,30 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="09-pre-shot-routine.html">09. Pre-shot routine</a> · <a href="11-eyes.html">11. Eyes</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Aiming</strong> (ngắm) = tìm ra đúng một đường mà cơ phải chỉ theo, để <strong>object ball</strong> (bi mục tiêu) đi vào <strong>pocket</strong> (lỗ).</li>
 <li>Ông gọi việc nhìn ra đường đó là thử thách lớn nhất của pool. Đa số người đánh hụt vì không ngắm cẩn thận.</li>
 <li>Tờ này đi từ hình học, tới cách nhìn ra nó ở bàn, rồi tới cách người chơi giỏi thật sự ngắm. Việc mang đường ngắm xuống thế đứng nằm ở <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>.</li>
 </ul>
-<h2 id="phan-1-dieu-gi-phai-dung-de-bi-vao-lo">Phần 1. Điều gì phải đúng để bi vào lỗ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-object-ball-roi-di-theo-line-of-centers">Bước 1. Object ball rời đi theo line of centers</h3>
+<h2 id="part-1">Phần 1. Điều gì phải đúng để bi vào lỗ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Object ball rời đi theo line of centers</h3>
 <ul>
 <li>Lúc chạm, <strong>cue ball</strong> (bi cái) và object ball chạm nhau ở một điểm: <strong>contact point</strong> (điểm chạm).</li>
 <li><strong>Line of centers</strong> (đường nối tâm hai bi, còn gọi là impact line) = đường đi qua tâm cả hai bi ở khoảnh khắc đó.</li>
 <li>Object ball rời đi theo đường đó. → Muốn bi vào lỗ, đường đó phải chỉ vào pocket.</li>
 <li>Ma sát giữa hai bi làm đường đi đó lệch một chút (<strong>throw</strong>). Cách ngắm cho người mới bỏ qua nó → <a href="24-throw.html">24. Throw</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-pocket-line.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-pocket-line.svg" alt="Object ball đi theo line of centers; contact point là phía xa pocket nhất." loading="lazy"></a><figcaption>Hình: Object ball đi theo line of centers; contact point là phía xa pocket nhất.</figcaption></figure>
+<figure id="fig-12-pocket-line"><a class="zoom" href="../img/vi/12-pocket-line.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-pocket-line.svg" alt="Object ball đi theo line of centers; contact point là phía xa pocket nhất." width="326" height="256" loading="lazy"></a><figcaption>Hình: Object ball đi theo line of centers; contact point là phía xa pocket nhất.</figcaption></figure>
 
-<h3 id="buoc-2-pocket-quyet-dinh-contact-point">Bước 2. Pocket quyết định contact point</h3>
+<h3 id="step-2">Bước 2. Pocket quyết định contact point</h3>
 <ul>
 <li>Hình dung một đường từ tâm pocket đi qua tâm object ball.</li>
 <li>Chỗ đường đó chui ra khỏi object ball, ở phía xa pocket, là contact point cần có.</li>
 <li>Nói cách khác: đó là điểm trên object ball nằm xa pocket nhất.</li>
 <li>→ Contact point chỉ phụ thuộc object ball và pocket, không phụ thuộc cue ball.</li>
 </ul>
-<h3 id="buoc-3-ghost-ball">Bước 3. Ghost ball</h3>
+<h3 id="step-3">Bước 3. Ghost ball</h3>
 <ul>
 <li><strong>Ghost ball</strong> (bi ma) = chỗ tưởng tượng mà cue ball phải nằm đúng lúc nó chạm object ball.</li>
 <li>Nó nằm trên đường tới pocket, chạm object ball tại contact point.</li>
@@ -46,9 +46,9 @@
 <li><strong>Aiming line</strong> (đường ngắm) = đường từ tâm cue ball tới tâm ghost ball. Nó chính là shot line ở tờ 06 và 09.</li>
 <li>→ Ngắm tâm cue ball vào tâm ghost ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-ghost-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-ghost-ball.svg" alt="Ngắm tâm cue ball vào tâm ghost ball." loading="lazy"></a><figcaption>Hình: Ngắm tâm cue ball vào tâm ghost ball.</figcaption></figure>
+<figure id="fig-12-ghost-ball"><a class="zoom" href="../img/vi/12-ghost-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-ghost-ball.svg" alt="Ngắm tâm cue ball vào tâm ghost ball." width="461" height="329" loading="lazy"></a><figcaption>Hình: Ngắm tâm cue ball vào tâm ghost ball.</figcaption></figure>
 
-<h3 id="buoc-4-vi-sao-ngam-vao-contact-point-thi-hut">Bước 4. Vì sao ngắm vào contact point thì hụt</h3>
+<h3 id="step-4">Bước 4. Vì sao ngắm vào contact point thì hụt</h3>
 <ul>
 <li>Lỗi dễ mắc: chĩa tâm cue ball thẳng vào contact point.</li>
 <li>Nhưng aiming line đi tới tâm ghost ball. Trừ khi cú đánh thẳng, đường đó không đi qua contact point.</li>
@@ -56,10 +56,10 @@
 <li>→ Cú chạm quá <strong>full</strong> (quá dày, quá chính diện): object ball lệch hướng quá ít. Đây là <strong>undercut</strong> (cắt thiếu).</li>
 <li>Bi còn không tới gần pocket. → Ngắm vào tâm ghost ball; contact point là kết quả.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-contact-miss.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-contact-miss.svg" alt="Ngắm vào contact point thì chạm quá dày: cut 14° thay vì 30°, bi hụt." loading="lazy"></a><figcaption>Hình: Ngắm vào contact point thì chạm quá dày: cut 14° thay vì 30°, bi hụt.</figcaption></figure>
+<figure id="fig-12-contact-miss"><a class="zoom" href="../img/vi/12-contact-miss.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-contact-miss.svg" alt="Ngắm vào contact point thì chạm quá dày: cut 14° thay vì 30°, bi hụt." width="100000" height="131992" loading="lazy"></a><figcaption>Hình: Ngắm vào contact point thì chạm quá dày: cut 14° thay vì 30°, bi hụt.</figcaption></figure>
 
-<h2 id="phan-2-do-do-cat">Phần 2. Đo độ cắt <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-5-cut-angle">Bước 5. Cut angle</h3>
+<h2 id="part-2">Phần 2. Đo độ cắt <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-5">Bước 5. Cut angle</h3>
 <ul>
 <li><strong>Cut angle</strong> (góc cắt) = góc giữa aiming line và line of centers.</li>
 <li>Hai đường trùng nhau → cut angle 0, cú đánh thẳng. Mọi cú khác là <strong>cut shot</strong> (cú cắt).</li>
@@ -67,9 +67,9 @@
 <li>Cắt sang trái: bạn ngắm lệch sang phải tâm object ball. Phía đó gọi là <strong>outside</strong> (phía ngoài).</li>
 <li>Dời cue ball → ghost ball đứng yên. Chỉ aiming line và cut angle thay đổi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-many-angles.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-many-angles.svg" alt="Ba vị trí cue ball, một ghost ball: chỉ aiming line và cut angle thay đổi." loading="lazy"></a><figcaption>Hình: Ba vị trí cue ball, một ghost ball: chỉ aiming line và cut angle thay đổi.</figcaption></figure>
+<figure id="fig-12-many-angles"><a class="zoom" href="../img/vi/12-many-angles.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-many-angles.svg" alt="Ba vị trí cue ball, một ghost ball: chỉ aiming line và cut angle thay đổi." width="461" height="354" loading="lazy"></a><figcaption>Hình: Ba vị trí cue ball, một ghost ball: chỉ aiming line và cut angle thay đổi.</figcaption></figure>
 
-<h3 id="buoc-6-ball-hit-fraction-do-cat-nhin-tu-cho-nguoi-danh">Bước 6. Ball-hit fraction: độ cắt nhìn từ chỗ người đánh</h3>
+<h3 id="step-6">Bước 6. Ball-hit fraction: độ cắt nhìn từ chỗ người đánh</h3>
 <ul>
 <li>Nhìn từ sau cue ball dọc theo aiming line. Lúc chạm, cue ball che một phần object ball.</li>
 <li><strong>Ball-hit fraction</strong> f = bề ngang bị che ÷ bề ngang cả viên bi. Cú thẳng: f = 1. Cắt mỏng nhất: f gần 0.</li>
@@ -77,7 +77,7 @@
 <li>Viết thành khoảng cách: điểm ngắm nằm lệch (1 − f) bề ngang bi so với tâm object ball.</li>
 <li>Contact point luôn nằm chính giữa vùng bị che, ở mọi cut angle.</li>
 </ul>
-<h3 id="buoc-7-ba-cu-cham-lam-moc">Bước 7. Ba cú chạm làm mốc</h3>
+<h3 id="step-7">Bước 7. Ba cú chạm làm mốc</h3>
 <ul>
 <li><strong>Half-ball hit</strong>: f = 1/2 → cut angle đúng 30°. Tâm cue ball nhắm đúng vào mép object ball.</li>
 <li>→ Rất dễ thấy và dễ ngắm, nên nó là một cú mốc tốt.</li>
@@ -85,19 +85,19 @@
 <li>1/4-ball hit: 48.6°, chạm khá mỏng. Ngắm ra ngoài mép object ball một phần tư viên bi.</li>
 <li>Cú nào cũng gần một trong ba mốc này hoặc nằm giữa hai mốc. Dùng chúng để ước lượng các cú còn lại.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Các cú chạm làm mốc, nhìn từ chỗ người đánh; f = 1 − sin(cut angle)." loading="lazy"></a><figcaption>Hình: Các cú chạm làm mốc, nhìn từ chỗ người đánh; f = 1 − sin(cut angle).</figcaption></figure>
+<figure id="fig-12-hit-fractions"><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Các cú chạm làm mốc, nhìn từ chỗ người đánh; f = 1 − sin(cut angle)." width="815" height="310" loading="lazy"></a><figcaption>Hình: Các cú chạm làm mốc, nhìn từ chỗ người đánh; f = 1 − sin(cut angle).</figcaption></figure>
 
-<h2 id="phan-3-nhin-ra-duong-ngam-o-ban">Phần 3. Nhìn ra đường ngắm ở bàn <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-8-hai-goc-nhin-theo-thu-tu-nay">Bước 8. Hai góc nhìn, theo thứ tự này</h3>
+<h2 id="part-3">Phần 3. Nhìn ra đường ngắm ở bàn <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-8">Bước 8. Hai góc nhìn, theo thứ tự này</h3>
 <ul>
 <li>Trước hết, khi còn đứng: nhìn dọc đường từ pocket qua object ball. Thấy contact point và chỗ ghost ball nằm.</li>
 <li>Rồi ra sau cue ball và nhìn aiming line tới tâm ghost ball.</li>
 <li>Trên đường đi từ góc nhìn này sang góc nhìn kia, giữ mắt ở vị trí ghost ball có thể giúp bạn.</li>
 <li>Góc nhìn thứ hai, vẫn đang đứng, là nơi việc ngắm thật sự diễn ra → <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>, Bước 2 và 4.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-two-views.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-two-views.svg" alt="Hai góc nhìn: trước tiên sau object ball, rồi sau cue ball." loading="lazy"></a><figcaption>Hình: Hai góc nhìn: trước tiên sau object ball, rồi sau cue ball.</figcaption></figure>
+<figure id="fig-12-two-views"><a class="zoom" href="../img/vi/12-two-views.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-two-views.svg" alt="Hai góc nhìn: trước tiên sau object ball, rồi sau cue ball." width="561" height="361" loading="lazy"></a><figcaption>Hình: Hai góc nhìn: trước tiên sau object ball, rồi sau cue ball.</figcaption></figure>
 
-<h3 id="buoc-9-cho-mat-mot-thu-chinh-xac-de-bam-vao">Bước 9. Cho mắt một thứ chính xác để bám vào</h3>
+<h3 id="step-9">Bước 9. Cho mắt một thứ chính xác để bám vào</h3>
 <ul>
 <li>Tâm ghost ball chỉ là một điểm trống trên <strong>cloth</strong> (nỉ). Ở cú cắt mỏng, aiming line còn đi ra ngoài object ball.</li>
 <li>Vậy hãy chọn một đích thật trên aiming line: một chấm trên nỉ, hoặc một điểm xa trên <strong>rail</strong> (băng).</li>
@@ -105,9 +105,9 @@
 <li>Hoặc giữ <strong>shot picture</strong> (hình ảnh cú đánh): hai bi chồng lên nhau bao nhiêu. Nó phải trông y như cũ suốt lúc bạn hạ người xuống.</li>
 <li>Mắt ở đích đó, hạ thẳng người xuống. Tay <strong>bridge</strong> (tay đỡ cơ phía trước) phải đặt thật chính xác: ông gọi đó là chìa khóa của việc ngắm → tờ 09, Bước 6.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-rail-target.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-rail-target.svg" alt="Một điểm cụ thể để mắt bám: một chấm trên cloth, hoặc một điểm trên rail." loading="lazy"></a><figcaption>Hình: Một điểm cụ thể để mắt bám: một chấm trên cloth, hoặc một điểm trên rail.</figcaption></figure>
+<figure id="fig-12-rail-target"><a class="zoom" href="../img/vi/12-rail-target.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-rail-target.svg" alt="Một điểm cụ thể để mắt bám: một chấm trên cloth, hoặc một điểm trên rail." width="426" height="362" loading="lazy"></a><figcaption>Hình: Một điểm cụ thể để mắt bám: một chấm trên cloth, hoặc một điểm trên rail.</figcaption></figure>
 
-<h3 id="buoc-10-de-cay-co-tim-duong-giup-ban">Bước 10. Để cây cơ tìm đường giúp bạn</h3>
+<h3 id="step-10">Bước 10. Để cây cơ tìm đường giúp bạn</h3>
 <ul>
 <li><strong>Cue pivot</strong> (xoay cơ quanh đầu cơ): đặt cơ dọc đường tới pocket, <strong>tip</strong> (đầu cơ) chạm nỉ tại tâm ghost ball.</li>
 <li>Điểm đó cách mép object ball nửa đường kính bi, ở phía xa pocket. Hãy tập ước lượng khoảng hở đó.</li>
@@ -115,10 +115,10 @@
 <li>→ Cơ bây giờ nằm trên aiming line. Hãy đứng sau cơ trong suốt lúc làm việc này.</li>
 <li><strong>Air cue</strong> (giơ cơ trên không): khi đang đứng, giơ cơ lên sao cho bạn thấy nó đi qua object ball và pocket.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-cue-pivot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-cue-pivot.svg" alt="Cue pivot: tip đặt ở tâm ghost ball, rồi xoay đuôi cơ tới trên tâm cue ball." loading="lazy"></a><figcaption>Hình: Cue pivot: tip đặt ở tâm ghost ball, rồi xoay đuôi cơ tới trên tâm cue ball.</figcaption></figure>
+<figure id="fig-12-cue-pivot"><a class="zoom" href="../img/vi/12-cue-pivot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-cue-pivot.svg" alt="Cue pivot: tip đặt ở tâm ghost ball, rồi xoay đuôi cơ tới trên tâm cue ball." width="536" height="409" loading="lazy"></a><figcaption>Hình: Cue pivot: tip đặt ở tâm ghost ball, rồi xoay đuôi cơ tới trên tâm cue ball.</figcaption></figure>
 
-<h2 id="phan-4-nguoi-choi-gioi-that-su-ngam-the-nao">Phần 4. Người chơi giỏi thật sự ngắm thế nào <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-nguoi-choi-hang-dau-khong-theo-quy-trinh-nao">Bước 11. Người chơi hàng đầu không theo quy trình nào</h3>
+<h2 id="part-4">Phần 4. Người chơi giỏi thật sự ngắm thế nào <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Người chơi hàng đầu không theo quy trình nào</h3>
 <ul>
 <li>Người chơi hàng đầu không dùng hệ thống ngắm từng bước nào cho cut shot. Họ ngắm bằng trực giác: họ cứ thế thấy góc và đường.</li>
 <li>Hỏi họ ngắm thế nào, đa số không trả lời rõ được, vì họ làm mà không cần nghĩ.</li>
@@ -126,7 +126,7 @@
 <li><strong>DAM</strong> (Dave&#39;s Aiming Method) là bản tóm tắt của ông về những gì họ làm. Ông nói nó không hẳn là một hệ thống.</li>
 <li>Các phần của nó, đã dạy ở tờ 09 và 11: ngắm khi đứng, đầu trên đường ngắm, hạ thẳng xuống, kiểm tra khi cơ đứng yên, khóa mắt.</li>
 </ul>
-<h3 id="buoc-12-ho-dung-moi-thu-mat-thay-duoc">Bước 12. Họ dùng mọi thứ mắt thấy được</h3>
+<h3 id="step-12">Bước 12. Họ dùng mọi thứ mắt thấy được</h3>
 <ul>
 <li>Người đánh giỏi dùng mọi thông tin thị giác có được: ghost ball, contact point, line of centers, độ chồng của hai bi, các góc so với rail.</li>
 <li>Bản thân ông kết hợp trực giác thuần (&quot;thấy góc&quot;), ghost ball và contact point.</li>
@@ -134,7 +134,7 @@
 <li>Khi đang học: xếp đường từng bước bằng ghost ball, và dùng trực giác để kiểm tra lại.</li>
 <li>Khi có kinh nghiệm, bạn thấy được góc và có thể không cần hình dung ghost ball nữa.</li>
 </ul>
-<h3 id="buoc-13-ghost-ball-truoc-nhu-banh-xe-tap">Bước 13. Ghost ball trước, như bánh xe tập</h3>
+<h3 id="step-13">Bước 13. Ghost ball trước, như bánh xe tập</h3>
 <ul>
 <li>Ông gọi ghost ball là công cụ hình dung hữu ích nhất cho đa số người.</li>
 <li>Các cách dựa trên ghost ball là &quot;training wheels&quot; (bánh xe tập): giúp được ngay, và dẫn tới cách đa số người chơi, kể cả pro, rốt cuộc sẽ ngắm.</li>
@@ -142,30 +142,30 @@
 <li>Hoặc đánh dấu tâm ghost ball trên nỉ bằng miếng dán tròn có lỗ → một điểm chính xác để ngắm.</li>
 <li>Object ball loại bi sọc sẽ giúp: xoay sọc về phía pocket, con số nằm ở contact point.</li>
 </ul>
-<h3 id="buoc-14-he-thong-that-duy-nhat-la-luyen-tap">Bước 14. Hệ thống thật duy nhất là luyện tập</h3>
+<h3 id="step-14">Bước 14. Hệ thống thật duy nhất là luyện tập</h3>
 <ul>
 <li><strong>HAMB</strong> = &quot;hit a million balls&quot; (đánh một triệu bi). Ông nói không có đường tắt và không có &quot;viên đạn bạc&quot; cho việc ngắm.</li>
 <li>Luyện tập phải thông minh: tập nhiều, tìm nguyên nhân mỗi cú hụt, và học từ nó.</li>
 <li>Ngắm đến khá tự nhiên với đa số người. Kỹ thuật cơ bản và một routine tốt thì không → hãy dồn công vào đó.</li>
 </ul>
-<h3 id="buoc-15-tim-nguyen-nhan-mot-cu-hut">Bước 15. Tìm nguyên nhân một cú hụt</h3>
+<h3 id="step-15">Bước 15. Tìm nguyên nhân một cú hụt</h3>
 <ul>
 <li>Năm nguyên nhân thường gặp theo ông: (1) ngắm ẩu, (2) xếp cơ và tip ẩu, (3) đầu không ở đúng chỗ trên đường ngắm.</li>
 <li>(4) Không bù cho throw hoặc cho <strong>sidespin</strong> (xoáy ngang), (5) stroke (cú ra cơ) kém.</li>
 <li>Đa số người đánh hụt vì nguyên nhân 1. Nguyên nhân 5 cũng hay gặp.</li>
 <li>Có lẽ nguyên nhân hay gặp nhất của ngắm sai: không ngắm khi đứng, rồi chỉnh rất nhiều khi đã xuống.</li>
 </ul>
-<h2 id="phan-5-aiming-system-mot-ban-do-trung-thuc">Phần 5. Aiming system: một bản đồ trung thực <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-16-hai-ho">Bước 16. Hai họ</h3>
+<h2 id="part-5">Phần 5. Aiming system: một bản đồ trung thực <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-16">Bước 16. Hai họ</h3>
 <ul>
 <li><strong>Aiming system</strong> (hệ thống ngắm) = một chuỗi bước cố định nhằm dẫn bạn tới aiming line.</li>
 <li>Họ A tìm đúng ghost ball bằng một lối khác: cue pivot, parallel lines, double-the-distance. Đây là bánh xe tập ở Bước 13.</li>
 <li>Họ B đưa ra một thực đơn ngắn gồm vài cách xếp cố định: fractional-ball aiming, SAM, center-to-edge (CTE).</li>
 <li>Hai bước tiếp theo nói về họ B. Mỗi hệ thống có tên được một dòng ở phần Để sau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-family-a.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-family-a.svg" alt="Parallel lines và double-the-distance: hai cách tới cùng một ghost ball." loading="lazy"></a><figcaption>Hình: Parallel lines và double-the-distance: hai cách tới cùng một ghost ball.</figcaption></figure>
+<figure id="fig-12-family-a"><a class="zoom" href="../img/vi/12-family-a.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-family-a.svg" alt="Parallel lines và double-the-distance: hai cách tới cùng một ghost ball." width="100000" height="99919" loading="lazy"></a><figcaption>Hình: Parallel lines và double-the-distance: hai cách tới cùng một ghost ball.</figcaption></figure>
 
-<h3 id="buoc-17-vai-duong-ngam-khong-the-phu-het-moi-cu">Bước 17. Vài đường ngắm không thể phủ hết mọi cú</h3>
+<h3 id="step-17">Bước 17. Vài đường ngắm không thể phủ hết mọi cú</h3>
 <ul>
 <li>Với một cú đánh cho trước, N đường ngắm chỉ cho object ball N hướng đi, giả sử bạn đánh trúng chỗ mình ngắm.</li>
 <li>Có hướng nào tới được pocket hay không tùy vào pocket nằm đâu và xa bao nhiêu. Bi gần hoặc pocket to thì dễ tha lỗi hơn.</li>
@@ -173,9 +173,9 @@
 <li>Chỉ ba đường (15°, 30°, 45°) cho các cú cắt từ 7.5° tới 52.5°: bi cách pocket dưới 1 foot → cú nào cũng vào; trên 2 feet → chưa tới một nửa.</li>
 <li>→ Ở giữa các đường, bạn phải tự chỉnh, dù biết hay không biết. Hệ thống không làm phần đó thay bạn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-lines-of-aim.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-lines-of-aim.svg" alt="Hai line of aim cách nhau 15°: gần pocket thì cả hai vào, xa hơn thì cả hai hụt." loading="lazy"></a><figcaption>Hình: Hai line of aim cách nhau 15°: gần pocket thì cả hai vào, xa hơn thì cả hai hụt.</figcaption></figure>
+<figure id="fig-12-lines-of-aim"><a class="zoom" href="../img/vi/12-lines-of-aim.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-lines-of-aim.svg" alt="Hai line of aim cách nhau 15°: gần pocket thì cả hai vào, xa hơn thì cả hai hụt." width="700" height="290" loading="lazy"></a><figcaption>Hình: Hai line of aim cách nhau 15°: gần pocket thì cả hai vào, xa hơn thì cả hai hụt.</figcaption></figure>
 
-<h3 id="buoc-18-ket-luan-cua-ong">Bước 18. Kết luận của ông</h3>
+<h3 id="step-18">Bước 18. Kết luận của ông</h3>
 <ul>
 <li>Hệ thống có thể giúp một số người: nó buộc bạn tập trung vào việc ngắm và xếp cơ, làm có phương pháp và giữ một routine đều.</li>
 <li>Nhưng thấy được góc là một kỹ năng chỉ đến từ luyện tập và kinh nghiệm đánh trúng. Riêng hệ thống không cho bạn được.</li>
@@ -183,7 +183,7 @@
 <li>Điều ông bác bỏ: vài đường cố định mà đánh được mọi cú, không cần chỉnh và không cần biết pocket ở đâu.</li>
 <li>Chỗ ông thấy hệ thống rất hữu ích: điều khiển cue ball, ngắm khi có sidespin, kick shot và bank shot (các cú dội băng) → <a href="20-cue-ball-control.html">20. Cue ball control</a>; thêm: tờ 19, 21, 34.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Throw.</strong> Ma sát đẩy object ball lệch một chút khỏi line of centers, nên ghost ball đúng phải dịch đi một ít. Ông nói đa số cú có thể bỏ qua nó. → <a href="24-throw.html">24. Throw</a>, <a href="https://drdavepoolinfo.com/tutorial/throw/" target="_blank" rel="noopener">throw tutorial</a></li>
 <li><strong>Ngắm khi có sidespin.</strong> Mọi thứ ở trên giả định tip chạm đúng tâm cue ball. Sidespin đổi đường cue ball đi tới ghost ball; chỉ throw mới đổi chỗ ghost ball phải nằm. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/" target="_blank" rel="noopener">aim compensation</a></li>
@@ -203,13 +203,13 @@
 <li><strong>Các loại cú khác.</strong> Bi frozen (nằm sát nhau), combination, carom, bank và kick có cách ngắm riêng. → <a href="27-frozen.html">27. Frozen balls</a>, <a href="26-combination.html">26. Combinations</a>, <a href="19-30-90-rules.html">19. 30° and 90° rules</a>, <a href="34-bank-kick.html">34. Bank and kick shots</a></li>
 <li><strong>Các con số đằng sau tờ này.</strong> Cut angle cho mọi ball-hit fraction, và mỗi loại cú cần bao nhiêu đường ngắm. → <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-23.pdf" target="_blank" rel="noopener">fraction và cut angle</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-13.pdf" target="_blank" rel="noopener">số đường ngắm cần có</a>, <a href="https://drdavepoolinfo.com/faq/aiming/lines-of-aim/" target="_blank" rel="noopener">limited lines of aim</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Ghost ball với người giúp.</strong> Dùng bi sọc làm object ball: sọc hướng về pocket, con số ở contact point. Ngắm và giữ yên. Người giúp đặt một bi thứ hai vào vị trí ghost ball; chỉnh lại đường ngắm nếu cần. Người giúp lấy bi ra; bạn đánh. Lặp lại ở nhiều góc và khoảng cách. (<a href="https://drdavepoolinfo.com/resource_files/ghost_ball_aiming.pdf" target="_blank" rel="noopener">bài tập</a>)</li>
 <li><strong>Một ghost ball, nhiều góc.</strong> Đánh dấu tâm ghost ball bằng miếng dán tròn có lỗ. Giơ cơ phía trên cue ball, tip ở trên miếng dán, để thấy aiming line. Đánh từ vài vị trí cue ball khác nhau: đích vẫn là một. (<a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/ghost_ball_template.pdf" target="_blank" rel="noopener">ghost ball template</a>)</li>
 <li><strong>Ba cú mốc.</strong> Với object ball ở foot spot, video chỉ chỗ đặt cue ball cho 3/4-, 1/2- và 1/4-ball hit. Xếp từng cú, hình dung độ chồng của hai bi khi còn đứng, rồi đánh vào lỗ. (<a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2026/may26.pdf" target="_blank" rel="noopener">bài viết</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Object ball và pocket giữ nguyên. Bạn dời cue ball sang bên một gang tay. Cái nào thay đổi: contact point, ghost ball, aiming line, cut angle?</li>
 <li>Ở một cut shot, người mới ngắm tâm cue ball đúng vào contact point cần có. Cú chạm quá dày hay quá mỏng, và vì sao?</li>
@@ -222,7 +222,7 @@
 <li>Giữa 1/2-ball hit (30°) và 1/4-ball hit (48.6°). Ở 30° đường ngắm đi đúng qua mép, nên cú mỏng hơn sẽ đi ra ngoài mép. Theo công thức, f = 1 − sin 40° ≈ 0.36 (Bước 6 và 7).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/tutorial/how-to-aim/" target="_blank" rel="noopener">aiming tutorial</a>, <a href="https://drdavepoolinfo.com/faq/aiming/ghost-ball/" target="_blank" rel="noopener">ghost-ball aiming</a>, <a href="https://drdavepoolinfo.com/bd_articles/2008/oct08.pdf" target="_blank" rel="noopener">Fundamentals – Part II: aiming</a>, <a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">Aim visualization techniques</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/aiming/fractional/" target="_blank" rel="noopener">fractional-ball aiming</a>, <a href="https://drdavepoolinfo.com/bd_articles/2011/june11.pdf" target="_blank" rel="noopener">Aim, Align, Sight – Part I</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-23.pdf" target="_blank" rel="noopener">TP A.23</a>, <a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">The half-ball hit is important</a>, <a href="https://drdavepoolinfo.com/faq/aiming/cte/aiming-system/" target="_blank" rel="noopener">CTE: cách nó hoạt động</a> (chữ &quot;outside&quot;)</li>

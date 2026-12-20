@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>34. Bank and kick shots · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,14 +15,14 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="16-follow.html">16. Follow</a> · <a href="21-sidespin.html">21. Sidespin</a> · <a href="24-throw.html">24. Throw</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Một bi chắn đường thẳng → bạn cho bi dội qua <strong>rail</strong> (băng).</li>
 <li>Mọi cú như vậy chỉ có một câu hỏi: ngắm vào điểm nào trên rail?</li>
 <li>Câu trả lời là điểm gương, cộng một khoản chỉnh mà bạn đoán trước được hướng. Dr. Dave liệt kê hơn 20 hệ; tờ này dạy vài hệ ông khuyên dùng, các hệ còn lại chỉ nêu tên.</li>
 </ul>
-<h2 id="phan-1-mo-hinh-guong">Phần 1. Mô hình gương <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-bank-hay-kick-bi-nao-di-vao-rail">Bước 1. Bank hay kick: bi nào đi vào rail</h3>
+<h2 id="part-1">Phần 1. Mô hình gương <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Bank hay kick: bi nào đi vào rail</h3>
 <ul>
 <li><strong>Kick shot</strong> = <strong>cue ball</strong> (bi cái) chạm rail trước, rồi mới chạm <strong>object ball</strong> (bi mục tiêu).</li>
 <li><strong>Bank shot</strong> = object ball chạm rail trước, rồi mới vào <strong>pocket</strong> (lỗ).</li>
@@ -30,9 +30,9 @@
 <li>Kick: <strong>tip</strong> (đầu cơ) quyết định xoáy của bi chạm rail. Bank: object ball chỉ có xoáy do cú chạm tạo ra.</li>
 <li>Cả hai đều là cú có tỉ lệ thành công thấp → chỉ dùng khi không có lựa chọn tốt hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-bank-vs-kick.svg" alt="Kick: cue ball chạm rail trước. Bank: object ball chạm rail trước." loading="lazy"></a><figcaption>Hình: Kick: cue ball chạm rail trước. Bank: object ball chạm rail trước.</figcaption></figure>
+<figure id="fig-34-bank-vs-kick"><a class="zoom" href="../img/vi/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-bank-vs-kick.svg" alt="Kick: cue ball chạm rail trước. Bank: object ball chạm rail trước." width="912" height="568" loading="lazy"></a><figcaption>Hình: Kick: cue ball chạm rail trước. Bank: object ball chạm rail trước.</figcaption></figure>
 
-<h3 id="buoc-2-hai-con-so-tren-rail-a-va-b">Bước 2. Hai con số trên rail: a và b</h3>
+<h3 id="step-2">Bước 2. Hai con số trên rail: a và b</h3>
 <ul>
 <li><strong>Diamond</strong> (nút trên băng) = các dấu cách đều nhau trên rail. Dùng chúng làm thước.</li>
 <li>Đích là số 0. Đếm diamond dọc theo rail, ra xa dần.</li>
@@ -40,7 +40,7 @@
 <li>Đích nào cũng đo như vậy: <strong>corner pocket</strong> (lỗ góc), <strong>side pocket</strong> (lỗ giữa), hay một bi gần rail. Rail dài hay rail ngắn đều được.</li>
 <li>Giải thích từ đầu, có hình: <a href="../vi/sliding-bank-4-10.html">sliding bank 4-10</a>, Bước 1 tới 3.</li>
 </ul>
-<h3 id="buoc-3-luat-guong-b-a-2">Bước 3. Luật gương: b = a / 2</h3>
+<h3 id="step-3">Bước 3. Luật gương: b = a / 2</h3>
 <ul>
 <li>Gương: góc vào = góc ra.</li>
 <li>→ Lượt về bi dịch ngang đúng bằng lượt đi → a − b = b.</li>
@@ -48,28 +48,28 @@
 <li>Các đường nên thuộc: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5.</li>
 <li>Phần lớn các hệ bên dưới là luật này cộng một khoản chỉnh.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-mirror.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-mirror.svg" alt="Gương: góc tới = góc dội, nên b = a / 2 (ở đây a = 2, b = 1)." loading="lazy"></a><figcaption>Hình: Gương: góc tới = góc dội, nên b = a / 2 (ở đây a = 2, b = 1).</figcaption></figure>
+<figure id="fig-34-mirror"><a class="zoom" href="../img/vi/34-mirror.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-mirror.svg" alt="Gương: góc tới = góc dội, nên b = a / 2 (ở đây a = 2, b = 1)." width="512" height="544" loading="lazy"></a><figcaption>Hình: Gương: góc tới = góc dội, nên b = a / 2 (ở đây a = 2, b = 1).</figcaption></figure>
 
-<h3 id="buoc-4-short-va-long-hai-kieu-lech-dich">Bước 4. Short và long: hai kiểu lệch đích</h3>
+<h3 id="step-4">Bước 4. Short và long: hai kiểu lệch đích</h3>
 <ul>
 <li><strong>Short</strong> = bi dội ra &quot;đứng&quot; hơn dự tính → không tới được đích.</li>
 <li><strong>Long</strong> = bi dội ra rộng hơn dự tính → đi quá đích.</li>
 <li>Bị short → cho bi chạm rail gần đích hơn (b nhỏ hơn).</li>
 <li>Bị long → cho bi chạm rail xa đích hơn (b lớn hơn).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-short.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-short.svg" alt="Ngắm điểm gương → short (đỏ). Chạm rail gần pocket hơn → vào (xanh lá)." loading="lazy"></a><figcaption>Hình: Ngắm điểm gương → short (đỏ). Chạm rail gần pocket hơn → vào (xanh lá).</figcaption></figure>
+<figure id="fig-34-short"><a class="zoom" href="../img/vi/34-short.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-short.svg" alt="Ngắm điểm gương → short (đỏ). Chạm rail gần pocket hơn → vào (xanh lá)." width="512" height="633" loading="lazy"></a><figcaption>Hình: Ngắm điểm gương → short (đỏ). Chạm rail gần pocket hơn → vào (xanh lá).</figcaption></figure>
 
-<h2 id="phan-2-vi-sao-bi-that-khong-phai-guong">Phần 2. Vì sao bi thật không phải gương <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-5-bi-rolling-hay-sliding-luc-toi-rail">Bước 5. Bi rolling hay sliding lúc tới rail</h3>
+<h2 id="part-2">Phần 2. Vì sao bi thật không phải gương <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-5">Bước 5. Bi rolling hay sliding lúc tới rail</h3>
 <ul>
 <li><strong>Sliding</strong> (trượt) = lúc tới rail bi không có <strong>topspin</strong> (xoáy tới) cũng không có <strong>backspin</strong> (xoáy lùi), tức là stun. <strong>Rolling</strong> (lăn tự nhiên) = có topspin tự nhiên.</li>
 <li>Sliding → bi dội ra short hơn luật gương, chỉ cong rất ít → <strong>b &lt; a / 2</strong>.</li>
 <li>Rolling → topspin kéo đường bi cong về phía trước sau khi dội → dài hơn → lại khoảng b = a / 2.</li>
 <li>Backspin, ở cú kick → đường bi cong ngược lại sau khi dội → còn short hơn nữa.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-rebound-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-rebound-spin.svg" alt="Cùng một đường vào rail: rolling cong về phía trước, stun dội short, backspin cong về sau. Bên dưới, nhìn ngang: cushion thêm xoáy lăn." loading="lazy"></a><figcaption>Hình: Cùng một đường vào rail: rolling cong về phía trước, stun dội short, backspin cong về sau. Bên dưới, nhìn ngang: cushion thêm xoáy lăn.</figcaption></figure>
+<figure id="fig-34-rebound-spin"><a class="zoom" href="../img/vi/34-rebound-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-rebound-spin.svg" alt="Cùng một đường vào rail: rolling cong về phía trước, stun dội short, backspin cong về sau. Bên dưới, nhìn ngang: cushion thêm xoáy lăn." width="100000" height="216061" loading="lazy"></a><figcaption>Hình: Cùng một đường vào rail: rolling cong về phía trước, stun dội short, backspin cong về sau. Bên dưới, nhìn ngang: cushion thêm xoáy lăn.</figcaption></figure>
 
-<h3 id="buoc-6-toc-do-va-khoang-cach-quyet-dinh-rolling-hay-sliding">Bước 6. Tốc độ và khoảng cách quyết định rolling hay sliding</h3>
+<h3 id="step-6">Bước 6. Tốc độ và khoảng cách quyết định rolling hay sliding</h3>
 <ul>
 <li>Ở cú bank, object ball trượt trên <strong>cloth</strong> (nỉ) rồi chuyển dần sang lăn.</li>
 <li>Bi <strong>frozen</strong> (nằm sát rail) hoặc rất gần rail → vẫn sliding ở mọi tốc độ.</li>
@@ -77,9 +77,9 @@
 <li>Tốc độ vừa → lăn dở dang → góc dội phụ thuộc quá nhiều vào tốc độ. Người bank giỏi hiếm khi dùng.</li>
 <li>Đánh nhanh thì kết quả cũng ít khác nhau giữa các bàn hơn. Cái giá: bi đi nhanh thì pocket khó nhận hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-roll-distance.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-roll-distance.svg" alt="Nhìn ngang, cách đều thời gian: bi xa rail và đánh chậm tới rail đã rolling (dài hơn); đánh nhanh, hoặc bi gần rail, tới rail vẫn sliding (short hơn)." loading="lazy"></a><figcaption>Hình: Nhìn ngang, cách đều thời gian: bi xa rail và đánh chậm tới rail đã rolling (dài hơn); đánh nhanh, hoặc bi gần rail, tới rail vẫn sliding (short hơn).</figcaption></figure>
+<figure id="fig-34-roll-distance"><a class="zoom" href="../img/vi/34-roll-distance.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-roll-distance.svg" alt="Nhìn ngang, cách đều thời gian: bi xa rail và đánh chậm tới rail đã rolling (dài hơn); đánh nhanh, hoặc bi gần rail, tới rail vẫn sliding (short hơn)." width="809" height="490" loading="lazy"></a><figcaption>Hình: Nhìn ngang, cách đều thời gian: bi xa rail và đánh chậm tới rail đã rolling (dài hơn); đánh nhanh, hoặc bi gần rail, tới rail vẫn sliding (short hơn).</figcaption></figure>
 
-<h3 id="buoc-7-sidespin-khong-dung-tru-khi-ban-co-y">Bước 7. Sidespin: không dùng, trừ khi bạn cố ý</h3>
+<h3 id="step-7">Bước 7. Sidespin: không dùng, trừ khi bạn cố ý</h3>
 <ul>
 <li><strong>Running spin</strong> = <strong>sidespin</strong> (xoáy ngang) làm bi rời rail dài hơn và nhanh hơn. <strong>Reverse spin</strong> = ngược lại: short hơn và chậm hơn.</li>
 <li>Kick thẳng vào rail, điều kiện thường gặp: 1/3, 2/3, 3/3 lượng spin tối đa → lệch khoảng 1, 2, 3 diamond theo chiều ngang bàn.</li>
@@ -87,9 +87,9 @@
 <li>→ Hệ nào giả định không có sidespin thì cần tip nằm đúng trên đường dọc giữa bi. Dính một chút xíu sidespin là lệch đích.</li>
 <li>Ở cú bank, <strong>cut</strong> (cú cắt) hoặc sidespin trên cue ball tạo sidespin cho object ball → hiệu ứng y như vậy (Bước 14).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-sidespin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-sidespin.svg" alt="Đánh thẳng ngang bàn: 1/3, 2/3, max sidespin → lệch khoảng 1, 2, 3 diamond." loading="lazy"></a><figcaption>Hình: Đánh thẳng ngang bàn: 1/3, 2/3, max sidespin → lệch khoảng 1, 2, 3 diamond.</figcaption></figure>
+<figure id="fig-34-sidespin"><a class="zoom" href="../img/vi/34-sidespin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-sidespin.svg" alt="Đánh thẳng ngang bàn: 1/3, 2/3, max sidespin → lệch khoảng 1, 2, 3 diamond." width="512" height="574" loading="lazy"></a><figcaption>Hình: Đánh thẳng ngang bàn: 1/3, 2/3, max sidespin → lệch khoảng 1, 2, 3 diamond.</figcaption></figure>
 
-<h3 id="buoc-8-cai-ban">Bước 8. Cái bàn</h3>
+<h3 id="step-8">Bước 8. Cái bàn</h3>
 <ul>
 <li>Hệ nào cũng chỉ cho một đường tham chiếu. Mỗi bàn kick và bank khác nhau một chút.</li>
 <li>Cloth mới, sạch, trơn và không khí khô → dài hơn.</li>
@@ -97,17 +97,17 @@
 <li>Bàn hiệu Diamond cho bi dội short hơn hẳn các hiệu khác → ngắm sao cho bi đi dài hơn.</li>
 <li>→ Thử bàn trước khi tin một hệ trên bàn đó (xem &quot;Thử ở bàn&quot;).</li>
 </ul>
-<h2 id="phan-3-hai-he-nen-hoc-truoc">Phần 3. Hai hệ nên học trước <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-9-hai-cay-thuoc-diamond-hay-rail-groove">Bước 9. Hai cây thước: diamond hay rail groove</h3>
+<h2 id="part-3">Phần 3. Hai hệ nên học trước <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-9">Bước 9. Hai cây thước: diamond hay rail groove</h3>
 <ul>
 <li>Từ đầu tới giờ a và b được đếm &quot;qua diamond&quot;: đường ngắm đi qua các dấu diamond trên mặt rail.</li>
 <li><strong>Rail groove</strong> (vệt trên nỉ nơi bi nằm khi chạm băng). Các điểm trên nó mang số của diamond đối diện.</li>
 <li>Cùng một đường, mỗi thước đọc một khác: 4.4 → 2 ở rail groove là khoảng 4.6 → 1.8 qua diamond.</li>
 <li>→ Hệ nào cũng nói rõ nó dùng thước nào. Hãy dùng đúng thước đó.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-two-rulers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rulers.svg" alt="Một đường, hai cây thước: 4.4 → 2 ở rail groove ≈ 4.6 → 1.8 qua diamond." loading="lazy"></a><figcaption>Hình: Một đường, hai cây thước: 4.4 → 2 ở rail groove ≈ 4.6 → 1.8 qua diamond.</figcaption></figure>
+<figure id="fig-34-two-rulers"><a class="zoom" href="../img/vi/34-two-rulers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rulers.svg" alt="Một đường, hai cây thước: 4.4 → 2 ở rail groove ≈ 4.6 → 1.8 qua diamond." width="586" height="548" loading="lazy"></a><figcaption>Hình: Một đường, hai cây thước: 4.4 → 2 ở rail groove ≈ 4.6 → 1.8 qua diamond.</figcaption></figure>
 
-<h3 id="buoc-10-bi-rolling-2-to-1-qua-diamond">Bước 10. Bi rolling: 2-to-1 qua diamond</h3>
+<h3 id="step-10">Bước 10. Bi rolling: 2-to-1 qua diamond</h3>
 <ul>
 <li>Dr. Dave gọi đây là hệ cơ bản và quan trọng nhất.</li>
 <li>Điều kiện: đánh chậm, bi rolling, không sidespin. Dùng cho kick, và cho bank chậm mà bi kịp rolling hoàn toàn.</li>
@@ -115,9 +115,9 @@
 <li>Vì sao dùng thước này: bi rolling dội ra rộng hơn lúc vào, và đo qua diamond đã tính sẵn phần đó.</li>
 <li>Đúng tới khoảng đường 5 → 2.5. Trên mức đó bi đi long: ở phần lớn các bàn, từ a = 8 ngắm xa đích hơn b = 4 khoảng một viên bi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-two-to-one.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-to-one.svg" alt="2-to-1 qua diamond: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, tất cả vào lỗ góc." loading="lazy"></a><figcaption>Hình: 2-to-1 qua diamond: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, tất cả vào lỗ góc.</figcaption></figure>
+<figure id="fig-34-two-to-one"><a class="zoom" href="../img/vi/34-two-to-one.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-to-one.svg" alt="2-to-1 qua diamond: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, tất cả vào lỗ góc." width="616" height="550" loading="lazy"></a><figcaption>Hình: 2-to-1 qua diamond: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, tất cả vào lỗ góc.</figcaption></figure>
 
-<h3 id="buoc-11-sliding-bank-twice-plus-tenths">Bước 11. Sliding bank: twice-plus-tenths</h3>
+<h3 id="step-11">Bước 11. Sliding bank: twice-plus-tenths</h3>
 <ul>
 <li>Dr. Dave gọi đây là hệ chính xác nhất cho sliding bank. Nó thay hệ cũ 1/3-more-than-twice của ông.</li>
 <li>Điều kiện: object ball sliding (đánh nhanh, hoặc bi gần rail thì tốc độ nào cũng được), chạm thẳng, không sidespin.</li>
@@ -125,10 +125,10 @@
 <li>Các đường: 1.1 → 0.5, 2.2 → 1, 3.3 → 1.5, 4.4 → 2, và cứ thế tới 7.7 → 3.5.</li>
 <li>Đo qua diamond, các đường này gần với b = 0.4 × a (Bước 9: 1.8 ≈ 0.4 × 4.6). Đó chính là <a href="../vi/sliding-bank-4-10.html">hệ 4-10</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-twice-plus-tenths.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-twice-plus-tenths.svg" alt="Twice-plus-tenths, đọc ở rail groove: a = 2.2 × b." loading="lazy"></a><figcaption>Hình: Twice-plus-tenths, đọc ở rail groove: a = 2.2 × b.</figcaption></figure>
+<figure id="fig-34-twice-plus-tenths"><a class="zoom" href="../img/vi/34-twice-plus-tenths.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-twice-plus-tenths.svg" alt="Twice-plus-tenths, đọc ở rail groove: a = 2.2 × b." width="912" height="568" loading="lazy"></a><figcaption>Hình: Twice-plus-tenths, đọc ở rail groove: a = 2.2 × b.</figcaption></figure>
 
-<h2 id="phan-4-dung-va-chinh-hai-he-tren">Phần 4. Dùng và chỉnh hai hệ trên <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-bi-nam-giua-hai-duong">Bước 12. Bi nằm giữa hai đường</h3>
+<h2 id="part-4">Phần 4. Dùng và chỉnh hai hệ trên <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Bi nằm giữa hai đường</h3>
 <ul>
 <li>Phần lớn các cú không nằm trên đường đã thuộc. Có hai cách tìm đường đi qua bi của bạn.</li>
 <li>Dùng số: đặt cơ qua bi, đọc a và b, rồi xoay cơ tới khi hai số khớp với luật.</li>
@@ -136,9 +136,9 @@
 <li>Xoay: bắt đầu từ đường gần nhất. Xoay cơ sao cho đuôi cơ dịch xa gấp đôi tip.</li>
 <li>Đừng tịnh tiến cơ song song ra khỏi một đường của hệ: bi nằm giữa hai đường thì lệch rất xa.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-between-lines.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-between-lines.svg" alt="Xoay cơ từ đường gần nhất (đuôi cơ dịch xa gấp đôi tip) → vào. Tịnh tiến song song → hụt." loading="lazy"></a><figcaption>Hình: Xoay cơ từ đường gần nhất (đuôi cơ dịch xa gấp đôi tip) → vào. Tịnh tiến song song → hụt.</figcaption></figure>
+<figure id="fig-34-between-lines"><a class="zoom" href="../img/vi/34-between-lines.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-between-lines.svg" alt="Xoay cơ từ đường gần nhất (đuôi cơ dịch xa gấp đôi tip) → vào. Tịnh tiến song song → hụt." width="401" height="735" loading="lazy"></a><figcaption>Hình: Xoay cơ từ đường gần nhất (đuôi cơ dịch xa gấp đôi tip) → vào. Tịnh tiến song song → hụt.</figcaption></figure>
 
-<h3 id="buoc-13-kick-rolling-nhanh-hon-luat-cu-thuoc-moi">Bước 13. Kick rolling nhanh hơn: luật cũ, thước mới</h3>
+<h3 id="step-13">Bước 13. Kick rolling nhanh hơn: luật cũ, thước mới</h3>
 <ul>
 <li>Nhanh hơn → đường bi cong về trước muộn hơn → cú kick short hơn.</li>
 <li>Cách sửa: giữ b = a / 2, nhưng dời thước từ hàng diamond vào dần phía rail groove.</li>
@@ -146,9 +146,9 @@
 <li>Vừa, hoặc đích cách rail 1–2 diamond → giữa cushion (tip đặt dưới cushion).</li>
 <li>Nhanh, hoặc đích cách rail chưa tới 1 diamond → rail groove.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-speed-rulers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-speed-rulers.svg" alt="Kick nhanh hơn → dời cây thước từ diamond vào phía rail groove." loading="lazy"></a><figcaption>Hình: Kick nhanh hơn → dời cây thước từ diamond vào phía rail groove.</figcaption></figure>
+<figure id="fig-34-speed-rulers"><a class="zoom" href="../img/vi/34-speed-rulers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-speed-rulers.svg" alt="Kick nhanh hơn → dời cây thước từ diamond vào phía rail groove." width="370" height="205" loading="lazy"></a><figcaption>Hình: Kick nhanh hơn → dời cây thước từ diamond vào phía rail groove.</figcaption></figure>
 
-<h3 id="buoc-14-bank-co-cut-cu-cham-lam-object-ball-xoay">Bước 14. Bank có cut: cú chạm làm object ball xoáy</h3>
+<h3 id="step-14">Bước 14. Bank có cut: cú chạm làm object ball xoáy</h3>
 <ul>
 <li>Ma sát lúc chạm cho object ball sidespin: <strong>cut-induced spin</strong> do cú cut, <strong>spin transfer</strong> do sidespin của cue ball.</li>
 <li><strong>Outside cut</strong> = cue ball chạm object ball ở phía ngược với hướng bank → reverse spin → short.</li>
@@ -156,9 +156,9 @@
 <li>Sidespin của cue ball truyền sang thành spin ngược chiều: trái trên cue ball → phải trên object ball.</li>
 <li>Hai cách sửa: over-cut một chút (cắt mỏng hơn), hoặc dùng <strong>gearing outside spin</strong> (hai bi ăn khớp như bánh răng nên không còn hai hiệu ứng trên) → <a href="21-sidespin.html">21. Sidespin</a>, <a href="24-throw.html">24. Throw</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-cut-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-cut-spin.svg" alt="Cùng đường object ball: inside cut → long, outside cut → short (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Cùng đường object ball: inside cut → long, outside cut → short (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-34-cut-spin"><a class="zoom" href="../img/vi/34-cut-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-cut-spin.svg" alt="Cùng đường object ball: inside cut → long, outside cut → short (vẽ phóng đại)." width="620" height="550" loading="lazy"></a><figcaption>Hình: Cùng đường object ball: inside cut → long, outside cut → short (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-15-co-y-doi-goc-doi">Bước 15. Cố ý đổi góc dội</h3>
+<h3 id="step-15">Bước 15. Cố ý đổi góc dội</h3>
 <ul>
 <li>Kick short hơn: backspin kéo cue ball cong ngược lại sau khi dội. Thêm reverse spin thì còn short hơn.</li>
 <li>Kick rolling short hơn mà không cần spin: đánh nhanh hơn để đường cong về trước tới muộn.</li>
@@ -166,7 +166,7 @@
 <li>Bank: nhanh hơn thì short hơn. Spin truyền sang làm nó short hơn hoặc dài hơn (&quot;twist&quot; cú bank).</li>
 <li>Bẻ cong đường bank về phía short sau khi dội: làm được, nhưng ít hơn nhiều so với nhiều người nghĩ.</li>
 </ul>
-<h3 id="buoc-16-double-kiss">Bước 16. Double kiss</h3>
+<h3 id="step-16">Bước 16. Double kiss</h3>
 <ul>
 <li><strong>Double kiss</strong> = ở cú bank, object ball dội về và chạm cue ball lần nữa. Khó tránh khi object ball nằm gần rail.</li>
 <li>Cách kiểm tra cho <strong>cross-corner bank</strong> (dội rail dài vào corner pocket): kéo dài đường nối tâm hai bi.</li>
@@ -174,8 +174,8 @@
 <li>Đi qua giữa pocket → rủi ro rất thấp. Đường ranh giới chính xác thay đổi một chút theo từng bàn.</li>
 <li>Lối thoát: chạm dày hơn và đánh nhanh hơn. Hoặc backspin kèm outside spin để thoát phía trước; topspin kèm inside spin để thoát phía sau.</li>
 </ul>
-<h2 id="phan-5-cac-truong-hop-khac-moi-truong-hop-mot-he">Phần 5. Các trường hợp khác, mỗi trường hợp một hệ <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-17-khong-can-so-equal-distance-va-mirror">Bước 17. Không cần số: equal-distance và mirror</h3>
+<h2 id="part-5">Phần 5. Các trường hợp khác, mỗi trường hợp một hệ <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-17">Bước 17. Không cần số: equal-distance và mirror</h3>
 <ul>
 <li>Cả hai tìm ra đúng điểm trên rail như 2-to-1, bằng mắt, và hai bi nằm đâu trên bàn cũng được.</li>
 <li><strong>Equal-distance</strong>: đặt cơ qua cue ball, tip trên rail. Dời tip dọc rail tới khi nó nằm chính giữa đường của cơ và đích.</li>
@@ -183,9 +183,9 @@
 <li>&quot;Rail&quot; ở đây là cây thước của Bước 13, chọn theo tốc độ. Ở cú bank, đo từ object ball tới pocket.</li>
 <li>Dr. Dave gọi mirror là hệ đơn giản nhất, và dùng equal-distance khi hai bi nằm ở vị trí bất kỳ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-mirror-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-mirror-kick.svg" alt="Mirror: lấy khoảng cách từ đích tới thước, đặt sang phía bên kia, rồi ngắm vào ảnh đó." loading="lazy"></a><figcaption>Hình: Mirror: lấy khoảng cách từ đích tới thước, đặt sang phía bên kia, rồi ngắm vào ảnh đó.</figcaption></figure>
+<figure id="fig-34-mirror-kick"><a class="zoom" href="../img/vi/34-mirror-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-mirror-kick.svg" alt="Mirror: lấy khoảng cách từ đích tới thước, đặt sang phía bên kia, rồi ngắm vào ảnh đó." width="560" height="489" loading="lazy"></a><figcaption>Hình: Mirror: lấy khoảng cách từ đích tới thước, đặt sang phía bên kia, rồi ngắm vào ảnh đó.</figcaption></figure>
 
-<h3 id="buoc-18-kick-goc-nong-vao-bi-gan-rail-contact-point-mirror">Bước 18. Kick góc nông vào bi gần rail: contact-point mirror</h3>
+<h3 id="step-18">Bước 18. Kick góc nông vào bi gần rail: contact-point mirror</h3>
 <ul>
 <li>Điều kiện: object ball cách cushion khoảng một viên bi, góc vào rail nông, cue ball rolling với tốc độ chậm tới vừa.</li>
 <li>Tìm <strong>contact point</strong> (điểm chạm) cần có trên object ball. Đo từ đó tới <strong>nose</strong> (mép nhô ra) của cushion.</li>
@@ -193,9 +193,9 @@
 <li>Quá chậm → chạm quá dày. Quá nhanh → chạm quá mỏng.</li>
 <li>Bi gần cushion hơn một viên bi → ngắm gần bi hơn. Xa hơn → ngắm xa bi hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-contact-point-mirror.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-contact-point-mirror.svg" alt="Contact-point mirror: lấy khoảng d (từ contact point tới nose của cushion) đặt sang bên kia nose, rồi ngắm tâm cue ball vào đó." loading="lazy"></a><figcaption>Hình: Contact-point mirror: lấy khoảng d (từ contact point tới nose của cushion) đặt sang bên kia nose, rồi ngắm tâm cue ball vào đó.</figcaption></figure>
+<figure id="fig-34-contact-point-mirror"><a class="zoom" href="../img/vi/34-contact-point-mirror.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-contact-point-mirror.svg" alt="Contact-point mirror: lấy khoảng d (từ contact point tới nose của cushion) đặt sang bên kia nose, rồi ngắm tâm cue ball vào đó." width="520" height="249" loading="lazy"></a><figcaption>Hình: Contact-point mirror: lấy khoảng d (từ contact point tới nose của cushion) đặt sang bên kia nose, rồi ngắm tâm cue ball vào đó.</figcaption></figure>
 
-<h3 id="buoc-19-hai-rail-midpoint-parallel-shift">Bước 19. Hai rail: midpoint-parallel-shift</h3>
+<h3 id="step-19">Bước 19. Hai rail: midpoint-parallel-shift</h3>
 <ul>
 <li>Dùng cho cú kick qua hai rail quanh một góc bàn. Dr. Dave gọi đây là hệ phổ biến và hữu ích nhất cho loại cú này.</li>
 <li>Tìm điểm giữa của cue ball và đích. Chĩa cơ qua điểm đó vào corner pocket.</li>
@@ -203,9 +203,9 @@
 <li>Đánh cue ball rolling có running spin. Lượng chuẩn: tip ở vị trí 10:30 hoặc 1:30 trên mặt đồng hồ.</li>
 <li>Sidespin làm cue ball lệch hướng (<strong>squirt</strong>) → phải bù đường ngắm → <a href="22-squirt.html">22. Squirt</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-two-rail-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rail-kick.svg" alt="1 = midpoint → lỗ góc. 2 = cùng hướng đó, dời song song tới cue ball." loading="lazy"></a><figcaption>Hình: 1 = midpoint → lỗ góc. 2 = cùng hướng đó, dời song song tới cue ball.</figcaption></figure>
+<figure id="fig-34-two-rail-kick"><a class="zoom" href="../img/vi/34-two-rail-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rail-kick.svg" alt="1 = midpoint → lỗ góc. 2 = cùng hướng đó, dời song song tới cue ball." width="596" height="613" loading="lazy"></a><figcaption>Hình: 1 = midpoint → lỗ góc. 2 = cùng hướng đó, dời song song tới cue ball.</figcaption></figure>
 
-<h3 id="buoc-20-chinh-cu-kick-hai-rail">Bước 20. Chỉnh cú kick hai rail</h3>
+<h3 id="step-20">Bước 20. Chỉnh cú kick hai rail</h3>
 <ul>
 <li>Không cần chỉnh khi: đường qua điểm giữa nằm trên đường chéo 45° nối side pocket với corner pocket, và đích cách rail thứ hai một khoảng vừa.</li>
 <li>Đích gần rail thứ hai → short → ngắm xa corner pocket hơn. Đích xa → long → ngắm gần hơn.</li>
@@ -213,9 +213,9 @@
 <li>Quá ít spin → long. Quá nhiều spin → short.</li>
 <li>Tốc độ: với lượng spin chuẩn và đường ngắm đã bù, gần như không ảnh hưởng.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-two-rail-distance.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rail-distance.svg" alt="Sau rail thứ hai, cue ball dội ra short rồi cong về trước: đích gần rail đó thì bi đi short (ngắm xa pocket hơn), đích xa thì bi đi long (ngắm gần hơn)." loading="lazy"></a><figcaption>Hình: Sau rail thứ hai, cue ball dội ra short rồi cong về trước: đích gần rail đó thì bi đi short (ngắm xa pocket hơn), đích xa thì bi đi long (ngắm gần hơn).</figcaption></figure>
+<figure id="fig-34-two-rail-distance"><a class="zoom" href="../img/vi/34-two-rail-distance.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-two-rail-distance.svg" alt="Sau rail thứ hai, cue ball dội ra short rồi cong về trước: đích gần rail đó thì bi đi short (ngắm xa pocket hơn), đích xa thì bi đi long (ngắm gần hơn)." width="496" height="662" loading="lazy"></a><figcaption>Hình: Sau rail thứ hai, cue ball dội ra short rồi cong về trước: đích gần rail đó thì bi đi short (ngắm xa pocket hơn), đích xa thì bi đi long (ngắm gần hơn).</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Plus System</strong> (ông có dùng). Kick hai và ba rail, chạm rail ngắn trước, bi rolling có running spin. Diamond ở rail ngắn mang số 3, 5, 7; ngắm số nào thì cue ball dịch lên rail dài bấy nhiêu diamond. Ông chọn hệ này khi hai bi quá xa nhau để dùng Bước 19. → <a href="https://drdavepoolinfo.com/faq/bank-kick/plus/" target="_blank" rel="noopener">Plus System</a>, <a href="https://drdavepoolinfo.com/resource_files/Plus_System.pdf" target="_blank" rel="noopener">tờ tóm tắt</a></li>
 <li><strong>Corner-5 System</strong> (ông có dùng; ông gọi nó là một trong những hệ phức tạp nhất). Kick từ hai rail trở lên, chạm rail dài trước. Số ở rail thứ ba = số của cue ball − số ở rail thứ nhất. Một đường nên biết: từ góc bàn, ngắm gần 2.5 trên rail dài → ba rail tới góc đối diện. → <a href="https://drdavepoolinfo.com/faq/bank-kick/corner-5/" target="_blank" rel="noopener">Corner-5</a>, <a href="https://drdavepoolinfo.com/resource_files/Corner-5_System.pdf" target="_blank" rel="noopener">tờ tóm tắt</a></li>
@@ -242,13 +242,13 @@
 <li><strong>Jump hoặc massé thay cho kick.</strong> Các cách khác để vượt qua bi chắn. → <a href="35-jump.html">35. Jump</a>, <a href="36-masse.html">36. Massé</a></li>
 <li><strong>Thêm drill</strong> (bài tập). → <a href="https://drdavepoolinfo.com/faq/drill/bank/" target="_blank" rel="noopener">bank drills</a>, <a href="https://drdavepoolinfo.com/faq/drill/kick/" target="_blank" rel="noopener">kick drills</a>, <a href="38-drill.html">38. Drills</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Bốn cú thử cho mọi bàn.</strong> Hai cú kick rolling chậm đo qua diamond: 2 → 1 và 4 → 2. Hai cú sliding bank đo ở rail groove: 2.2 → 1 và 4.4 → 2, object ball gần rail, đánh kiểu stop shot. Ghi lại mỗi cú short hay long. (<a href="https://drdavepoolinfo.com/resource_files/kick_and_bank_test_shots.pdf" target="_blank" rel="noopener">hình</a>, <a href="https://youtu.be/3n6wmlThak8" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Drill bank theo góc cut.</strong> Object ball cách rail một diamond, thấp hơn side pocket một diamond; bank nó sang side pocket bên kia. Đánh dấu cue ball bằng đồng xu. Mỗi lần dời cue ball một viên bi, và học xem mỗi góc cut đổi đường ngắm bao nhiêu. (<a href="https://youtu.be/s_8Mu0lIyFg" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Drill kick hai rail.</strong> Đặt cue ball và một object ball ở chỗ bất kỳ, đánh dấu cả hai bằng đồng xu. Kick qua hai rail theo Bước 19 và Bước 20. Hụt → đặt lại theo đồng xu rồi đánh lại. Đếm số lần trúng liên tiếp. (<a href="https://youtu.be/RQSc5fdJWqg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Một cú sliding bank: object ball sẽ chạm cushion ở b = 1.5, đo ở rail groove. Đường đi của nó phải cắt rail gần ở đâu? Vì sao đáp số lớn hơn 3?</li>
 <li>Cú kick rolling chậm của bạn trên đường 4 → 2, đo qua diamond, trúng đích. Bạn đánh lại với tốc độ nhanh. Nó lệch về phía nào, và bạn đổi gì?</li>
@@ -261,7 +261,7 @@
 <li>Short: outside cut cho object ball reverse spin (Bước 14). Over-cut một chút, hoặc dùng gearing outside spin (Bước 14).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/Fo_43UDcmvk" target="_blank" rel="noopener">NV B.95: bi stun cong sau khi dội băng</a> (bi stun chỉ cong về phía short một chút), <a href="https://drdavepoolinfo.com/tutorial/kicks-and-banks/" target="_blank" rel="noopener">bank and kick tutorial</a>, <a href="https://drdavepoolinfo.com/faq/bank-kick/mirror/" target="_blank" rel="noopener">mirror system</a>, <a href="https://drdavepoolinfo.com/faq/bank-kick/two-to-one/" target="_blank" rel="noopener">hệ 2-to-1</a>, <a href="https://youtu.be/GaWnmePhmuA" target="_blank" rel="noopener">video thuật ngữ</a>, <a href="https://youtu.be/kWUADt_5cks" target="_blank" rel="noopener">video khác biệt giữa các bàn</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/bank-kick/effects/" target="_blank" rel="noopener">bank and kick effects</a>, <a href="https://drdavepoolinfo.com/faq/bank-kick/fast-advantages/" target="_blank" rel="noopener">advantages of fast speed</a>, <a href="https://youtu.be/11iSqkJjWgM" target="_blank" rel="noopener">video effects and adjustments</a>, <a href="https://youtu.be/4QWcQhytefI" target="_blank" rel="noopener">The only diamond system you need</a>, <a href="https://drdavepoolinfo.com/faq/bank-kick/testing/" target="_blank" rel="noopener">testing a table</a>, <a href="https://drdavepoolinfo.com/faq/bank-kick/diamond/" target="_blank" rel="noopener">bàn Diamond</a></li>

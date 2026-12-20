@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>18. Speed control · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,21 +15,21 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="10-stroke.html">10. Stroke</a> · <a href="15-stun.html">15. Stun</a> · <a href="16-follow.html">16. Follow</a> · <a href="17-draw.html">17. Draw</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Ngắm quyết định bi có vào lỗ không. Lực đánh quyết định <strong>cue ball</strong> (bi cái) dừng ở đâu, tức là cú sau dễ hay khó.</li>
 <li>Dr. Dave xếp nó thứ ba: sau việc đưa bi vào lỗ và điều khiển hướng cue ball, speed control là kỹ năng nền quan trọng nhất.</li>
 <li>Cảm giác thật chỉ đến từ luyện tập. Vài quy tắc và tỉ lệ cho bạn biết nên tập gì và nên chờ đợi gì.</li>
 </ul>
-<h2 id="phan-1-mot-nut-dieu-khien-do-dai-stroke">Phần 1. Một nút điều khiển: độ dài stroke <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-ba-thu-quyet-dinh-cue-ball-di-bao-xa">Bước 1. Ba thứ quyết định cue ball đi bao xa</h3>
+<h2 id="part-1">Phần 1. Một nút điều khiển: độ dài stroke <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Ba thứ quyết định cue ball đi bao xa</h3>
 <ul>
 <li><strong>Speed control</strong> = đánh cue ball sao cho nó dừng gần chỗ bạn muốn.</li>
 <li>Sau khi nó chạm <strong>object ball</strong> (bi mục tiêu), quãng đường nó đi tùy vào ba thứ.</li>
 <li>Đó là: tốc độ của nó, xoáy của nó (xoáy tới, xoáy lùi hoặc không xoáy), và <strong>cut angle</strong> (góc cắt: cú đánh lệch khỏi đường thẳng bao nhiêu).</li>
 <li>→ Phần 1: cách đặt tốc độ. Phần 2: xoáy và cut angle làm gì với tốc độ đó.</li>
 </ul>
-<h3 id="buoc-2-do-dai-stroke-la-nut-dieu-khien">Bước 2. Độ dài stroke là nút điều khiển</h3>
+<h3 id="step-2">Bước 2. Độ dài stroke là nút điều khiển</h3>
 <ul>
 <li>Tăng tốc cơ êm như nhau ở mọi <strong>stroke</strong> (cú ra cơ) → stroke dài hơn cho tốc độ lớn hơn.</li>
 <li>Hình ảnh của ông: chân ga xe hơi. Giữ ga càng lâu, xe chạy càng nhanh.</li>
@@ -37,18 +37,18 @@
 <li>Ông gọi đây có lẽ là lời khuyên hữu ích nhất về speed control.</li>
 <li>Giữ một <strong>bridge length</strong> (đoạn cơ từ tay đỡ tới cue ball) cho mọi cú → chỉ độ dài stroke đổi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-stroke-length.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-stroke-length.svg" alt="Cùng bridge: backstroke ngắn → cú đánh nhẹ, backstroke dài → cú đánh mạnh." loading="lazy"></a><figcaption>Hình: Cùng bridge: backstroke ngắn → cú đánh nhẹ, backstroke dài → cú đánh mạnh.</figcaption></figure>
+<figure id="fig-18-stroke-length"><a class="zoom" href="../img/vi/18-stroke-length.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-stroke-length.svg" alt="Cùng bridge: backstroke ngắn → cú đánh nhẹ, backstroke dài → cú đánh mạnh." width="690" height="328" loading="lazy"></a><figcaption>Hình: Cùng bridge: backstroke ngắn → cú đánh nhẹ, backstroke dài → cú đánh mạnh.</figcaption></figure>
 
-<h3 id="buoc-3-danh-het-cu">Bước 3. Đánh hết cú</h3>
+<h3 id="step-3">Bước 3. Đánh hết cú</h3>
 <ul>
 <li>Nếu cơ chậm lại trước khi chạm bi, tốc độ sẽ rất khó kiểm soát.</li>
 <li>→ Tăng tốc êm xuyên qua bi ở mọi cú, kể cả cú nhẹ.</li>
 <li>Cú nhẹ (cú <strong>finesse</strong>): đừng kéo stroke dài rồi đẩy cơ đi đều đều. Dùng stroke ngắn mà vẫn tăng tốc.</li>
 <li>Bridge length ngắn hơn giúp giữ stroke đó ngắn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-accelerate.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-accelerate.svg" alt="Stroke tốt vẫn đang tăng tốc khi tip chạm bi; stroke xấu đã chậm lại." loading="lazy"></a><figcaption>Hình: Stroke tốt vẫn đang tăng tốc khi tip chạm bi; stroke xấu đã chậm lại.</figcaption></figure>
+<figure id="fig-18-accelerate"><a class="zoom" href="../img/vi/18-accelerate.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-accelerate.svg" alt="Stroke tốt vẫn đang tăng tốc khi tip chạm bi; stroke xấu đã chậm lại." width="650" height="420" loading="lazy"></a><figcaption>Hình: Stroke tốt vẫn đang tăng tốc khi tip chạm bi; stroke xấu đã chậm lại.</figcaption></figure>
 
-<h3 id="buoc-4-bon-do-dai-stroke-bon-toc-do">Bước 4. Bốn độ dài stroke, bốn tốc độ</h3>
+<h3 id="step-4">Bước 4. Bốn độ dài stroke, bốn tốc độ</h3>
 <ul>
 <li>Ông chia stroke của mình thành bốn phần: 1/4 = chậm, 1/2 = vừa, 3/4 = nhanh, cả stroke = cú mạnh.</li>
 <li>Cân chỉnh: đánh riêng cue ball thẳng dọc bàn, đi rồi về, với từng độ dài.</li>
@@ -56,9 +56,9 @@
 <li>Bàn của ông: 1/4 → về tới head string. 1/2 → hai <strong>rail</strong> (băng), về tới giữa bàn.</li>
 <li>3/4 → ba rail, tới foot string. Cả stroke → ba rail, về tới head string.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-four-laps.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-four-laps.svg" alt="Bàn của ông, chỉ đánh cue ball dọc bàn: stroke 1/4, 1/2, 3/4 và cả stroke. Bàn của bạn sẽ khác." loading="lazy"></a><figcaption>Hình: Bàn của ông, chỉ đánh cue ball dọc bàn: stroke 1/4, 1/2, 3/4 và cả stroke. Bàn của bạn sẽ khác.</figcaption></figure>
+<figure id="fig-18-four-laps"><a class="zoom" href="../img/vi/18-four-laps.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-four-laps.svg" alt="Bàn của ông, chỉ đánh cue ball dọc bàn: stroke 1/4, 1/2, 3/4 và cả stroke. Bàn của bạn sẽ khác." width="912" height="676" loading="lazy"></a><figcaption>Hình: Bàn của ông, chỉ đánh cue ball dọc bàn: stroke 1/4, 1/2, 3/4 và cả stroke. Bàn của bạn sẽ khác.</figcaption></figure>
 
-<h3 id="buoc-5-1-8-rule-do-dai-stroke-bang-con-so">Bước 5. 1/8 rule: độ dài stroke bằng con số</h3>
+<h3 id="step-5">Bước 5. 1/8 rule: độ dài stroke bằng con số</h3>
 <ul>
 <li>Chia bridge length thành 8 phần. Đo bằng diamond: d giữa hai bi, x là đoạn cue ball cần đi sau đó.</li>
 <li><strong>Tip</strong> (đầu cơ) rất thấp, cú stop hoặc stun (<a href="15-stun.html">15. Stun</a>) → kéo cơ về d phần.</li>
@@ -66,9 +66,9 @@
 <li>Tip cao, follow shot (cue ball đi tiếp) → kéo cơ về x phần. Khoảng cách d không cộng thêm gì.</li>
 <li>Chỉ dùng cho cú gần thẳng; con số đổi theo người và theo bàn. Chi tiết: <a href="16-follow.html">16. Follow</a>, Bước 7; <a href="17-draw.html">17. Draw</a>, Bước 10.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-eighth-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-eighth-rule.svg" alt="Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi." loading="lazy"></a><figcaption>Hình: Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi.</figcaption></figure>
+<figure id="fig-18-eighth-rule"><a class="zoom" href="../img/vi/18-eighth-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-eighth-rule.svg" alt="Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi." width="100000" height="88348" loading="lazy"></a><figcaption>Hình: Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi.</figcaption></figure>
 
-<h3 id="buoc-6-do-cao-tip-cho-quang-duong-on-dinh-nhat">Bước 6. Độ cao tip cho quãng đường ổn định nhất</h3>
+<h3 id="step-6">Bước 6. Độ cao tip cho quãng đường ổn định nhất</h3>
 <ul>
 <li><strong>Lag shot</strong> = cú đánh quyết định ai được phá bi trước. Chỉ quãng đường cue ball đi là quan trọng (<a href="33-lag.html">33. Lag Shot</a>).</li>
 <li>Với mọi cú kiểu đó → đánh cao hơn tâm 0.2 R, khoảng 60% chiều cao viên bi. R = bán kính bi.</li>
@@ -76,21 +76,21 @@
 <li>Đánh ở 0.4 R (lăn ngay: <a href="16-follow.html">16. Follow</a>, Bước 5) → không mất phần đó, nhưng bi rời tip chậm hơn.</li>
 <li>→ 0.2 R nằm ở giữa: lệch độ cao tip một chút thì quãng đường đổi ít nhất. Cú follow gần hoặc nhanh vẫn cần 0.4 R.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/33-three-heights.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/33-three-heights.svg" alt="Nhìn từ bên, cùng tốc độ cơ: đánh giữa thì trượt trước (9.5 ft), 0.2R có chút topspin (11 ft), 0.5R có topspin nhưng ít tốc độ (7 ft)." loading="lazy"></a><figcaption>Hình: Nhìn từ bên, cùng tốc độ cơ: đánh giữa thì trượt trước (9.5 ft), 0.2R có chút topspin (11 ft), 0.5R có topspin nhưng ít tốc độ (7 ft).</figcaption></figure>
+<figure id="fig-33-three-heights"><a class="zoom" href="../img/vi/33-three-heights.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/33-three-heights.svg" alt="Nhìn từ bên, cùng tốc độ cơ: đánh giữa thì trượt trước (9.5 ft), 0.2R có chút topspin (11 ft), 0.5R có topspin nhưng ít tốc độ (7 ft)." width="905" height="421" loading="lazy"></a><figcaption>Hình: Nhìn từ bên, cùng tốc độ cơ: đánh giữa thì trượt trước (9.5 ft), 0.2R có chút topspin (11 ft), 0.5R có topspin nhưng ít tốc độ (7 ft).</figcaption></figure>
 
-<figure><a class="zoom" href="../img/vi/33-tip-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/33-tip-height.svg" alt="Cùng tốc độ cơ: cue ball đi xa nhất ở 0.2R, và sai lệch tip height nhỏ ở đó ít ảnh hưởng nhất." loading="lazy"></a><figcaption>Hình: Cùng tốc độ cơ: cue ball đi xa nhất ở 0.2R, và sai lệch tip height nhỏ ở đó ít ảnh hưởng nhất.</figcaption></figure>
+<figure id="fig-33-tip-height"><a class="zoom" href="../img/vi/33-tip-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/33-tip-height.svg" alt="Cùng tốc độ cơ: cue ball đi xa nhất ở 0.2R, và sai lệch tip height nhỏ ở đó ít ảnh hưởng nhất." width="645" height="450" loading="lazy"></a><figcaption>Hình: Cùng tốc độ cơ: cue ball đi xa nhất ở 0.2R, và sai lệch tip height nhỏ ở đó ít ảnh hưởng nhất.</figcaption></figure>
 
-<h2 id="phan-2-cu-cham-chia-toc-do-the-nao">Phần 2. Cú chạm chia tốc độ thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-stun-cue-ball-mat-dung-bang-ball-hit-fraction">Bước 7. Stun: cue ball mất đúng bằng ball-hit fraction</h3>
+<h2 id="part-2">Phần 2. Cú chạm chia tốc độ thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Stun: cue ball mất đúng bằng ball-hit fraction</h3>
 <ul>
 <li><strong>Ball-hit fraction</strong> = phần object ball bị cue ball che lúc chạm. Chạm trọn = 1, <strong>half-ball hit</strong> (che một nửa) = 1/2.</li>
 <li>Stun shot (lúc chạm không có xoáy tới, không có xoáy lùi) → cue ball mất đúng phần đó của tốc độ.</li>
 <li>Chạm 1/4 bi → mất 1/4. Chạm 1/2 bi → mất 1/2. Chạm 3/4 bi → mất 3/4. Chạm trọn → mất hết: đó là stop shot (cú dừng).</li>
 <li>→ Cut mỏng: stroke nhẹ cũng đưa cue ball đi xa. Chạm dày: muốn cue ball đi được phải đánh mạnh hơn nhiều.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-stun-fraction.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-stun-fraction.svg" alt="Stun shot: cue ball mất đúng phần tốc độ bằng ball-hit fraction." loading="lazy"></a><figcaption>Hình: Stun shot: cue ball mất đúng phần tốc độ bằng ball-hit fraction.</figcaption></figure>
+<figure id="fig-18-stun-fraction"><a class="zoom" href="../img/vi/18-stun-fraction.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-stun-fraction.svg" alt="Stun shot: cue ball mất đúng phần tốc độ bằng ball-hit fraction." width="470" height="716" loading="lazy"></a><figcaption>Hình: Stun shot: cue ball mất đúng phần tốc độ bằng ball-hit fraction.</figcaption></figure>
 
-<h3 id="buoc-8-stun-voi-cut-45-chia-deu">Bước 8. Stun với cut 45°: chia đều</h3>
+<h3 id="step-8">Bước 8. Stun với cut 45°: chia đều</h3>
 <ul>
 <li>Stun shot, cut angle 45° → hai bi rời đi cùng một góc, cùng tốc độ, và đi cùng một quãng đường.</li>
 <li>Mỗi tốc độ bằng khoảng 70% tốc độ cue ball lúc tới.</li>
@@ -98,9 +98,9 @@
 <li>70% + 70% &gt; 100%: tốc độ không cộng lại được. Năng lượng thì được, và nó tỉ lệ với bình phương tốc độ: 0.7² + 0.7² ≈ 1.</li>
 <li>Quãng đường cũng tỉ lệ với bình phương tốc độ: 0.7² ≈ 0.5. Đó chính là con số 50%.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-45-split.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-45-split.svg" alt="Stun ở góc cut 45°: hai bi đi ra ở 45°, mỗi bi khoảng 70% tốc độ và nửa quãng đường." loading="lazy"></a><figcaption>Hình: Stun ở góc cut 45°: hai bi đi ra ở 45°, mỗi bi khoảng 70% tốc độ và nửa quãng đường.</figcaption></figure>
+<figure id="fig-18-45-split"><a class="zoom" href="../img/vi/18-45-split.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-45-split.svg" alt="Stun ở góc cut 45°: hai bi đi ra ở 45°, mỗi bi khoảng 70% tốc độ và nửa quãng đường." width="520" height="442" loading="lazy"></a><figcaption>Hình: Stun ở góc cut 45°: hai bi đi ra ở 45°, mỗi bi khoảng 70% tốc độ và nửa quãng đường.</figcaption></figure>
 
-<h3 id="buoc-9-cue-ball-rolling-bi-nao-di-xa-hon">Bước 9. Cue ball rolling: bi nào đi xa hơn</h3>
+<h3 id="step-9">Bước 9. Cue ball rolling: bi nào đi xa hơn</h3>
 <ul>
 <li>Cue ball rolling (tới nơi đang lăn tự nhiên: <a href="16-follow.html">16. Follow</a>), chạm trọn → object ball đi xa gấp khoảng 7.5 lần cue ball.</li>
 <li>Hệ số đó chạy từ khoảng 6.5 tới 8 tùy tình trạng bi → hãy thử (sheet 16, Bước 10).</li>
@@ -108,10 +108,10 @@
 <li>Quãng đường bằng nhau, tốc độ bằng nhau (mỗi bi khoảng 58% tốc độ lúc tới): mỏng hơn half-ball một chút, cut khoảng 33.5°.</li>
 <li>Mỏng hơn nữa → cue ball đi xa hơn. Chạm 1/4 bi thì tỉ số khoảng 0.37.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-roll-shares.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-roll-shares.svg" alt="Cue ball lăn: quãng đường chia giữa hai bi, từ chạm trọn (object ball đi xa gấp 7.5 lần) tới chạm 1/4 bi (cue ball đi xa hơn)." loading="lazy"></a><figcaption>Hình: Cue ball lăn: quãng đường chia giữa hai bi, từ chạm trọn (object ball đi xa gấp 7.5 lần) tới chạm 1/4 bi (cue ball đi xa hơn).</figcaption></figure>
+<figure id="fig-18-roll-shares"><a class="zoom" href="../img/vi/18-roll-shares.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-roll-shares.svg" alt="Cue ball lăn: quãng đường chia giữa hai bi, từ chạm trọn (object ball đi xa gấp 7.5 lần) tới chạm 1/4 bi (cue ball đi xa hơn)." width="760" height="460" loading="lazy"></a><figcaption>Hình: Cue ball lăn: quãng đường chia giữa hai bi, từ chạm trọn (object ball đi xa gấp 7.5 lần) tới chạm 1/4 bi (cue ball đi xa hơn).</figcaption></figure>
 
-<h2 id="phan-3-rail-va-ban">Phần 3. Rail và bàn <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-10-rail-lay-di-bao-nhieu">Bước 10. Rail lấy đi bao nhiêu</h3>
+<h2 id="part-3">Phần 3. Rail và bàn <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-10">Bước 10. Rail lấy đi bao nhiêu</h3>
 <ul>
 <li>Bi đi gần như thẳng vào rail thì còn giữ khoảng một nửa tốc độ (sheet 16, Bước 11).</li>
 <li>Số đo cho bi đang lăn, điều kiện thường: còn 72% ngay sau khi dội, còn 52% khi bi lăn lại.</li>
@@ -119,32 +119,32 @@
 <li>Nửa tốc độ → một phần tư quãng đường (Bước 8: quãng đường tỉ lệ với bình phương tốc độ).</li>
 <li>Góc nông, bi đi gần như song song với rail → mất rất ít tốc độ.</li>
 </ul>
-<h3 id="buoc-11-dung-rail-lam-phanh">Bước 11. Dùng rail làm phanh</h3>
+<h3 id="step-11">Bước 11. Dùng rail làm phanh</h3>
 <ul>
 <li>Đích nằm trước rail một đoạn: đừng cố lăn nhẹ cho bi dừng đúng đó. Quá dễ bị hụt hoặc bị lố.</li>
 <li>Đánh vào rail rồi dội ra → rail lấy đi khoảng một nửa tốc độ.</li>
 <li>→ Khoảng sai số cho phép về lực đánh rộng gấp đôi.</li>
 <li>Lag shot, cùng ý đó: tính cho bi chạm rail cuối. Hơi mạnh thì bi vẫn nằm gần; hơi nhẹ ngần ấy thì nằm xa hơn nhiều.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-cushion-brake.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-cushion-brake.svg" alt="Vào rail rồi dội ra: dải tốc độ vẫn dừng trong đích rộng khoảng gấp đôi." loading="lazy"></a><figcaption>Hình: Vào rail rồi dội ra: dải tốc độ vẫn dừng trong đích rộng khoảng gấp đôi.</figcaption></figure>
+<figure id="fig-18-cushion-brake"><a class="zoom" href="../img/vi/18-cushion-brake.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-cushion-brake.svg" alt="Vào rail rồi dội ra: dải tốc độ vẫn dừng trong đích rộng khoảng gấp đôi." width="100000" height="123599" loading="lazy"></a><figcaption>Hình: Vào rail rồi dội ra: dải tốc độ vẫn dừng trong đích rộng khoảng gấp đôi.</figcaption></figure>
 
-<h3 id="buoc-12-moi-ban-co-con-so-rieng">Bước 12. Mỗi bàn có con số riêng</h3>
+<h3 id="step-12">Bước 12. Mỗi bàn có con số riêng</h3>
 <ul>
 <li>Nỉ &quot;nhanh&quot; cản bi lăn rất ít → bi lăn xa hơn nhiều rồi mới dừng.</li>
 <li>Rail nảy mạnh trả lại nhiều tốc độ hơn. Phần lớn bàn hiệu Diamond có rail như vậy và chạy nhanh hơn bàn của ông nhiều.</li>
 <li>Định cho bi dội qua rail → phải thêm lực nhiều hơn hẳn so với quãng đường: rail hút năng lượng.</li>
 <li>→ Tới bàn lạ, đánh bốn lượt ở Bước 4 trước và xem bi dừng ở đâu.</li>
 </ul>
-<h3 id="buoc-13-tinh-truoc-de-luc-danh-bot-quan-trong">Bước 13. Tính trước để lực đánh bớt quan trọng</h3>
+<h3 id="step-13">Bước 13. Tính trước để lực đánh bớt quan trọng</h3>
 <ul>
 <li>Danh sách mẹo về lực đánh của ông có cả việc tính trước: chọn cú đánh tha thứ cho sai số về lực.</li>
 <li>Cho cue ball di chuyển càng ít càng tốt: đường ngắn dễ đoán, đường dài qua nhiều rail thì không.</li>
 <li>Cho cue ball đi dọc theo đường của cú sau, đừng đi cắt ngang nó → lực mạnh nhẹ khác nhau vẫn được.</li>
 <li>Cách tính như vậy → <a href="20-cue-ball-control.html">20. Cue Ball Control</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/20-come-into-line.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/20-come-into-line.svg" alt="Đi vào line: một đoạn dài của đường đi nằm trong shape zone, nên tốc độ ít quan trọng hơn." loading="lazy"></a><figcaption>Hình: Đi vào line: một đoạn dài của đường đi nằm trong shape zone, nên tốc độ ít quan trọng hơn.</figcaption></figure>
+<figure id="fig-20-come-into-line"><a class="zoom" href="../img/vi/20-come-into-line.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/20-come-into-line.svg" alt="Đi vào line: một đoạn dài của đường đi nằm trong shape zone, nên tốc độ ít quan trọng hơn." width="616" height="550" loading="lazy"></a><figcaption>Hình: Đi vào line: một đoạn dài của đường đi nằm trong shape zone, nên tốc độ ít quan trọng hơn.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Tốc độ thường gặp bằng con số.</strong> Chậm 0.45–0.89 m/s, vừa 0.89–1.9, nhanh 1.9–3.2, cú mạnh 3.2–4.5, cú phá bi mạnh 11–13 m/s. → <a href="https://drdavepoolinfo.com/faq/speed/typical/" target="_blank" rel="noopener">typical speeds</a></li>
 <li><strong>Sidespin khi chạm rail.</strong> Xoáy ngang thuận chiều chạy làm bi nhanh thêm khi rời rail; xoáy ngược chiều làm bi chậm lại. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="https://drdavepoolinfo.com/resource_files/english_clock_system.pdf" target="_blank" rel="noopener">tờ clock system</a></li>
@@ -156,13 +156,13 @@
 <li><strong>Lag shot.</strong> → <a href="33-lag.html">33. Lag Shot</a>, <a href="https://drdavepoolinfo.com/bd_articles/2011/oct11.pdf" target="_blank" rel="noopener">The Lag Shot</a></li>
 <li><strong>Đồ thị và chứng minh.</strong> Tốc độ và quãng đường ở mọi cut angle, cho stun và cho roll; vì sao 0.2 R là tốt nhất. → <a href="https://drdavepoolinfo.com/faq/speed/ball-travel-distance/" target="_blank" rel="noopener">ball speeds and travel distances</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-2.pdf" target="_blank" rel="noopener">chứng minh cho stun</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-16.pdf" target="_blank" rel="noopener">chứng minh cho roll</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-6.pdf" target="_blank" rel="noopener">số lần dọc bàn theo tốc độ</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Thang khoảng cách.</strong> Chỉ có cue ball, đánh thẳng dọc bàn tới một khoảng cách bạn chọn. Chỉ đổi độ dài stroke; tip cao hơn tâm 0.2 R. Đạt = cách đích không quá một diamond. Ông lưu ý: bài này chỉ luyện cảm giác đánh dọc bàn. (<a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/speed_control_drill.pdf" target="_blank" rel="noopener">bài tập</a>)</li>
 <li><strong>Bài finesse.</strong> Mười viên bi xếp ngang trên head string. Dùng cơ đánh từng viên thẳng dọc bàn, chỉ vừa đủ vượt viên trước. Đếm số viên đánh được trước khi có viên chạm rail cuối bàn. Ông được 12. (<a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Lực đánh khi có bi phải vào lỗ.</strong> Billiard University Exam I: các bài stop, follow, draw, stun và bài đích. Bốn bài đầu khó dần mỗi khi bạn làm được. Bài nào cũng tính điểm. (<a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">đề thi</a>, <a href="https://drdavepoolinfo.com/faq/speed/drills/" target="_blank" rel="noopener">thêm bài tập</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Stun shot, cùng một stroke hai lần: một lần half-ball hit, một lần chạm 3/4 bi. Tốc độ cue ball sau khi chạm so với nhau thế nào? Còn quãng đường?</li>
 <li>Hai bi cách nhau 3 diamond, gần thẳng. Theo 1/8 rule, kéo cơ về bao nhiêu cho stop shot, cho follow 2 diamond, và cho draw 2 diamond?</li>
@@ -175,7 +175,7 @@
 <li>Rail lấy đi khoảng một nửa tốc độ, nên cùng một sai số về lực thì vị trí cuối lệch ít hơn: khoảng sai số rộng gấp đôi (Bước 10 và 11).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">Top 10 speed control tips and drills</a>, <a href="https://drdavepoolinfo.com/bd_articles/2020/june20.pdf" target="_blank" rel="noopener">bài Speed Control</a>, <a href="https://drdavepoolinfo.com/faq/speed/advice/" target="_blank" rel="noopener">speed control advice</a>, <a href="https://youtu.be/4EzRZ8wE12s" target="_blank" rel="noopener">Bridge length effects</a>, <a href="https://youtu.be/PajpsoPEnjA" target="_blank" rel="noopener">Top 10 reasons for missing</a>, <a href="https://drdavepoolinfo.com/faq/speed/1-8-rule/" target="_blank" rel="noopener">1/8 rule</a>, <a href="https://youtu.be/dJyJuZWhZdA" target="_blank" rel="noopener">How to control draw and follow distance</a>, <a href="https://drdavepoolinfo.com/faq/speed/optimal-tip-height/" target="_blank" rel="noopener">optimal tip height</a>, <a href="https://drdavepoolinfo.com/bd_articles/2011/sept11.pdf" target="_blank" rel="noopener">How high or low should you hit the cue ball?</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/speed/ball-travel-distance/" target="_blank" rel="noopener">ball speeds and travel distances</a>, <a href="https://drdavepoolinfo.com/bd_articles/2009/march09.pdf" target="_blank" rel="noopener">Fundamentals, part VII: speed control</a>, <a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">Top 10 speed control tips and drills</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-16.pdf" target="_blank" rel="noopener">chứng minh cho roll</a> (các tỉ số 7 : 2, 4 : 3 và 0.37, cut 33.5°, con số 58%, và &quot;quãng đường tỉ lệ với bình phương tốc độ&quot;), <a href="https://drdavepoolinfo.com/bd_articles/2025/aug25.pdf" target="_blank" rel="noopener">bài Follow Control</a> (con số 7.5)</li>

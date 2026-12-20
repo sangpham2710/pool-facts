@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>01. Pool terminology · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -14,14 +14,14 @@
 <ul>
 <li>Mức: <strong>học ngay</strong></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Pool có bộ từ riêng. Mọi tờ sau dùng các từ này mà không giải thích lại.</li>
 <li>Các từ xếp thành từng lớp: bàn → bi → cơ và cơ thể → cú chạm → cue ball làm gì sau đó → cut shot → các kiểu cú đánh → ván đấu.</li>
 <li>Mỗi lớp chỉ được định nghĩa bằng các lớp trước nó. Tổng cộng khoảng 60 từ.</li>
 </ul>
-<h2 id="phan-1-ban-bi-co">Phần 1. Bàn, bi, cơ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-cai-ban">Bước 1. Cái bàn</h3>
+<h2 id="part-1">Phần 1. Bàn, bi, cơ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Cái bàn</h3>
 <ul>
 <li>Bàn = một mặt đá phiến phẳng phủ <strong>cloth</strong> (nỉ; có người gọi là &quot;felt&quot;).</li>
 <li><strong>Cushion</strong> (băng) = dải cao su bọc nỉ viền quanh mặt bàn. Bi dội ra từ đó.</li>
@@ -29,7 +29,7 @@
 <li><strong>Pocket</strong> (lỗ) = chỗ hở dùng làm đích. Bàn có sáu lỗ.</li>
 <li><strong>Corner pocket</strong> (lỗ góc) = nằm giữa một rail ngắn và một rail dài. <strong>Side pocket</strong> (lỗ giữa) = nằm ở giữa rail dài.</li>
 </ul>
-<h3 id="buoc-2-cac-dau-va-vung-tren-ban">Bước 2. Các dấu và vùng trên bàn</h3>
+<h3 id="step-2">Bước 2. Các dấu và vùng trên bàn</h3>
 <ul>
 <li><strong>Diamond</strong> (nút trên băng) = một trong các dấu dọc theo rail. Diamond giúp xác định vị trí trên bàn.</li>
 <li>Bàn có đầu head, nơi ván đấu bắt đầu, và đầu foot, nơi xếp bi.</li>
@@ -37,9 +37,9 @@
 <li><strong>Kitchen</strong> = vùng phía sau head string, tới head rail.</li>
 <li><strong>Foot spot</strong> = một điểm ở đầu foot, thường có đánh dấu, nơi xếp bi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-table.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-table.svg" alt="Cái bàn nhìn từ trên xuống. Trong hình này đầu head nằm bên phải." loading="lazy"></a><figcaption>Hình: Cái bàn nhìn từ trên xuống. Trong hình này đầu head nằm bên phải.</figcaption></figure>
+<figure id="fig-01-table"><a class="zoom" href="../img/vi/01-table.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-table.svg" alt="Cái bàn nhìn từ trên xuống. Trong hình này đầu head nằm bên phải." width="990" height="661" loading="lazy"></a><figcaption>Hình: Cái bàn nhìn từ trên xuống. Trong hình này đầu head nằm bên phải.</figcaption></figure>
 
-<h3 id="buoc-3-cac-vien-bi">Bước 3. Các viên bi</h3>
+<h3 id="step-3">Bước 3. Các viên bi</h3>
 <ul>
 <li><strong>Cue ball</strong> (bi cái) = bi trắng. Đây là viên bạn đánh vào.</li>
 <li><strong>Object ball</strong> (bi mục tiêu) = mọi bi còn lại: viên mà cue ball phải chạm, hoặc viên bạn muốn đưa vào lỗ.</li>
@@ -47,18 +47,18 @@
 <li>Object ball có đánh số. <strong>Solids</strong> = bi 1–7, không có sọc. <strong>Stripes</strong> = bi 9–15, có sọc.</li>
 <li><strong>Rack</strong> (khung xếp bi) = khung hình tam giác hoặc hình thoi dùng để xếp bi. Cũng chỉ đống bi đã xếp.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-balls.svg" alt="Các viên bi: cue ball trắng, và các object ball xếp trong rack tam giác (solids 1–7, bi 8, stripes 9–15)." loading="lazy"></a><figcaption>Hình: Các viên bi: cue ball trắng, và các object ball xếp trong rack tam giác (solids 1–7, bi 8, stripes 9–15).</figcaption></figure>
+<figure id="fig-01-balls"><a class="zoom" href="../img/vi/01-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-balls.svg" alt="Các viên bi: cue ball trắng, và các object ball xếp trong rack tam giác (solids 1–7, bi 8, stripes 9–15)." width="100000" height="56160" loading="lazy"></a><figcaption>Hình: Các viên bi: cue ball trắng, và các object ball xếp trong rack tam giác (solids 1–7, bi 8, stripes 9–15).</figcaption></figure>
 
-<h3 id="buoc-4-cay-co">Bước 4. Cây cơ</h3>
+<h3 id="step-4">Bước 4. Cây cơ</h3>
 <ul>
 <li><strong>Cue</strong> (cơ) = cây gậy dùng để đánh cue ball.</li>
 <li><strong>Tip</strong> (đầu cơ) = miếng được gọt tròn, thường bằng da, ở đầu cue. Đây là phần chạm vào cue ball.</li>
 <li><strong>Shaft</strong> (phần ngọn cơ) = phần trước của cue, mang tip. <strong>Butt</strong> (phần đuôi cơ) = phần sau, chỗ tay cầm.</li>
 <li><strong>Chalk</strong> (lơ) = chất khô, nhám, bôi lên tip → tăng ma sát giữa tip và cue ball → ít trượt hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-cue-parts.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-cue-parts.svg" alt="Cây cơ: butt (phần tay cầm), shaft, và tip chạm cue ball; chalk xoa lên tip." loading="lazy"></a><figcaption>Hình: Cây cơ: butt (phần tay cầm), shaft, và tip chạm cue ball; chalk xoa lên tip.</figcaption></figure>
+<figure id="fig-01-cue-parts"><a class="zoom" href="../img/vi/01-cue-parts.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-cue-parts.svg" alt="Cây cơ: butt (phần tay cầm), shaft, và tip chạm cue ball; chalk xoa lên tip." width="740" height="246" loading="lazy"></a><figcaption>Hình: Cây cơ: butt (phần tay cầm), shaft, và tip chạm cue ball; chalk xoa lên tip.</figcaption></figure>
 
-<h3 id="buoc-5-co-the">Bước 5. Cơ thể</h3>
+<h3 id="step-5">Bước 5. Cơ thể</h3>
 <ul>
 <li><strong>Stance</strong> (thế đứng) = vị trí và tư thế cơ thể trong một cú đánh. → <a href="06-stance.html">06. Stance</a></li>
 <li><strong>Grip</strong> (tay cầm cơ) = cách tay sau nắm lấy butt. → <a href="07-grip.html">07. Grip</a></li>
@@ -66,10 +66,10 @@
 <li><strong>Mechanical bridge</strong> (cây kê cơ) = dụng cụ đó: một cây gậy có đầu gắn để dẫn cue khi bạn không với tới thoải mái.</li>
 <li><strong>Stroke</strong> (cú ra cơ) = chuyển động của cue và cánh tay để thực hiện một cú đánh. → <a href="10-stroke.html">10. Stroke</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-body.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-body.svg" alt="Cơ thể: stance (chân và người), grip (tay sau), bridge (tay trước) và stroke (cẳng tay đưa cơ)." loading="lazy"></a><figcaption>Hình: Cơ thể: stance (chân và người), grip (tay sau), bridge (tay trước) và stroke (cẳng tay đưa cơ).</figcaption></figure>
+<figure id="fig-01-body"><a class="zoom" href="../img/vi/01-body.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-body.svg" alt="Cơ thể: stance (chân và người), grip (tay sau), bridge (tay trước) và stroke (cẳng tay đưa cơ)." width="740" height="456" loading="lazy"></a><figcaption>Hình: Cơ thể: stance (chân và người), grip (tay sau), bridge (tay trước) và stroke (cẳng tay đưa cơ).</figcaption></figure>
 
-<h2 id="phan-2-mot-cu-danh-cu-cham-va-dieu-xay-ra-sau-do">Phần 2. Một cú đánh: cú chạm và điều xảy ra sau đó <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-6-tip-cham-cue-ball-o-dau">Bước 6. Tip chạm cue ball ở đâu</h3>
+<h2 id="part-2">Phần 2. Một cú đánh: cú chạm và điều xảy ra sau đó <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-6">Bước 6. Tip chạm cue ball ở đâu</h3>
 <ul>
 <li>Tip có thể chạm cue ball ở tâm, hoặc ở trên, dưới, trái, phải của tâm.</li>
 <li>Trên tâm → <strong>topspin</strong> (xoáy tới): cue ball quay về phía trước.</li>
@@ -77,18 +77,18 @@
 <li>Trái hoặc phải tâm → <strong>sidespin</strong> (xoáy ngang): bi quay theo hoặc ngược chiều kim đồng hồ, nhìn từ trên xuống. Người Mỹ đôi khi gọi là <strong>english</strong>.</li>
 <li>Quá xa tâm, quá khoảng nửa bán kính bi → tip trượt khỏi bi. Đó là <strong>miscue</strong>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-tip-positions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-tip-positions.svg" alt="Những chỗ tip có thể chạm cue ball, nhìn từ phía người đánh." loading="lazy"></a><figcaption>Hình: Những chỗ tip có thể chạm cue ball, nhìn từ phía người đánh.</figcaption></figure>
+<figure id="fig-01-tip-positions"><a class="zoom" href="../img/vi/01-tip-positions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-tip-positions.svg" alt="Những chỗ tip có thể chạm cue ball, nhìn từ phía người đánh." width="550" height="354" loading="lazy"></a><figcaption>Hình: Những chỗ tip có thể chạm cue ball, nhìn từ phía người đánh.</figcaption></figure>
 
-<h3 id="buoc-7-rolling-sliding-stun">Bước 7. Rolling, sliding, stun</h3>
+<h3 id="step-7">Bước 7. Rolling, sliding, stun</h3>
 <ul>
 <li><strong>Rolling</strong> (lăn tự nhiên; natural roll) = bi lăn mà không trượt chút nào trên cloth.</li>
 <li><strong>Sliding</strong> (trượt) = đáy bi trượt trên cloth → có ma sát. Bi nào không rolling thì đang sliding.</li>
 <li><strong>Stun</strong> = không topspin, không backspin. Cue ball chỉ trượt.</li>
 <li>Stun shot = cue ball đang ở trạng thái stun đúng lúc chạm object ball. → <a href="15-stun.html">15. Stun</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Nhìn ngang: backspin, stun (trượt, không xoáy) và lăn, có vạch trên cue ball để thấy nó quay." loading="lazy"></a><figcaption>Hình: Nhìn ngang: backspin, stun (trượt, không xoáy) và lăn, có vạch trên cue ball để thấy nó quay.</figcaption></figure>
+<figure id="fig-15-motion"><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Nhìn ngang: backspin, stun (trượt, không xoáy) và lăn, có vạch trên cue ball để thấy nó quay." width="680" height="412" loading="lazy"></a><figcaption>Hình: Nhìn ngang: backspin, stun (trượt, không xoáy) và lăn, có vạch trên cue ball để thấy nó quay.</figcaption></figure>
 
-<h3 id="buoc-8-cu-thang-stop-follow-draw">Bước 8. Cú thẳng: stop, follow, draw</h3>
+<h3 id="step-8">Bước 8. Cú thẳng: stop, follow, draw</h3>
 <ul>
 <li>Cú thẳng = cue ball, object ball và pocket nằm trên một đường thẳng.</li>
 <li><strong>Stop shot</strong> (cú dừng) = cú thẳng + stun → cue ball đứng lại tại chỗ sau khi chạm.</li>
@@ -96,9 +96,9 @@
 <li><strong>Draw shot</strong> = đánh dưới tâm để có backspin → cue ball lùi lại sau khi chạm. → <a href="17-draw.html">17. Draw</a></li>
 <li>&quot;Follow&quot; và &quot;draw&quot; cũng là tên của chính xoáy đó: follow = topspin, draw = backspin.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-stop-follow-draw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-stop-follow-draw.svg" alt="Nhìn ngang sau khi chạm: stop (không xoáy, đứng lại), follow (topspin, lăn tiếp), draw (backspin, chạy lùi)." loading="lazy"></a><figcaption>Hình: Nhìn ngang sau khi chạm: stop (không xoáy, đứng lại), follow (topspin, lăn tiếp), draw (backspin, chạy lùi).</figcaption></figure>
+<figure id="fig-01-stop-follow-draw"><a class="zoom" href="../img/vi/01-stop-follow-draw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-stop-follow-draw.svg" alt="Nhìn ngang sau khi chạm: stop (không xoáy, đứng lại), follow (topspin, lăn tiếp), draw (backspin, chạy lùi)." width="870" height="444" loading="lazy"></a><figcaption>Hình: Nhìn ngang sau khi chạm: stop (không xoáy, đứng lại), follow (topspin, lăn tiếp), draw (backspin, chạy lùi).</figcaption></figure>
 
-<h3 id="buoc-9-cut-shot-va-ghost-ball">Bước 9. Cut shot và ghost ball</h3>
+<h3 id="step-9">Bước 9. Cut shot và ghost ball</h3>
 <ul>
 <li><strong>Cut shot</strong> (cú cắt) = cú không thẳng: cue ball chạm object ball theo một góc.</li>
 <li><strong>Ghost ball</strong> (bi ma) = vị trí tưởng tượng mà cue ball phải nằm lúc chạm để đẩy object ball đi đúng hướng.</li>
@@ -106,18 +106,18 @@
 <li>Object ball rời đi theo đường đó (trừ khi có throw, Bước 15) → đường đó phải chỉ vào pocket.</li>
 <li><strong>Contact point</strong> (điểm chạm) = nơi bề mặt hai bi gặp nhau lúc chạm. Nó nằm trên line of centers.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-ghost-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-ghost-ball.svg" alt="Một cut shot: cue ball đi tới ghost ball theo một góc; line of centers đi qua contact point tới pocket." loading="lazy"></a><figcaption>Hình: Một cut shot: cue ball đi tới ghost ball theo một góc; line of centers đi qua contact point tới pocket.</figcaption></figure>
+<figure id="fig-01-ghost-ball"><a class="zoom" href="../img/vi/01-ghost-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-ghost-ball.svg" alt="Một cut shot: cue ball đi tới ghost ball theo một góc; line of centers đi qua contact point tới pocket." width="100000" height="71972" loading="lazy"></a><figcaption>Hình: Một cut shot: cue ball đi tới ghost ball theo một góc; line of centers đi qua contact point tới pocket.</figcaption></figure>
 
-<h3 id="buoc-10-cut-angle-va-tangent-line">Bước 10. Cut angle và tangent line</h3>
+<h3 id="step-10">Bước 10. Cut angle và tangent line</h3>
 <ul>
 <li>Aiming line = đường từ cue ball đi qua tâm ghost ball.</li>
 <li><strong>Cut angle</strong> (góc cắt) = góc giữa aiming line và line of centers. Cú thẳng → 0°.</li>
 <li><strong>Tangent line</strong> = đường đi qua tâm ghost ball, vuông góc (90°) với line of centers.</li>
 <li>Với stun shot, cue ball rời đi theo tangent line. → <a href="15-stun.html">15. Stun</a>, <a href="19-30-90-rules.html">19. 30° and 90° rules</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-cut-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-cut-shot.svg" alt="Một cut shot: line of centers, aiming line, cut angle (30°) và tangent line." loading="lazy"></a><figcaption>Hình: Một cut shot: line of centers, aiming line, cut angle (30°) và tangent line.</figcaption></figure>
+<figure id="fig-01-cut-shot"><a class="zoom" href="../img/vi/01-cut-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-cut-shot.svg" alt="Một cut shot: line of centers, aiming line, cut angle (30°) và tangent line." width="461" height="329" loading="lazy"></a><figcaption>Hình: Một cut shot: line of centers, aiming line, cut angle (30°) và tangent line.</figcaption></figure>
 
-<h3 id="buoc-11-cham-day-hay-mong">Bước 11. Chạm dày hay mỏng</h3>
+<h3 id="step-11">Bước 11. Chạm dày hay mỏng</h3>
 <ul>
 <li><strong>Full hit</strong> (chạm dày) = gần như đánh thẳng vào, cut angle nhỏ.</li>
 <li><strong>Thin hit</strong> (chạm mỏng) = cut angle lớn: cue ball chỉ chạm phần rìa ngoài của object ball.</li>
@@ -125,18 +125,18 @@
 <li><strong>Half-ball hit</strong> = tâm cue ball nhắm vào mép object ball → cut angle 30°.</li>
 <li>¾-ball hit → khoảng 15°. ¼-ball hit → khoảng 49°. → <a href="12-aiming.html">12. Aiming</a>, <a href="13-cut.html">13. Cut shot</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Độ dày của cú chạm, nhìn từ chỗ người đánh: full, 3/4, 1/2, 1/4 bi." loading="lazy"></a><figcaption>Hình: Độ dày của cú chạm, nhìn từ chỗ người đánh: full, 3/4, 1/2, 1/4 bi.</figcaption></figure>
+<figure id="fig-12-hit-fractions"><a class="zoom" href="../img/vi/12-hit-fractions.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/12-hit-fractions.svg" alt="Độ dày của cú chạm, nhìn từ chỗ người đánh: full, 3/4, 1/2, 1/4 bi." width="815" height="310" loading="lazy"></a><figcaption>Hình: Độ dày của cú chạm, nhìn từ chỗ người đánh: full, 3/4, 1/2, 1/4 bi.</figcaption></figure>
 
-<h2 id="phan-3-cac-kieu-cu-danh-va-tu-cua-van-dau">Phần 3. Các kiểu cú đánh và từ của ván đấu <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-cu-danh-dung-bang">Bước 12. Cú đánh dùng băng</h3>
+<h2 id="part-3">Phần 3. Các kiểu cú đánh và từ của ván đấu <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Cú đánh dùng băng</h3>
 <ul>
 <li><strong>Bank shot</strong> = object ball dội một hoặc nhiều cushion rồi mới vào lỗ.</li>
 <li><strong>Kick shot</strong> = cue ball dội một hoặc nhiều cushion rồi mới chạm object ball.</li>
 <li>→ Hỏi: bi nào đi tới cushion? Object ball → bank; cue ball → kick. → <a href="34-bank-kick.html">34. Bank and kick shots</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-bank-vs-kick.svg" alt="Kick: cue ball tới cushion trước. Bank: object ball tới cushion trước." loading="lazy"></a><figcaption>Hình: Kick: cue ball tới cushion trước. Bank: object ball tới cushion trước.</figcaption></figure>
+<figure id="fig-34-bank-vs-kick"><a class="zoom" href="../img/vi/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/34-bank-vs-kick.svg" alt="Kick: cue ball tới cushion trước. Bank: object ball tới cushion trước." width="912" height="568" loading="lazy"></a><figcaption>Hình: Kick: cue ball tới cushion trước. Bank: object ball tới cushion trước.</figcaption></figure>
 
-<h3 id="buoc-13-cu-danh-co-bi-thu-ba">Bước 13. Cú đánh có bi thứ ba</h3>
+<h3 id="step-13">Bước 13. Cú đánh có bi thứ ba</h3>
 <ul>
 <li><strong>Combination</strong> (combo) = cue ball đánh một object ball vào một object ball khác, để đưa viên thứ hai vào lỗ.</li>
 <li><strong>Carom</strong> = cue ball bật khỏi một object ball rồi đi vào một object ball khác.</li>
@@ -144,18 +144,18 @@
 <li><strong>Frozen</strong> = chạm sát: bi frozen với một bi khác, hoặc frozen với cushion.</li>
 <li><strong>Cluster</strong> (cụm bi) = hai bi trở lên nằm gần nhau hoặc chạm nhau. → <a href="26-combination.html">26. Combinations</a>, <a href="27-frozen.html">27. Frozen balls</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-third-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-third-ball.svg" alt="Ba cú đánh có bi thứ ba: combination, carom, kiss." loading="lazy"></a><figcaption>Hình: Ba cú đánh có bi thứ ba: combination, carom, kiss.</figcaption></figure>
+<figure id="fig-01-third-ball"><a class="zoom" href="../img/vi/01-third-ball.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-third-ball.svg" alt="Ba cú đánh có bi thứ ba: combination, carom, kiss." width="100000" height="279218" loading="lazy"></a><figcaption>Hình: Ba cú đánh có bi thứ ba: combination, carom, kiss.</figcaption></figure>
 
-<h3 id="buoc-14-cac-cu-dac-biet">Bước 14. Các cú đặc biệt</h3>
+<h3 id="step-14">Bước 14. Các cú đặc biệt</h3>
 <ul>
 <li><strong>Break</strong> (cú phá bi) = cú đầu tiên của ván: cue ball được đánh từ kitchen vào đống bi đã rack. → <a href="30-break.html">30. Break</a></li>
 <li><strong>Safety</strong> (cú phòng thủ) = cú đánh để lại cho đối thủ một thế khó. → <a href="29-safety.html">29. Safety</a></li>
 <li><strong>Jump shot</strong> (cú nhảy bi) = cú ra cơ chúi xuống làm cue ball nảy khỏi mặt bàn, vượt qua bi cản. → <a href="35-jump.html">35. Jump</a></li>
 <li><strong>Massé</strong> = đường cong mạnh của cue ball, do cú chạm lệch tâm, chúi xuống, với cue dựng cao. → <a href="36-masse.html">36. Massé</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-special-shots.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-special-shots.svg" alt="Các cú đặc biệt: break, safety, jump shot, massé." loading="lazy"></a><figcaption>Hình: Các cú đặc biệt: break, safety, jump shot, massé.</figcaption></figure>
+<figure id="fig-01-special-shots"><a class="zoom" href="../img/vi/01-special-shots.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-special-shots.svg" alt="Các cú đặc biệt: break, safety, jump shot, massé." width="204000" height="177833" loading="lazy"></a><figcaption>Hình: Các cú đặc biệt: break, safety, jump shot, massé.</figcaption></figure>
 
-<h3 id="buoc-15-sidespin-lam-gi-voi-cac-bi">Bước 15. Sidespin làm gì với các bi</h3>
+<h3 id="step-15">Bước 15. Sidespin làm gì với các bi</h3>
 <ul>
 <li><strong>Squirt</strong> = khi có sidespin, cue ball không đi theo hướng cue chỉ: nó lệch sang phía ngược với bên tip chạm. → <a href="22-squirt.html">22. Squirt</a></li>
 <li><strong>Swerve</strong> = đường đi của cue ball cong lại trong lúc nó trượt, do sidespin cộng với cue nâng đuôi. → <a href="23-swerve.html">23. Swerve</a></li>
@@ -163,27 +163,27 @@
 <li><strong>Throw</strong> = object ball đi lệch khỏi line of centers, do ma sát giữa hai bi đẩy nó.</li>
 <li>Throw sinh ra từ sidespin hoặc từ cut angle. → <a href="24-throw.html">24. Throw</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-sidespin-effects.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-sidespin-effects.svg" alt="Sidespin làm gì: squirt (cue ball lệch khỏi đường), swerve (cue ball đi cong), throw (object ball bị đẩy lệch)." loading="lazy"></a><figcaption>Hình: Sidespin làm gì: squirt (cue ball lệch khỏi đường), swerve (cue ball đi cong), throw (object ball bị đẩy lệch).</figcaption></figure>
+<figure id="fig-01-sidespin-effects"><a class="zoom" href="../img/vi/01-sidespin-effects.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-sidespin-effects.svg" alt="Sidespin làm gì: squirt (cue ball lệch khỏi đường), swerve (cue ball đi cong), throw (object ball bị đẩy lệch)." width="204000" height="361766" loading="lazy"></a><figcaption>Hình: Sidespin làm gì: squirt (cue ball lệch khỏi đường), swerve (cue ball đi cong), throw (object ball bị đẩy lệch).</figcaption></figure>
 
-<h3 id="buoc-16-luot-danh-va-hinh-phat">Bước 16. Lượt đánh và hình phạt</h3>
+<h3 id="step-16">Bước 16. Lượt đánh và hình phạt</h3>
 <ul>
 <li><strong>Inning</strong> (lượt đánh) = một lượt của một người ở bàn. Nó kết thúc khi đánh không vào, phạm lỗi, hoặc thắng.</li>
 <li><strong>Foul</strong> (lỗi) = một vi phạm luật.</li>
 <li><strong>Scratch</strong> = vô ý làm cue ball rơi lỗ. Scratch là một foul.</li>
 <li><strong>Ball in hand</strong> = bạn được đặt cue ball ở bất cứ đâu trên bàn, ví dụ sau khi đối thủ phạm foul. → <a href="03-rules.html">03. Rules</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-foul-bih.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-foul-bih.svg" alt="Scratch là một foul; sau đó đối thủ được ball in hand." loading="lazy"></a><figcaption>Hình: Scratch là một foul; sau đó đối thủ được ball in hand.</figcaption></figure>
+<figure id="fig-01-foul-bih"><a class="zoom" href="../img/vi/01-foul-bih.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-foul-bih.svg" alt="Scratch là một foul; sau đó đối thủ được ball in hand." width="204000" height="134647" loading="lazy"></a><figcaption>Hình: Scratch là một foul; sau đó đối thủ được ball in hand.</figcaption></figure>
 
-<h3 id="buoc-17-tu-dung-khi-tinh-nuoc">Bước 17. Từ dùng khi tính nước</h3>
+<h3 id="step-17">Bước 17. Từ dùng khi tính nước</h3>
 <ul>
 <li><strong>Position</strong>, còn gọi <strong>shape</strong> (thế bi cho cú sau) = các bi, nhất là cue ball, nằm ở đâu so với cú định đánh kế tiếp.</li>
 <li><strong>Pattern</strong> (thứ tự dọn bi) = thứ tự đã chọn để đưa các bi vào lỗ.</li>
 <li><strong>Run out</strong> = đưa hết các bi còn lại vào lỗ liên tiếp và thắng ván.</li>
 <li>→ Position tốt sau mỗi cú giữ cho pattern đi tiếp → run out. → <a href="20-cue-ball-control.html">20. Cue ball control</a>, <a href="28-strategy.html">28. Strategy</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-pattern.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-pattern.svg" alt="Một pattern: đánh 1, 2, 3 theo thứ tự, mỗi cú để lại position cho cú sau." loading="lazy"></a><figcaption>Hình: Một pattern: đánh 1, 2, 3 theo thứ tự, mỗi cú để lại position cho cú sau.</figcaption></figure>
+<figure id="fig-01-pattern"><a class="zoom" href="../img/vi/01-pattern.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-pattern.svg" alt="Một pattern: đánh 1, 2, 3 theo thứ tự, mỗi cú để lại position cho cú sau." width="516" height="544" loading="lazy"></a><figcaption>Hình: Một pattern: đánh 1, 2, 3 theo thứ tự, mỗi cú để lại position cho cú sau.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Glossary đầy đủ.</strong> Mọi từ khác, kể cả tiếng lóng cá cược và từ kỹ thuật. Mỗi lần chỉ tra một từ. → <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a></li>
 <li><strong>Hình có chú thích của ông.</strong> Cái bàn, một pocket, các kiểu chạm bi, các kiểu bank shot. → <a href="https://drdavepoolinfo.com/faq/terminology/" target="_blank" rel="noopener">terminology</a>, <a href="https://drdavepoolinfo.com/faq/table/terminology/" target="_blank" rel="noopener">table terminology</a></li>
@@ -197,12 +197,12 @@
 <li><strong>Từ về phòng thủ.</strong> Snookered (hooked), two-way shot. → <a href="29-safety.html">29. Safety</a></li>
 <li><strong>30° rule và 90° rule.</strong> Cue ball đi đâu sau một cut shot; natural angle, peace sign. → <a href="19-30-90-rules.html">19. 30° and 90° rules</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Terminology quiz.</strong> 50 câu trắc nghiệm, có đáp án. Làm sau khi đọc xong tờ này. (<a href="https://drdavepoolinfo.com/resource_files/pool_terminology_quiz.pdf" target="_blank" rel="noopener">quiz</a>, <a href="https://drdavepoolinfo.com/resource_files/pool_terminology_quiz_answer_key.pdf" target="_blank" rel="noopener">đáp án</a>)</li>
 <li><strong>Xem từng từ trên bàn thật.</strong> Video 23 phút của ông cho thấy phần lớn các từ của tờ này. Dừng ở mỗi từ và tự gọi tên trước. (<a href="https://youtu.be/5pAlv7RAaoo" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Cú A: một object ball chạm cushion rồi rơi vào pocket. Cú B: cue ball chạm cushion rồi chạm một object ball. Gọi tên từng cú. Một câu hỏi nào phân biệt được chúng?</li>
 <li>Bạn dời ghost ball đi một chút. Trong ba thứ sau, thứ nào dời theo: contact point, cut angle, tangent line? Vì sao?</li>
@@ -215,7 +215,7 @@
 <li>Stun (Bước 7). Cú thẳng → nó đứng lại: stop shot (Bước 8). Cut shot → nó rời đi theo tangent line (Bước 10).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/5pAlv7RAaoo" target="_blank" rel="noopener">How to play pool and pool terminology</a> (mục 1 và 2), <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a>, <a href="https://drdavepoolinfo.com/faq/table/terminology/" target="_blank" rel="noopener">table terminology</a></li>
 <li>Phần 2: cùng video đó (mục 3, 4, 5 và 8), <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a>. Cut angle của ¾, ½ và ¼-ball hit, và giới hạn miscue ở khoảng nửa bán kính bi (mục từ &quot;percentage english&quot;), lấy từ glossary.</li>

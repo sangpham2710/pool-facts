@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>20. Cue ball control and position play · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,17 +21,17 @@
 <li>You can already predict its direction (sheet 19) and its distance (sheet 18). This sheet turns the two into a plan.</li>
 <li>The thread through all of it: choose paths that still work when your speed is a little off.</li>
 </ul>
-<h2 id="part-1-what-a-position-play-is">Part 1. What a position play is <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-position-and-the-shape-zone">Step 1. Position and the shape zone</h3>
+<h2 id="part-1">Part 1. What a position play is <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Position and the shape zone</h3>
 <ul>
 <li><strong>Position</strong>, also called <strong>shape</strong> = where the cue ball stops, judged by the shot it leaves you.</li>
 <li><strong>Shape zone</strong> = the area where the cue ball can stop and you can still pocket the next ball.</li>
 <li>→ A position play = pocket this <strong>object ball</strong> (the ball you shoot at) and send the cue ball into the next ball&#39;s shape zone.</li>
 <li>Sometimes a zone is too vague: walk around the table and pick an exact spot to play for.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-position-play.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-position-play.svg" alt="Pocket the 1 and send the cue ball into the shape zone for the 2, or to one exact spot in it." loading="lazy"></a><figcaption>Figure: Pocket the 1 and send the cue ball into the shape zone for the 2, or to one exact spot in it.</figcaption></figure>
+<figure id="fig-20-position-play"><a class="zoom" href="../img/20-position-play.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-position-play.svg" alt="Pocket the 1 and send the cue ball into the shape zone for the 2, or to one exact spot in it." width="516" height="544" loading="lazy"></a><figcaption>Figure: Pocket the 1 and send the cue ball into the shape zone for the 2, or to one exact spot in it.</figcaption></figure>
 
-<h3 id="step-2-a-plan-is-a-path-plus-a-speed">Step 2. A plan is a path plus a speed</h3>
+<h3 id="step-2">Step 2. A plan is a path plus a speed</h3>
 <ul>
 <li>Stun → the <strong>tangent line</strong>, at 90° to the object ball&#39;s path. Rolling → about 30° off the aiming line.</li>
 <li>Good-action draw → back at 3 × the <strong>cut angle</strong> (how far the shot is from straight). All three: <a href="19-30-90-rules.html">19. 30° and 90° Rules</a>, Steps 3 to 6.</li>
@@ -39,26 +39,26 @@
 <li>Distance: stroke length, and the share of speed the hit leaves the cue ball (<a href="18-speed.html">18. Speed Control</a>, Steps 5 and 7).</li>
 <li>→ Before each shot: find the zone, find the direction that leads there, then choose the speed.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-three-paths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-three-paths.svg" alt="The three reference directions: rolling about 30°, stun along the tangent line, good-action draw." loading="lazy"></a><figcaption>Figure: The three reference directions: rolling about 30°, stun along the tangent line, good-action draw.</figcaption></figure>
+<figure id="fig-19-three-paths"><a class="zoom" href="../img/19-three-paths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-three-paths.svg" alt="The three reference directions: rolling about 30°, stun along the tangent line, good-action draw." width="686" height="488" loading="lazy"></a><figcaption>Figure: The three reference directions: rolling about 30°, stun along the tangent line, good-action draw.</figcaption></figure>
 
-<h3 id="step-3-keep-it-simple">Step 3. Keep it simple</h3>
+<h3 id="step-3">Step 3. Keep it simple</h3>
 <ul>
 <li>Move the cue ball as little as the layout allows: a short path is easy to predict.</li>
 <li>A long path, above all off several <strong>rails</strong> (cushions), is harder to control in direction and in distance.</li>
 <li>Roll forward when that works: a rolling cue ball is the easiest to control (<a href="16-follow.html">16. Follow</a>, Step 8).</li>
 <li>Do not chase perfect shape with a risky shot. Sometimes take what is offered: an easy shot now, a harder one next.</li>
 </ul>
-<h2 id="part-2-two-rules-that-build-in-margin">Part 2. Two rules that build in margin <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-4-leave-an-angle">Step 4. Leave an angle</h3>
+<h2 id="part-2">Part 2. Two rules that build in margin <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-4">Step 4. Leave an angle</h3>
 <ul>
 <li><strong>Straight-in shot</strong> = cue ball, object ball and <strong>pocket</strong> in one line: cut angle 0.</li>
 <li>Straight-in → the cue ball can only stop, roll straight on, or draw straight back: three choices on one line.</li>
 <li>With an angle → the cue ball leaves sideways, reaches the rails, and can go almost anywhere.</li>
 <li>→ Play each shot to leave an angle on the next one, unless a stop, a follow or a draw is all the next one needs.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-leave-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-leave-angle.svg" alt="Straight in on the next ball = one line; an angle on it = the whole table." loading="lazy"></a><figcaption>Figure: Straight in on the next ball = one line; an angle on it = the whole table.</figcaption></figure>
+<figure id="fig-20-leave-angle"><a class="zoom" href="../img/20-leave-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-leave-angle.svg" alt="Straight in on the next ball = one line; an angle on it = the whole table." width="100000" height="131041" loading="lazy"></a><figcaption>Figure: Straight in on the next ball = one line; an angle on it = the whole table.</figcaption></figure>
 
-<h3 id="step-5-the-correct-side-the-right-amount">Step 5. The correct side, the right amount</h3>
+<h3 id="step-5">Step 5. The correct side, the right amount</h3>
 <ul>
 <li>An angle has two sides: the cue ball can be on either side of the line through the next ball and its pocket.</li>
 <li>Correct side = the one from which a simple shot, often just a roll, heads toward the ball after that.</li>
@@ -66,18 +66,18 @@
 <li>Too little angle → you must force the cue ball with speed. Too much → hard to hold: a thin hit takes little of its speed.</li>
 <li>So the angle on the next ball is chosen for the ball after it: three balls in one thought → <a href="28-strategy.html">28. Strategy</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-correct-side.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-correct-side.svg" alt="Correct side: a simple roll heads to the next ball. Wrong side: the cue ball turns away, off the rail." loading="lazy"></a><figcaption>Figure: Correct side: a simple roll heads to the next ball. Wrong side: the cue ball turns away, off the rail.</figcaption></figure>
+<figure id="fig-20-correct-side"><a class="zoom" href="../img/20-correct-side.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-correct-side.svg" alt="Correct side: a simple roll heads to the next ball. Wrong side: the cue ball turns away, off the rail." width="596" height="549" loading="lazy"></a><figcaption>Figure: Correct side: a simple roll heads to the next ball. Wrong side: the cue ball turns away, off the rail.</figcaption></figure>
 
-<h3 id="step-6-the-line-of-the-next-shot">Step 6. The line of the next shot</h3>
+<h3 id="step-6">Step 6. The line of the next shot</h3>
 <ul>
 <li><strong>Line of a shot</strong> = the line you will shoot the next ball along, from the cue ball&#39;s spot to that ball.</li>
 <li>The shape zone lies along this line: a little nearer or farther on it, and the shot is still there.</li>
 <li>The zone has a narrow part and a wide part. In his diagrams it is narrow near the ball and wide farther back.</li>
 <li>→ The cue ball can arrive in two ways: across the line, or along it.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-line-of-shot.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-line-of-shot.svg" alt="The line of the next shot, with the shape zone along it: narrow near the ball, wide farther back." loading="lazy"></a><figcaption>Figure: The line of the next shot, with the shape zone along it: narrow near the ball, wide farther back.</figcaption></figure>
+<figure id="fig-20-line-of-shot"><a class="zoom" href="../img/20-line-of-shot.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-line-of-shot.svg" alt="The line of the next shot, with the shape zone along it: narrow near the ball, wide farther back." width="636" height="551" loading="lazy"></a><figcaption>Figure: The line of the next shot, with the shape zone along it: narrow near the ball, wide farther back.</figcaption></figure>
 
-<h3 id="step-7-come-into-the-line-not-across-it">Step 7. Come into the line, not across it</h3>
+<h3 id="step-7">Step 7. Come into the line, not across it</h3>
 <ul>
 <li>Across the line → only a short piece of the cue ball&#39;s path is inside the zone.</li>
 <li>→ It must stop within that piece. A little too soft or too hard, and the shot is gone.</li>
@@ -85,9 +85,9 @@
 <li>On such paths he stopped well short, or ran well long, and still had the shot.</li>
 <li>Must you cross? Cross the wide part. And a rough line is enough: close to the ideal line still gives much more room.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-come-into-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-come-into-line.svg" alt="Across the line, only a short piece of the path is in the shape zone; into the line, a long piece is." loading="lazy"></a><figcaption>Figure: Across the line, only a short piece of the path is in the shape zone; into the line, a long piece is.</figcaption></figure>
+<figure id="fig-20-come-into-line"><a class="zoom" href="../img/20-come-into-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-come-into-line.svg" alt="Across the line, only a short piece of the path is in the shape zone; into the line, a long piece is." width="616" height="550" loading="lazy"></a><figcaption>Figure: Across the line, only a short piece of the path is in the shape zone; into the line, a long piece is.</figcaption></figure>
 
-<h3 id="step-8-routes-into-the-line">Step 8. Routes into the line</h3>
+<h3 id="step-8">Step 8. Routes into the line</h3>
 <ul>
 <li>No rail: a stun shot down the tangent line, straight into the line.</li>
 <li>Off one, two or three rails: take the route that ends up running along the line. Two rails is a common one.</li>
@@ -95,19 +95,19 @@
 <li>Pick a point on the rail as the cue ball&#39;s target before you shoot.</li>
 <li><strong>Ball in hand</strong> (you may place the cue ball anywhere) → place it so a rolling shot&#39;s 30° direction runs into the line.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-large-part.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-large-part.svg" alt="Draw across the narrow tip of the zone (small margin), or follow off two rails into its wide part (large margin)." loading="lazy"></a><figcaption>Figure: Draw across the narrow tip of the zone (small margin), or follow off two rails into its wide part (large margin).</figcaption></figure>
+<figure id="fig-20-large-part"><a class="zoom" href="../img/20-large-part.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-large-part.svg" alt="Draw across the narrow tip of the zone (small margin), or follow off two rails into its wide part (large margin)." width="912" height="568" loading="lazy"></a><figcaption>Figure: Draw across the narrow tip of the zone (small margin), or follow off two rails into its wide part (large margin).</figcaption></figure>
 
-<h2 id="part-3-using-the-rails">Part 3. Using the rails <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-9-a-brake-not-a-parking-place">Step 9. A brake, not a parking place</h3>
+<h2 id="part-3">Part 3. Using the rails <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-9">Step 9. A brake, not a parking place</h3>
 <ul>
 <li>A cushion takes about half the cue ball&#39;s speed → twice the margin in speed (sheet 18, Steps 10 and 11).</li>
 <li>→ Target short of a rail: do not try to roll the cue ball softly to it. Go off the rail.</li>
 <li>But do not leave the cue ball against a cushion: you have less control over the next shot.</li>
 <li>And leave it where you can reach it without stretching.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-cushion-brake.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-cushion-brake.svg" alt="Short of a rail: going into the rail and back out works for about twice the range of speeds." loading="lazy"></a><figcaption>Figure: Short of a rail: going into the rail and back out works for about twice the range of speeds.</figcaption></figure>
+<figure id="fig-18-cushion-brake"><a class="zoom" href="../img/18-cushion-brake.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-cushion-brake.svg" alt="Short of a rail: going into the rail and back out works for about twice the range of speeds." width="100000" height="123599" loading="lazy"></a><figcaption>Figure: Short of a rail: going into the rail and back out works for about twice the range of speeds.</figcaption></figure>
 
-<h3 id="step-10-an-angle-into-the-rail-beats-an-angle-away-from-it">Step 10. An angle into the rail beats an angle away from it</h3>
+<h3 id="step-10">Step 10. An angle into the rail beats an angle away from it</h3>
 <ul>
 <li>Object ball near a rail, same cut angle: the cue ball can go on into that rail, or away from it across the table.</li>
 <li>Away from it (he calls this a <strong>back cut</strong>) → directions only between the slow roll and the draw line, part of them needing draw.</li>
@@ -115,26 +115,26 @@
 <li>The rail also brakes it, so holding the cue ball near that rail is easy with a slow roll or a slow stun.</li>
 <li>The widest directions need <strong>sidespin</strong> (left or right spin) → <a href="21-sidespin.html">21. Sidespin</a>. The stun across the table needs none.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-into-rail.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-into-rail.svg" alt="Same cut near a rail. Away from it (back cut): only between roll and draw. Into it: far down, straight across, or steeply up." loading="lazy"></a><figcaption>Figure: Same cut near a rail. Away from it (back cut): only between roll and draw. Into it: far down, straight across, or steeply up.</figcaption></figure>
+<figure id="fig-20-into-rail"><a class="zoom" href="../img/20-into-rail.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-into-rail.svg" alt="Same cut near a rail. Away from it (back cut): only between roll and draw. Into it: far down, straight across, or steeply up." width="616" height="550" loading="lazy"></a><figcaption>Figure: Same cut near a rail. Away from it (back cut): only between roll and draw. Into it: far down, straight across, or steeply up.</figcaption></figure>
 
-<h3 id="step-11-the-45-rule-a-route-through-the-center-of-the-table">Step 11. The 45° rule: a route through the center of the table</h3>
+<h3 id="step-11">Step 11. The 45° rule: a route through the center of the table</h3>
 <ul>
 <li>Cue ball heading into a short rail at about 45° → off two rails it goes to, or through, the center of the table.</li>
 <li>To see 45°: a line through equal <strong>diamonds</strong> (rail marks) on the two rails of a corner, second to second for example.</li>
 <li>Why go there: that path cannot <strong>scratch</strong> (drop the cue ball in a pocket), and the center often gives a look at every ball.</li>
 <li>Which shot gives 45°? Lay the reference directions on the table. Tangent line at 45° into the short rail → stun.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-45-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-45-rule.svg" alt="45° into the short rail → through the center of the table. Shallower passes short of it, steeper goes long." loading="lazy"></a><figcaption>Figure: 45° into the short rail → through the center of the table. Shallower passes short of it, steeper goes long.</figcaption></figure>
+<figure id="fig-20-45-rule"><a class="zoom" href="../img/20-45-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-45-rule.svg" alt="45° into the short rail → through the center of the table. Shallower passes short of it, steeper goes long." width="912" height="642" loading="lazy"></a><figcaption>Figure: 45° into the short rail → through the center of the table. Shallower passes short of it, steeper goes long.</figcaption></figure>
 
-<h3 id="step-12-passing-either-side-of-the-center">Step 12. Passing either side of the center</h3>
+<h3 id="step-12">Step 12. Passing either side of the center</h3>
 <ul>
 <li>Shallower than 45° into the short rail → the cue ball passes short of the center. Steeper → it goes long.</li>
 <li>Starting from the stun shot of Step 11: a little draw → shallower → short. A little follow → steeper → long.</li>
 <li>→ Balls in the middle of the table: go round them on the side you choose.</li>
 <li>The center is that important: he clears balls out of it early in a run.</li>
 </ul>
-<h2 id="part-4-scratches-traffic-clusters">Part 4. Scratches, traffic, clusters <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-13-scratches-pick-the-fix-that-also-gives-position">Step 13. Scratches: pick the fix that also gives position</h3>
+<h2 id="part-4">Part 4. Scratches, traffic, clusters <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-13">Step 13. Scratches: pick the fix that also gives position</h3>
 <ul>
 <li>The check is sheet 19, Step 10: a reference direction that points into a pocket means a scratch with that spin.</li>
 <li>New here: several shots avoid it. Take the one that also leads toward the next shape zone.</li>
@@ -142,9 +142,9 @@
 <li>Straight follow or straight draw into a pocket → stop the cue ball, or cheat the pocket to either side.</li>
 <li>Draw near a pocket: an aim error is tripled (sheet 19, Step 12) → a slightly fuller hit or lower tip can scratch.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-scratch-fix.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-scratch-fix.svg" alt="Straight follow scratches; cheat the pocket and the cue ball turns into the rail instead." loading="lazy"></a><figcaption>Figure: Straight follow scratches; cheat the pocket and the cue ball turns into the rail instead.</figcaption></figure>
+<figure id="fig-20-scratch-fix"><a class="zoom" href="../img/20-scratch-fix.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-scratch-fix.svg" alt="Straight follow scratches; cheat the pocket and the cue ball turns into the rail instead." width="416" height="372" loading="lazy"></a><figcaption>Figure: Straight follow scratches; cheat the pocket and the cue ball turns into the rail instead.</figcaption></figure>
 
-<h3 id="step-14-traffic">Step 14. Traffic</h3>
+<h3 id="step-14">Step 14. Traffic</h3>
 <ul>
 <li><strong>Traffic</strong> = obstacle balls that leave the cue ball little room to pass.</li>
 <li>Same check as for a scratch: lay the reference direction on the table and see what it meets.</li>
@@ -152,9 +152,9 @@
 <li>Do not bump a ball without a reason: what happens next is hard to predict.</li>
 <li>Practise several routes to the same spot. In a game, balls often block the first one.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-traffic.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-traffic.svg" alt="The stun path runs into the 5; the rolling path, 30° off the aim, passes it." loading="lazy"></a><figcaption>Figure: The stun path runs into the 5; the rolling path, 30° off the aim, passes it.</figcaption></figure>
+<figure id="fig-20-traffic"><a class="zoom" href="../img/20-traffic.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-traffic.svg" alt="The stun path runs into the 5; the rolling path, 30° off the aim, passes it." width="556" height="546" loading="lazy"></a><figcaption>Figure: The stun path runs into the 5; the rolling path, 30° off the aim, passes it.</figcaption></figure>
 
-<h3 id="step-15-breaking-a-cluster-aim-the-cue-ball">Step 15. Breaking a cluster: aim the cue ball</h3>
+<h3 id="step-15">Step 15. Breaking a cluster: aim the cue ball</h3>
 <ul>
 <li><strong>Cluster</strong> = balls close together. <strong>Break-out shot</strong> = pocket a ball and send the cue ball on into the cluster to open it.</li>
 <li>Aim it like any position play: is the cluster on the tangent line, on the 30° direction, or on the draw line?</li>
@@ -162,9 +162,9 @@
 <li>More speed shifts the path a little, sometimes not enough.</li>
 <li>Choose which side of the cluster ball to hit: it decides where the cue ball goes next.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-cluster.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-cluster.svg" alt="The cluster lies on the 30° direction: a natural roll pockets the 1 and opens it." loading="lazy"></a><figcaption>Figure: The cluster lies on the 30° direction: a natural roll pockets the 1 and opens it.</figcaption></figure>
+<figure id="fig-20-cluster"><a class="zoom" href="../img/20-cluster.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-cluster.svg" alt="The cluster lies on the 30° direction: a natural roll pockets the 1 and opens it." width="516" height="398" loading="lazy"></a><figcaption>Figure: The cluster lies on the 30° direction: a natural roll pockets the 1 and opens it.</figcaption></figure>
 
-<h3 id="step-16-break-out-softly-with-insurance">Step 16. Break out softly, with insurance</h3>
+<h3 id="step-16">Step 16. Break out softly, with insurance</h3>
 <ul>
 <li>Use as little speed as still gives a controlled result. Hit too hard and balls can end up blocking pockets and each other.</li>
 <li><strong>Insurance ball</strong> = an easy ball you leave untouched until you need it, such as one hanging in a pocket.</li>
@@ -172,14 +172,14 @@
 <li>Ball in hand is the ideal moment: place the cue ball so a rolling shot&#39;s 30° direction points at the cluster.</li>
 <li>When to break out, and when a <strong>safety</strong> (a defensive shot) is better → <a href="28-strategy.html">28. Strategy</a>, <a href="29-safety.html">29. Safety Play</a>.</li>
 </ul>
-<h3 id="step-17-when-there-is-no-angle">Step 17. When there is no angle</h3>
+<h3 id="step-17">Step 17. When there is no angle</h3>
 <ul>
 <li>Straight in on a ball you needed an angle on: back to stop, follow and draw (Step 4).</li>
 <li>Cheating the pocket gives a small angle → the cue ball moves a little sideways.</li>
 <li>Forcing it with speed is the risky fix: at fast speed the pocket plays smaller and the ball can rattle out.</li>
 <li>Often the safe play is what he calls taking your medicine: a simple roll or draw, and a tougher next shot.</li>
 </ul>
-<h3 id="step-18-sidespin-when-to-do-without">Step 18. Sidespin: when to do without</h3>
+<h3 id="step-18">Step 18. Sidespin: when to do without</h3>
 <ul>
 <li>Sidespin (also called english) does not change the cue ball&#39;s direction off the object ball (sheet 19, Step 15).</li>
 <li>It changes the bounce off a rail → usually you need it only when the rebound angle must change.</li>
@@ -187,7 +187,7 @@
 <li>→ Used where it is not required, it only adds risk. On one long thin cut he skips it: not worth the risk.</li>
 <li>Where it helps: a natural roll plus sidespin off a rail is more reliable than forcing stun or draw → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Pocket hangers.</strong> A ball in the jaws of a pocket. Get close to it; a thinner or fuller hit changes the cue ball&#39;s direction and speed a lot. A slow rolling half-ball hit along a rail sends the cue ball along the diagonal toward the opposite side pocket. → <a href="https://drdavepoolinfo.com/faq/cue-ball-control/hanger/" target="_blank" rel="noopener">pocket hangers</a>, <a href="https://youtu.be/QSltfCgKUtw" target="_blank" rel="noopener">video</a></li>
 <li><strong>Cross-table system.</strong> A slow rolling half-ball hit straight at a ball close to a long rail shifts the cue ball 4 diamonds across the table; a 1/4-ball hit, 3 diamonds. → <a href="https://youtu.be/kTU-YqcO_Rg" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2024/sept24.pdf" target="_blank" rel="noopener">article</a></li>
@@ -205,13 +205,13 @@
 <li><strong>A blocked pocket.</strong> → <a href="14-pocket.html">14. Pocket</a>, <a href="https://youtu.be/frpCZ1YFzP4" target="_blank" rel="noopener">video</a></li>
 <li><strong>Two-rail patterns and worked run-outs.</strong> → <a href="https://drdavepoolinfo.com/bd_articles/2018/feb18.pdf" target="_blank" rel="noopener">two-rail position plays</a>, <a href="https://youtu.be/k0MLqZWPjVM" target="_blank" rel="noopener">Smart runout pool, part 1</a>, <a href="https://youtu.be/p7jzfMagRIo" target="_blank" rel="noopener">part 2</a>, <a href="https://youtu.be/UUuMRvJ0yGQ" target="_blank" rel="noopener">part 3</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Target pool.</strong> Pocket the ball in the corner and stop the cue ball on each of five paper targets, four tries each. Then try a second route to the same target. (<a href="https://youtu.be/0NQmuVuTD8I" target="_blank" rel="noopener">video</a>, <a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">exam sheet</a>, <a href="https://billiarduniversity.org/documents/BU_Rectangular_Target.pdf" target="_blank" rel="noopener">target</a>)</li>
 <li><strong>Around the clock.</strong> Two balls: the last ball, and one before it. Put the cue ball at each clock-hour direction around the first ball and find the best route into the line of the last one. (<a href="https://youtu.be/6XHsp9se3mI" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Replay the shape you missed.</strong> Run a set layout. Each time you get bad shape, set that one shot up again and repeat it until you know why. (<a href="https://billiarduniversity.org/documents/BU_Exam-V_Placement_Pool_Challenge.pdf" target="_blank" rel="noopener">layouts</a>, <a href="https://billiarduniversity.org/testing/exams/" target="_blank" rel="noopener">how to use them</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/drills/" target="_blank" rel="noopener">more drills</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Two paths reach the same shape zone: a short one straight across the line of the next shot, and a longer one off a rail that runs along the line. Why does he prefer the longer one?</li>
 <li>Ball in hand, two balls left. You could place the cue ball straight in on the first ball. When is that right, and when is it wrong?</li>

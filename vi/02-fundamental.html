@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>02. Fundamentals · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,14 +15,14 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="01-terminology.html">01. Terminology</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Fundamentals</strong> (kỹ thuật nền tảng) = những kỹ năng cơ bản mà người chơi giỏi nào cũng cần: cách bạn thấy cú đánh, đứng, cầm cơ và đưa cơ đi.</li>
 <li>Chúng đi trước: trong Pyramid of Progress của ông, chúng là tầng đáy, mọi kỹ năng khác xây lên trên → <a href="05-advice.html">05. Advice</a>.</li>
 <li>Tờ này là tấm bản đồ: các fundamentals phụ thuộc nhau thế nào, ông xếp cái gì cao nhất, và cách tự tìm lỗi của mình. Các tờ 06 đến 12 dạy kỹ từng cái.</li>
 </ul>
-<h2 id="phan-1-mot-cu-danh-ba-mat-xich">Phần 1. Một cú đánh, ba mắt xích <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-cu-danh-nao-cung-la-ba-mat-xich">Bước 1. Cú đánh nào cũng là ba mắt xích</h3>
+<h2 id="part-1">Phần 1. Một cú đánh, ba mắt xích <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Cú đánh nào cũng là ba mắt xích</h3>
 <ul>
 <li><strong>Shot line</strong> (đường đánh) = đường mà <strong>cue</strong> (cơ) phải chỉ theo thì cú đánh mới thành.</li>
 <li>Mắt xích 1, thấy: bạn thấy đúng shot line.</li>
@@ -30,7 +30,7 @@
 <li>Mắt xích 3, đưa: cơ đi thẳng dọc theo đường đó, với tốc độ đã chọn.</li>
 <li>→ Cue ball chỉ làm đúng điều bạn định khi cả ba mắt xích đều đúng.</li>
 </ul>
-<h3 id="buoc-2-loi-o-mat-xich-truoc-khong-sua-duoc-o-mat-xich-sau">Bước 2. Lỗi ở mắt xích trước không sửa được ở mắt xích sau</h3>
+<h3 id="step-2">Bước 2. Lỗi ở mắt xích trước không sửa được ở mắt xích sau</h3>
 <ul>
 <li>Mỗi mắt xích làm việc trên kết quả của mắt xích trước nó.</li>
 <li>Thấy sai đường → đặt cơ lên đường sai → đưa cơ thẳng tuyệt đối vẫn làm bi đi sai.</li>
@@ -38,9 +38,9 @@
 <li>→ Các mắt xích được làm theo đúng thứ tự này ở mọi cú đánh. Thứ tự cố định đó là <strong>pre-shot routine</strong> (chuỗi việc làm trước mỗi cú đánh) → <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>.</li>
 <li>→ Khi có gì đó sai, hãy kiểm tra mắt xích sớm nhất trước.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/02-three-links.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/02-three-links.svg" alt="Ba mắt xích theo thứ tự cố định: lỗi ở mắt xích trước bị mang sang các mắt xích sau." loading="lazy"></a><figcaption>Hình: Ba mắt xích theo thứ tự cố định: lỗi ở mắt xích trước bị mang sang các mắt xích sau.</figcaption></figure>
+<figure id="fig-02-three-links"><a class="zoom" href="../img/vi/02-three-links.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/02-three-links.svg" alt="Ba mắt xích theo thứ tự cố định: lỗi ở mắt xích trước bị mang sang các mắt xích sau." width="750" height="261" loading="lazy"></a><figcaption>Hình: Ba mắt xích theo thứ tự cố định: lỗi ở mắt xích trước bị mang sang các mắt xích sau.</figcaption></figure>
 
-<h3 id="buoc-3-mat-xich-1-thay-vision-center-va-aiming">Bước 3. Mắt xích 1, thấy: vision center và aiming</h3>
+<h3 id="step-3">Bước 3. Mắt xích 1, thấy: vision center và aiming</h3>
 <ul>
 <li><strong>Vision center</strong> = vị trí đầu của riêng bạn, so với cơ, mà từ đó bạn thấy đúng đường của cú đánh → <a href="11-eyes.html">11. Eyes</a>.</li>
 <li>Mỗi người một khác, và không phải lúc nào cũng liên quan tới việc mắt nào là mắt thuận.</li>
@@ -48,9 +48,9 @@
 <li><strong>Aiming</strong> (nhắm) = tìm ra shot line đưa <strong>object ball</strong> (bi mục tiêu) vào <strong>pocket</strong> (lỗ) → <a href="12-aiming.html">12. Aiming</a>.</li>
 <li>Hãy nhắm khi còn đứng: từ trên cao, góc và đường dễ thấy hơn nhiều so với lúc đã cúi xuống.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/11-parallax.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/11-parallax.svg" alt="Cùng một cú thẳng nhìn từ ba vị trí đầu: chỉ từ vision center nó mới trông thẳng." loading="lazy"></a><figcaption>Hình: Cùng một cú thẳng nhìn từ ba vị trí đầu: chỉ từ vision center nó mới trông thẳng.</figcaption></figure>
+<figure id="fig-11-parallax"><a class="zoom" href="../img/vi/11-parallax.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/11-parallax.svg" alt="Cùng một cú thẳng nhìn từ ba vị trí đầu: chỉ từ vision center nó mới trông thẳng." width="308000" height="149398" loading="lazy"></a><figcaption>Hình: Cùng một cú thẳng nhìn từ ba vị trí đầu: chỉ từ vision center nó mới trông thẳng.</figcaption></figure>
 
-<h3 id="buoc-4-mat-xich-2-dat-stance-va-bridge">Bước 4. Mắt xích 2, đặt: stance và bridge</h3>
+<h3 id="step-4">Bước 4. Mắt xích 2, đặt: stance và bridge</h3>
 <ul>
 <li><strong>Stance</strong> (thế đứng) = cách bạn đặt chân và thân người → <a href="06-stance.html">06. Stance</a>.</li>
 <li>Mục đích chính của nó: đưa đầu vào đúng chỗ, và để cơ chuyển động đều và chính xác.</li>
@@ -58,9 +58,9 @@
 <li><strong>Bridge</strong> (tay đỡ cơ phía trước) = bàn tay trước đỡ cơ. Nó cho cơ hướng đi và độ vững → <a href="08-bridge.html">08. Bridge</a>.</li>
 <li>Mắt xích 2 kết thúc bằng một lần kiểm tra: cơ đứng yên, tip sát cue ball, mắt đưa chậm qua lại giữa hai bi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/06-three-jobs.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/06-three-jobs.svg" alt="Nhìn từ trên: cue nằm trên shot line, vision center ngay trên cue, tay grip được tự do stroke thẳng." loading="lazy"></a><figcaption>Hình: Nhìn từ trên: cue nằm trên shot line, vision center ngay trên cue, tay grip được tự do stroke thẳng.</figcaption></figure>
+<figure id="fig-06-three-jobs"><a class="zoom" href="../img/vi/06-three-jobs.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/06-three-jobs.svg" alt="Nhìn từ trên: cue nằm trên shot line, vision center ngay trên cue, tay grip được tự do stroke thẳng." width="600" height="377" loading="lazy"></a><figcaption>Hình: Nhìn từ trên: cue nằm trên shot line, vision center ngay trên cue, tay grip được tự do stroke thẳng.</figcaption></figure>
 
-<h3 id="buoc-5-mat-xich-3-dua-grip-va-stroke">Bước 5. Mắt xích 3, đưa: grip và stroke</h3>
+<h3 id="step-5">Bước 5. Mắt xích 3, đưa: grip và stroke</h3>
 <ul>
 <li><strong>Grip</strong> (tay cầm cơ) = cách bàn tay sau giữ cơ. Nó đưa cơ tới cue ball, và thả lỏng từ đầu tới cuối → <a href="07-grip.html">07. Grip</a>.</li>
 <li><strong>Stroke</strong> (cú ra cơ) = chuyển động của cơ đẩy cue ball đi → <a href="10-stroke.html">10. Stroke</a>.</li>
@@ -68,10 +68,10 @@
 <li>Kiểu ông khuyên dùng: <strong>pendulum stroke</strong> (ra cơ kiểu con lắc), trong đó vai và khuỷu tay đứng yên.</li>
 <li>Đầu và thân đứng yên trong và sau cú đánh: &quot;be a relaxed statue&quot; (hãy là một pho tượng thả lỏng).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/01-body.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-body.svg" alt="Mắt xích 2 và 3 trong một hình: stance và bridge giữ cơ trên đường; grip và stroke đưa cơ đi." loading="lazy"></a><figcaption>Hình: Mắt xích 2 và 3 trong một hình: stance và bridge giữ cơ trên đường; grip và stroke đưa cơ đi.</figcaption></figure>
+<figure id="fig-01-body"><a class="zoom" href="../img/vi/01-body.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/01-body.svg" alt="Mắt xích 2 và 3 trong một hình: stance và bridge giữ cơ trên đường; grip và stroke đưa cơ đi." width="740" height="456" loading="lazy"></a><figcaption>Hình: Mắt xích 2 và 3 trong một hình: stance và bridge giữ cơ trên đường; grip và stroke đưa cơ đi.</figcaption></figure>
 
-<h2 id="phan-2-best-practice-va-thu-tu-uu-tien">Phần 2. Best practice và thứ tự ưu tiên <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-6-best-practice-la-mac-dinh-danh-gia-bang-ket-qua">Bước 6. Best practice là mặc định, đánh giá bằng kết quả</h3>
+<h2 id="part-2">Phần 2. Best practice và thứ tự ưu tiên <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-6">Bước 6. Best practice là mặc định, đánh giá bằng kết quả</h3>
 <ul>
 <li><strong>Best practice</strong> (cách làm được khuyên dùng) = cách làm thường được khuyên, vì nó cho đa số người độ chính xác và độ đều tốt hơn.</li>
 <li>Nó không phải luật: không phải ai cũng cần fundamentals &quot;đúng sách&quot; mới chơi được ở trình độ cao.</li>
@@ -79,7 +79,7 @@
 <li>Đã chính xác và đều → không có lý do để đổi. Trục trặc ở một trong hai → hãy thử các best practice.</li>
 <li>Theo thời gian, các tay cơ hàng đầu vẫn chuyển dần về phía đó: giờ đa số chơi với cằm rất sát cơ.</li>
 </ul>
-<h3 id="buoc-7-danh-sach-ngan-cua-ong-xep-theo-mat-xich">Bước 7. Danh sách ngắn của ông, xếp theo mắt xích</h3>
+<h3 id="step-7">Bước 7. Danh sách ngắn của ông, xếp theo mắt xích</h3>
 <ul>
 <li>Thấy: vision center luôn đặt đúng; một pre-shot routine nhất quán, có mục đích; cơ đứng yên và mắt tĩnh khi kiểm tra hướng cơ và điểm nhắm.</li>
 <li>Đặt, stance: vững, thoải mái, và có <strong>clearance</strong> (khoảng trống để stroke không vướng thân người).</li>
@@ -87,7 +87,7 @@
 <li>Đưa: grip thả lỏng suốt stroke; không vội khi đổi từ kéo về sang đẩy tới; không hạ khuỷu tay khi đẩy vào bi.</li>
 <li>Xuyên suốt: ở yên dưới thấp, đầu và thân không động trong lúc stroke; không đánh mạnh hơn mức cú đánh cần.</li>
 </ul>
-<h3 id="buoc-8-nhung-thu-ong-xep-cao-nhat">Bước 8. Những thứ ông xếp cao nhất</h3>
+<h3 id="step-8">Bước 8. Những thứ ông xếp cao nhất</h3>
 <ul>
 <li>Visual alignment (đặt mắt thẳng hàng) chính xác và nhất quán: &quot;fundamental quan trọng nhất của pool&quot;.</li>
 <li>Aiming khi còn đứng: &quot;điều quan trọng nhất các tay cơ chuyên nghiệp làm khi nhắm&quot;. Ông nói có lẽ đó là thứ giúp chính ông nhiều nhất.</li>
@@ -95,8 +95,8 @@
 <li>Niềm vui và một mental game vững: &quot;hai trong những FUNdaMENTALs quan trọng nhất&quot; (FUN = vui, MENTAL = tinh thần). Fundamentals vững → chơi hay → vui và tự tin hơn → <a href="32-mental.html">32. Mental game</a>.</li>
 <li>→ Hai thứ đầu đều thuộc Mắt xích 1. Khớp với Bước 2: thấy đúng đi trước.</li>
 </ul>
-<h2 id="phan-3-tu-tim-loi-cua-minh">Phần 3. Tự tìm lỗi của mình <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-9-loi-thuong-gap-khi-thay-va-khi-dat">Bước 9. Lỗi thường gặp khi thấy và khi đặt</h3>
+<h2 id="part-3">Phần 3. Tự tìm lỗi của mình <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-9">Bước 9. Lỗi thường gặp khi thấy và khi đặt</h3>
 <ul>
 <li>Đầu lệch khỏi vision center → đường trông đúng nhưng sai → đánh hụt, nhất là ở các cú xa.</li>
 <li>Đầu quá cao → không thấy được cả hai bi, đường đánh và tip nếu không đảo đầu và mắt nhiều.</li>
@@ -104,7 +104,7 @@
 <li>Cơ và mắt cứ động trong lúc kiểm tra → mắt không kịp lấy nét. Hãy kiểm tra với cơ đứng yên.</li>
 <li>Đuôi cơ nâng cao → chạm hơi lệch tâm là cue ball đi lệch đường. Bridge lỏng lẻo → cơ được dẫn hướng kém.</li>
 </ul>
-<h3 id="buoc-10-loi-thuong-gap-khi-dua-co-va-mot-loi-khi-chon-cu">Bước 10. Lỗi thường gặp khi đưa cơ, và một lỗi khi chọn cú</h3>
+<h3 id="step-10">Bước 10. Lỗi thường gặp khi đưa cơ, và một lỗi khi chọn cú</h3>
 <ul>
 <li>Grip siết lại trong lúc stroke → tip chúi xuống → ở cú đánh thấp dễ <strong>miscue</strong> (tip trượt khỏi bi).</li>
 <li>Giật cơ lúc đổi từ kéo về sang đẩy tới → thường kéo theo chuyển động thừa của thân người.</li>
@@ -112,9 +112,9 @@
 <li>Đầu hoặc thân động trong cú đánh → thường đánh hụt. Ở yên sau cú đánh thì chắc chắn bạn không động trong lúc đánh.</li>
 <li><strong>Sidespin</strong> (xoáy ngang: đánh lệch trái hoặc phải tâm cue ball) khi cú đánh không cần → thêm rủi ro đánh hụt một cách vô ích → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/10-elbow-drop.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/10-elbow-drop.svg" alt="Vai động và khuỷu tay hạ trước lúc chạm: cơ xoay quanh bridge và tip chạm cao hơn chỗ đã ngắm." loading="lazy"></a><figcaption>Hình: Vai động và khuỷu tay hạ trước lúc chạm: cơ xoay quanh bridge và tip chạm cao hơn chỗ đã ngắm.</figcaption></figure>
+<figure id="fig-10-elbow-drop"><a class="zoom" href="../img/vi/10-elbow-drop.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/10-elbow-drop.svg" alt="Vai động và khuỷu tay hạ trước lúc chạm: cơ xoay quanh bridge và tip chạm cao hơn chỗ đã ngắm." width="835" height="314" loading="lazy"></a><figcaption>Hình: Vai động và khuỷu tay hạ trước lúc chạm: cơ xoay quanh bridge và tip chạm cao hơn chỗ đã ngắm.</figcaption></figure>
 
-<h3 id="buoc-11-bai-thu-stop-shot-doc-ket-qua">Bước 11. Bài thử stop shot: đọc kết quả</h3>
+<h3 id="step-11">Bước 11. Bài thử stop shot: đọc kết quả</h3>
 <ul>
 <li><strong>Stop shot</strong> (cú dừng) = cú thẳng mà cue ball phải đứng lại ngay lúc chạm → <a href="15-stun.html">15. Stun</a>. Nó đứng lại → thấy, vị trí tip và điểm nhắm đều đúng.</li>
 <li>Nó lệch về cùng một phía ở mọi cú → nhiều khả năng đầu bạn không ở vision center.</li>
@@ -122,11 +122,11 @@
 <li>Nó xoay ngang → tip đã lệch tâm. Nó lùi lại hoặc lăn tới một chút → độ cao tip hoặc tốc độ chưa đúng.</li>
 <li>Ở yên và nhìn cây cơ: tip dừng lệch sang một bên, dù lúc nhắm trông đã đúng → bạn đã bẻ lái stroke.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/02-stop-shot-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/02-stop-shot-test.svg" alt="Bài thử stop shot trên đường chéo: object ball nằm giữa đường tới pocket, đánh dấu chỗ của cả hai bi, và một dấu ở chỗ tip phải dừng." loading="lazy"></a><figcaption>Hình: Bài thử stop shot trên đường chéo: object ball nằm giữa đường tới pocket, đánh dấu chỗ của cả hai bi, và một dấu ở chỗ tip phải dừng.</figcaption></figure>
+<figure id="fig-02-stop-shot-test"><a class="zoom" href="../img/vi/02-stop-shot-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/02-stop-shot-test.svg" alt="Bài thử stop shot trên đường chéo: object ball nằm giữa đường tới pocket, đánh dấu chỗ của cả hai bi, và một dấu ở chỗ tip phải dừng." width="826" height="563" loading="lazy"></a><figcaption>Hình: Bài thử stop shot trên đường chéo: object ball nằm giữa đường tới pocket, đánh dấu chỗ của cả hai bi, và một dấu ở chỗ tip phải dừng.</figcaption></figure>
 
-<figure><a class="zoom" href="../img/vi/11-stop-pattern.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/11-stop-pattern.svg" alt="Mười cú stop shot: lệch ngẫu nhiên là bình thường; luôn lệch một phía là do vị trí đầu." loading="lazy"></a><figcaption>Hình: Mười cú stop shot: lệch ngẫu nhiên là bình thường; luôn lệch một phía là do vị trí đầu.</figcaption></figure>
+<figure id="fig-11-stop-pattern"><a class="zoom" href="../img/vi/11-stop-pattern.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/11-stop-pattern.svg" alt="Mười cú stop shot: lệch ngẫu nhiên là bình thường; luôn lệch một phía là do vị trí đầu." width="205000" height="176595" loading="lazy"></a><figcaption>Hình: Mười cú stop shot: lệch ngẫu nhiên là bình thường; luôn lệch một phía là do vị trí đầu.</figcaption></figure>
 
-<h3 id="buoc-12-check-sheet-va-chan-doan-sau-moi-cu-hut">Bước 12. Check-sheet, và chẩn đoán sau mỗi cú hụt</h3>
+<h3 id="step-12">Bước 12. Check-sheet, và chẩn đoán sau mỗi cú hụt</h3>
 <ul>
 <li>Check-sheet (bảng kiểm) của ông biến các best practice thành những dòng có/không. Mỗi dòng &quot;không&quot; là một lỗi cần tìm nguyên nhân và sửa.</li>
 <li>Các nhóm: cơ và tip, grip, hand bridge, <strong>mechanical bridge</strong> (cây kê cơ), pre-shot routine, stance, alignment, chuẩn bị stroke, thực hiện stroke.</li>
@@ -134,7 +134,7 @@
 <li>Xếp hạng nguyên nhân của ông: đa số cú hụt là do nhắm chưa đủ kỹ; stroke kém cũng hay gặp.</li>
 <li>Có những lỗi bạn không tự thấy được: hãy quay video chính mình, hoặc nhờ một instructor (người dạy) → <a href="05-advice.html">05. Advice</a>.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Chỉnh tốc độ bằng độ dài stroke.</strong> Muốn cú chậm hơn thì kéo cơ về ít hơn, rồi tăng tốc êm như mọi cú. Ông gọi đây có lẽ là lời khuyên hữu ích nhất của ông về speed control. → <a href="18-speed.html">18. Speed control</a>, <a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a></li>
 <li><strong>Cue ball đi đâu.</strong> 90° rule, 30° rule và hệ 3-times-the-angle: học chúng là một trong bảy thay đổi giúp ông nhiều nhất. → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>, <a href="https://youtu.be/7SBpDMnyAdw" target="_blank" rel="noopener">video</a></li>
@@ -149,13 +149,13 @@
 <li><strong>Cái gì thấy &quot;tự nhiên&quot;.</strong> Không phải lúc nào cũng là cái hiệu quả nhất. → <a href="05-advice.html">05. Advice</a></li>
 <li><strong>&quot;Quan trọng nhất&quot; xuất hiện hơn một lần.</strong> Ông trao danh hiệu đó cho visual alignment trong một video, và cho niềm vui trong một video khác. Bước 8 liệt kê tất cả. → <a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">video về mental game</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Bài thử stop shot.</strong> Đặt hai bi trên đường chéo của bàn, object ball nằm ở điểm chính giữa cue ball và lỗ, rồi đánh dấu cả hai chỗ. Đánh stop shot. Mục tiêu: ít nhất 10 cú liên tiếp mà cue ball dừng cách chỗ nó chạm object ball không quá một viên bi. Sau mỗi cú, ở yên và đọc kết quả theo Bước 11. Đánh nhiều cú và tìm quy luật. (<a href="https://youtu.be/IvEYuRUpI8A" target="_blank" rel="noopener">video stance và stroke</a>, <a href="https://youtu.be/5vgY89yDrjE" target="_blank" rel="noopener">video vision center</a>)</li>
 <li><strong>Một buổi với check-sheet.</strong> Ghi ngày, rồi đi qua từng dòng, trả lời có hoặc không. Một tấm gương đặt trước mặt, hoặc một đoạn video quay chính bạn, cho thấy những thứ bạn không tự cảm nhận được. (<a href="https://drdavepoolinfo.com/resource_files/fundamentals_check_list.pdf" target="_blank" rel="noopener">check-sheet</a>, <a href="https://youtu.be/Uqw5sCEx190" target="_blank" rel="noopener">gương: video stance</a>, <a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">tự quay video: video mental game</a>)</li>
 <li><strong>Hụt, chẩn đoán, đánh lại.</strong> Khi tập mà đánh hụt: chẩn đoán chuyện gì đã xảy ra, rồi đánh lại đúng cú đó. Đừng dừng khi mới vào một lần; hãy dừng khi gần như lần nào cũng vào. (<a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">video mental game</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Stroke của bạn thẳng và lặp lại được. Ở các cú thẳng, cue ball vẫn lệch sang phải mọi lần, dù cú nào bạn cũng thấy thẳng hoàn hảo. Mắt xích nào hỏng, và vì sao stroke tốt hơn cũng không sửa được?</li>
 <li>Một người bạn có stroke trông kỳ lạ, nhưng chính xác và đều cả về hướng lẫn tốc độ. Họ có nên đổi sang stroke &quot;đúng sách&quot; không? Vì sao?</li>
@@ -168,7 +168,7 @@
 <li>Ít khả năng: lỗi vision center hiện ra thành lệch về cùng một phía ở mọi cú. Lệch lẫn lộn là sai số nhỏ, ngẫu nhiên ở vị trí tip, điểm nhắm hoặc stroke (Bước 11). Hãy ở yên xem tip dừng ở đâu, và tự hỏi grip có siết lại không (Bước 11 và 12).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/tutorial/fundamentals/" target="_blank" rel="noopener">fundamentals tutorial</a>, <a href="https://drdavepoolinfo.com/faq/fundamental/" target="_blank" rel="noopener">mục lục fundamentals</a>, <a href="https://drdavepoolinfo.com/faq/advice/pro/" target="_blank" rel="noopener">what it takes to play like a pro</a>, <a href="https://youtu.be/5pAlv7RAaoo" target="_blank" rel="noopener">How to play pool: everything you need to know</a>, <a href="https://youtu.be/PevddF2gRh4" target="_blank" rel="noopener">Grip and bridge, part 1</a>, <a href="https://youtu.be/5vgY89yDrjE" target="_blank" rel="noopener">Finding your vision center</a>, <a href="https://youtu.be/avJ6_l-pHaY" target="_blank" rel="noopener">How to aim: the aiming system of the pros</a>, <a href="https://youtu.be/JeZPLFW3MBg" target="_blank" rel="noopener">10 secrets of a good stroke</a>, <a href="https://youtu.be/7SBpDMnyAdw" target="_blank" rel="noopener">Changes that can have the biggest impact</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/advice/improving/" target="_blank" rel="noopener">improving your game</a>, <a href="https://youtu.be/JeZPLFW3MBg" target="_blank" rel="noopener">10 secrets of a good stroke</a>, <a href="https://drdavepoolinfo.com/secrets-gems/" target="_blank" rel="noopener">Top 100 tips</a> (Bước 7 là các mục 2 đến 12 của trang này), <a href="https://youtu.be/NWHuTHD4BzY" target="_blank" rel="noopener">Top 10 things players do wrong</a>, <a href="https://youtu.be/avJ6_l-pHaY" target="_blank" rel="noopener">How to aim</a>, <a href="https://drdavepoolinfo.com/tutorial/fundamentals/" target="_blank" rel="noopener">fundamentals tutorial</a></li>

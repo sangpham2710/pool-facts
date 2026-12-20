@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>24. Throw · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,30 +21,30 @@
 <li>In reality the two balls rub during the hit. That friction pushes the object ball a little off that line: <strong>throw</strong>.</li>
 <li>On most shots you can ignore it. On some you must aim for it, and on a few you can use it to make &quot;impossible&quot; shots.</li>
 </ul>
-<h2 id="part-1-what-throw-is">Part 1. What throw is <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-rubbing-pushes-the-ball">Step 1. Rubbing pushes the ball</h3>
+<h2 id="part-1">Part 1. What throw is <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Rubbing pushes the ball</h3>
 <ul>
 <li>At contact, the <strong>cue ball</strong> (the white ball) touches the object ball for a tiny moment.</li>
 <li>If the two surfaces slide across each other, friction acts between them.</li>
 <li>Whichever way the cue ball&#39;s surface rubs, the object ball is pushed that way.</li>
 <li>→ <strong>Throw</strong> = the change in the object ball&#39;s direction, away from the line of centers, caused by this friction.</li>
 </ul>
-<h3 id="step-2-cause-1-the-cut-angle">Step 2. Cause 1: the cut angle</h3>
+<h3 id="step-2">Step 2. Cause 1: the cut angle</h3>
 <ul>
 <li>On a cut, the cue ball&#39;s surface rubs across the object ball in the cue ball&#39;s direction of motion.</li>
 <li>→ The object ball is thrown toward the side the cue ball is moving. This is <strong>cut-induced throw</strong> (CIT).</li>
 <li>It looks like a slightly full hit: the ball turns a little less than the ghost ball predicts.</li>
 <li>Straight shot, no sidespin → no rubbing → no throw.</li>
 </ul>
-<h3 id="step-3-cause-2-sidespin">Step 3. Cause 2: sidespin</h3>
+<h3 id="step-3">Step 3. Cause 2: sidespin</h3>
 <ul>
 <li><strong>Sidespin</strong> (left or right spin) makes the cue ball&#39;s surface rub sideways even on a straight hit.</li>
 <li>Straight shot with left spin → the surface rubs to the right → the object ball is thrown right. Right spin → thrown left.</li>
 <li>This is <strong>spin-induced throw</strong> (SIT). It looks like a slightly thin hit.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-cit-sit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-cit-sit.svg" alt="Throw, angles exaggerated. (a) CIT: the rubbing throws the object ball toward the cue ball's motion. (b) SIT: left spin throws it right." loading="lazy"></a><figcaption>Figure: Throw, angles exaggerated. (a) CIT: the rubbing throws the object ball toward the cue ball&#39;s motion. (b) SIT: left spin throws it right.</figcaption></figure>
+<figure id="fig-24-cit-sit"><a class="zoom" href="../img/24-cit-sit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-cit-sit.svg" alt="Throw, angles exaggerated. (a) CIT: the rubbing throws the object ball toward the cue ball's motion. (b) SIT: left spin throws it right." width="204000" height="136429" loading="lazy"></a><figcaption>Figure: Throw, angles exaggerated. (a) CIT: the rubbing throws the object ball toward the cue ball&#39;s motion. (b) SIT: left spin throws it right.</figcaption></figure>
 
-<h3 id="step-4-one-effect-and-a-way-to-cancel-it">Step 4. One effect, and a way to cancel it</h3>
+<h3 id="step-4">Step 4. One effect, and a way to cancel it</h3>
 <ul>
 <li>Cut left with left spin → thrown right. Cut left with lots of right spin → thrown left.</li>
 <li>In between is an amount of <strong>outside spin</strong> where the surfaces roll on each other like gears: no rubbing, no throw.</li>
@@ -52,26 +52,26 @@
 <li>Less than gearing → thrown in the CIT direction. More → thrown in the SIT direction.</li>
 <li>→ CIT and SIT are not two effects that add up. They are names for one throw, by its main cause.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-gearing.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-gearing.svg" alt="A cut to the left, angles exaggerated: left spin throws the object ball right; gearing outside (right) spin gives no throw; lots of right spin throws it left." loading="lazy"></a><figcaption>Figure: A cut to the left, angles exaggerated: left spin throws the object ball right; gearing outside (right) spin gives no throw; lots of right spin throws it left.</figcaption></figure>
+<figure id="fig-24-gearing"><a class="zoom" href="../img/24-gearing.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-gearing.svg" alt="A cut to the left, angles exaggerated: left spin throws the object ball right; gearing outside (right) spin gives no throw; lots of right spin throws it left." width="320" height="414" loading="lazy"></a><figcaption>Figure: A cut to the left, angles exaggerated: left spin throws the object ball right; gearing outside (right) spin gives no throw; lots of right spin throws it left.</figcaption></figure>
 
-<h2 id="part-2-how-much-throw">Part 2. How much throw <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-5-the-maximum">Step 5. The maximum</h3>
+<h2 id="part-2">Part 2. How much throw <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-5">Step 5. The maximum</h3>
 <ul>
 <li>Under typical conditions, maximum throw is about 1 inch per foot the object ball travels.</li>
 <li>On a 9-foot table that is about 1/2 a ball per <strong>diamond</strong> (mark on the rail), or about 5°.</li>
 <li>More is possible only with a &quot;bad hit&quot; from a chalk mark (Step 11).</li>
 <li>→ Over a short distance it is tiny. Over 2 diamonds it can reach a whole ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-max-throw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-max-throw.svg" alt="Maximum throw, about 1 inch per foot: about half a ball off the line of centers after 1 diamond, a whole ball after 2." loading="lazy"></a><figcaption>Figure: Maximum throw, about 1 inch per foot: about half a ball off the line of centers after 1 diamond, a whole ball after 2.</figcaption></figure>
+<figure id="fig-24-max-throw"><a class="zoom" href="../img/24-max-throw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-max-throw.svg" alt="Maximum throw, about 1 inch per foot: about half a ball off the line of centers after 1 diamond, a whole ball after 2." width="321" height="204" loading="lazy"></a><figcaption>Figure: Maximum throw, about 1 inch per foot: about half a ball off the line of centers after 1 diamond, a whole ball after 2.</figcaption></figure>
 
-<h3 id="step-6-slower-speed-more-throw">Step 6. Slower speed, more throw</h3>
+<h3 id="step-6">Step 6. Slower speed, more throw</h3>
 <ul>
 <li>Slow speed → the surfaces rub slowly → they grip better → more friction → more throw.</li>
 <li>Fast speed → they slide past quickly → they engage less → less throw.</li>
 <li>Exception for CIT: at cut angles below about 20°, speed makes no difference.</li>
 <li>Exception for SIT: below about 25% of maximum sidespin, speed makes no difference.</li>
 </ul>
-<h3 id="step-7-which-hit-throws-most">Step 7. Which hit throws most</h3>
+<h3 id="step-7">Step 7. Which hit throws most</h3>
 <ul>
 <li>CIT is largest for a slow <strong>stun</strong> shot (no topspin or backspin at the hit) close to a half-ball hit.</li>
 <li>A 3/4-ball hit throws only a little. A 1/4-ball hit throws more than that.</li>
@@ -79,26 +79,26 @@
 <li>SIT is largest for a slow stun shot with about 50% of maximum sidespin (straight shot).</li>
 <li>More spin than that → faster rubbing → less throw, not more. Maximum spin at fast speed throws even less.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-throw-speed.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-throw-speed.svg" alt="Stun shot, throw against cut angle at three speeds: the same for all speeds below about 20°, largest at slow speed near a half-ball hit (almost 6°). Values read from his theoretical graph, approximate; real balls vary." loading="lazy"></a><figcaption>Figure: Stun shot, throw against cut angle at three speeds: the same for all speeds below about 20°, largest at slow speed near a half-ball hit (almost 6°). Values read from his theoretical graph, approximate; real balls vary.</figcaption></figure>
+<figure id="fig-24-throw-speed"><a class="zoom" href="../img/24-throw-speed.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-throw-speed.svg" alt="Stun shot, throw against cut angle at three speeds: the same for all speeds below about 20°, largest at slow speed near a half-ball hit (almost 6°). Values read from his theoretical graph, approximate; real balls vary." width="815" height="470" loading="lazy"></a><figcaption>Figure: Stun shot, throw against cut angle at three speeds: the same for all speeds below about 20°, largest at slow speed near a half-ball hit (almost 6°). Values read from his theoretical graph, approximate; real balls vary.</figcaption></figure>
 
-<h3 id="step-8-topspin-and-backspin-reduce-throw">Step 8. Topspin and backspin reduce throw</h3>
+<h3 id="step-8">Step 8. Topspin and backspin reduce throw</h3>
 <ul>
 <li>With topspin or backspin, part of the rubbing is up or down, not sideways. → Less sideways push.</li>
 <li>Full topspin or full backspin: about 1/4 of the throw of a stun shot at the same speed.</li>
 <li>The trap: a slow or long draw shot loses its backspin on the way → it arrives as a soft stun → maximum throw.</li>
 <li>Fast speed with backspin gives the least throw of all.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-throw-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-throw-spin.svg" alt="Medium speed: full topspin or backspin throws about 1/4 as much as stun (0.9° against 4.1° at a half-ball hit). Values read from his theoretical graph, approximate." loading="lazy"></a><figcaption>Figure: Medium speed: full topspin or backspin throws about 1/4 as much as stun (0.9° against 4.1° at a half-ball hit). Values read from his theoretical graph, approximate.</figcaption></figure>
+<figure id="fig-24-throw-spin"><a class="zoom" href="../img/24-throw-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-throw-spin.svg" alt="Medium speed: full topspin or backspin throws about 1/4 as much as stun (0.9° against 4.1° at a half-ball hit). Values read from his theoretical graph, approximate." width="850" height="472" loading="lazy"></a><figcaption>Figure: Medium speed: full topspin or backspin throws about 1/4 as much as stun (0.9° against 4.1° at a half-ball hit). Values read from his theoretical graph, approximate.</figcaption></figure>
 
-<h2 id="part-3-aiming-for-throw">Part 3. Aiming for throw <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-9-when-you-can-ignore-it-and-when-you-cannot">Step 9. When you can ignore it, and when you cannot</h3>
+<h2 id="part-3">Part 3. Aiming for throw <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-9">Step 9. When you can ignore it, and when you cannot</h3>
 <ul>
 <li>Most shots: ignore it, especially short shots on tables with big pockets.</li>
 <li>You must adjust for stun shots close to and thinner than about a half-ball hit, especially at slow speed.</li>
 <li>Also for slow roll shots: less throw than soft stun, but enough to miss.</li>
 <li>Also when your sidespin is very different from the gearing amount, and for frozen or small-gap combinations.</li>
 </ul>
-<h3 id="step-10-how-to-adjust">Step 10. How to adjust</h3>
+<h3 id="step-10">Step 10. How to adjust</h3>
 <ul>
 <li>With no sidespin: aim to <strong>overcut</strong> slightly (hit a little thinner). Throw then pushes the ball back into the pocket.</li>
 <li>Aim on this &quot;pro side&quot;: aim full and you likely miss. Overcut, and even with extra throw it might still go.</li>
@@ -106,10 +106,10 @@
 <li>Or reduce the throw: faster speed with backspin or topspin → only a small correction is needed.</li>
 <li>Or use gearing outside spin. It is harder than it sounds: the amount changes with cut angle, and sidespin bends the cue ball&#39;s path.</li>
 </ul>
-<figure><a class="zoom" href="../img/24-overcut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-overcut.svg" alt="Slow stun cut to the left, throw about 5°: aimed at the true ghost ball it hits the point; overcut by the expected throw and it drops." loading="lazy"></a><figcaption>Figure: Slow stun cut to the left, throw about 5°: aimed at the true ghost ball it hits the point; overcut by the expected throw and it drops.</figcaption></figure>
+<figure id="fig-24-overcut"><a class="zoom" href="../img/24-overcut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/24-overcut.svg" alt="Slow stun cut to the left, throw about 5°: aimed at the true ghost ball it hits the point; overcut by the expected throw and it drops." width="204000" height="144703" loading="lazy"></a><figcaption>Figure: Slow stun cut to the left, throw about 5°: aimed at the true ghost ball it hits the point; overcut by the expected throw and it drops.</figcaption></figure>
 
-<h2 id="part-4-beyond-plain-throw">Part 4. Beyond plain throw <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-11-cling-the-bad-hit">Step 11. Cling: the bad hit</h3>
+<h2 id="part-4">Part 4. Beyond plain throw <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-11">Step 11. Cling: the bad hit</h3>
 <ul>
 <li><strong>Cling</strong> (also skid or kick) = throw far larger than normal for that shot.</li>
 <li>Usual cause: a fresh chalk mark at the contact point. It has nothing to do with your stroke.</li>
@@ -117,27 +117,27 @@
 <li>Wipe the cue ball before each break and each <strong>ball in hand</strong> (cue ball placed anywhere). Keep balls clean. Gearing outside spin prevents it too.</li>
 <li>The balls do not stick together longer. There is just more friction while they touch.</li>
 </ul>
-<h3 id="step-12-throw-always-comes-with-spin-transfer">Step 12. Throw always comes with spin transfer</h3>
+<h3 id="step-12">Step 12. Throw always comes with spin transfer</h3>
 <ul>
 <li>The same sideways force that throws the object ball also makes it spin. That is <strong>spin transfer</strong>.</li>
 <li>Check it with a stripe set vertical: with throw, it wobbles. With gearing outside spin, it stays vertical.</li>
 <li>The cue ball gets the opposite reaction. On a plain cut it picks up <strong>cut-induced spin</strong>; with sidespin it loses some spin.</li>
 <li>The spin is small but changes rebounds: an outside cut makes a bank go short, an inside cut long → <a href="34-bank-kick.html">34. Bank and kick shots</a>.</li>
 </ul>
-<h3 id="step-13-using-throw-on-purpose">Step 13. Using throw on purpose</h3>
+<h3 id="step-13">Step 13. Using throw on purpose</h3>
 <ul>
 <li>A blocker stops you cutting a ball in? Throw it in: half-ball hit with slow stun (CIT), or straight hit, slow stun, about 50% spin (SIT).</li>
 <li>Need the opposite? Use faster speed to cut the throw and send the ball closer to the line of centers.</li>
 <li>A cut close to 90°: with extreme outside spin, hit a touch fuller and throw it in.</li>
 <li>Throw pushes the cue ball back the other way. With the cue ball close, this helps hold it in place → <a href="https://drdavepoolinfo.com/faq/throw/hold/" target="_blank" rel="noopener">hold shots</a>.</li>
 </ul>
-<h3 id="step-14-two-shots-where-throw-is-the-main-story">Step 14. Two shots where throw is the main story</h3>
+<h3 id="step-14">Step 14. Two shots where throw is the main story</h3>
 <ul>
 <li><strong>Frozen and small-gap combinations</strong>: the first ball always arrives in stun → maximum throw → <a href="26-combination.html">26. Combinations</a>.</li>
 <li><strong>Rail cut shots</strong> (ball frozen to the rail): hit the ball first, or both together → it is thrown into the rail and bounces off.</li>
 <li>→ Hit the cushion slightly first. The squeezed cushion creates a small cut away from the rail that cancels the throw → <a href="25-rail-cut.html">25. Rail cut shots</a>.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Cloth.</strong> It has nothing to do with the throw itself: the ball gets its direction during the hit. Indirectly, fast cloth means softer shots, which throw more. → <a href="https://drdavepoolinfo.com/faq/throw/answers/" target="_blank" rel="noopener">answers about throw</a></li>
 <li><strong>Ball polish and cleaners.</strong> Waxing the cue ball cut throw a lot in his test; saliva at the contact point reduced it to almost nothing. Ball size makes no difference. → <a href="https://youtu.be/RaT5T1gVTQk" target="_blank" rel="noopener">spin transfer video</a>, <a href="https://drdavepoolinfo.com/faq/throw/ball-size/" target="_blank" rel="noopener">ball size</a></li>
@@ -148,13 +148,13 @@
 <li><strong>The physics.</strong> Full analyses and graphs for every type of shot. → <a href="https://drdavepoolinfo.com/faq/throw/physics/" target="_blank" rel="noopener">throw physics</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-14.pdf" target="_blank" rel="noopener">full analysis</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-28.pdf" target="_blank" rel="noopener">graphs</a></li>
 <li><strong>The articles.</strong> His 12-part series and later follow-ups. → <a href="https://drdavepoolinfo.com/faq/throw/shot-examples/" target="_blank" rel="noopener">throw shot examples</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>See the throw.</strong> Slow stun, half-ball hit, with a striped object ball set with the stripe vertical. Aim at the true ghost ball and watch where it goes and how the stripe wobbles. Then overcut a little until it goes in. (<a href="https://youtu.be/5C7143wIc-M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Speed and spin.</strong> Repeat the same shot with fast backspin, fast topspin and slow roll. Note how much you must overcut each time. (<a href="https://youtu.be/XdjdgePMXFg" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Throw it in.</strong> Place a blocker so a ball cannot be cut in. Throw it in with soft stun at half-ball, then with a straight hit and about half spin. (<a href="https://youtu.be/GHrSAmOxRHA" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/throw_summary.pdf" target="_blank" rel="noopener">summary sheet</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>A slow stun cut to the left, about half-ball, long shot. You aim at the exact ghost ball. Where does the ball go, and how should you aim instead?</li>
 <li>Same cut, but now you hit it hard with backspin. Do you need more or less correction, and why?</li>

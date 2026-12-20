@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>27. Frozen balls · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,48 +15,48 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="24-throw.html">24. Throw</a> · <a href="25-rail-cut.html">25. Rail Cut Shots</a> · <a href="26-combination.html">26. Combination Shots</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Frozen</strong> (bi nằm sát nhau hoặc sát băng) = hai bi chạm nhau, không có khe hở. Chỉ một khe rất nhỏ đã đổi hẳn cú đánh.</li>
 <li>Bi frozen phá các luật thường: <strong>cue ball</strong> (bi cái) đi tiếp dù đánh giữa tâm, và rất dễ có <strong>throw</strong> (object ball bị đẩy lệch hướng do ma sát).</li>
 <li>Vài luật đơn giản biến một thế bi frozen &quot;hết cách&quot; thành cú dễ.</li>
 </ul>
-<h2 id="phan-1-cue-ball-nam-sat-object-ball">Phần 1. Cue ball nằm sát object ball <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-danh-vao-cue-ball-frozen-la-hop-le">Bước 1. Đánh vào cue ball frozen là hợp lệ</h3>
+<h2 id="part-1">Phần 1. Cue ball nằm sát object ball <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Đánh vào cue ball frozen là hợp lệ</h3>
 <ul>
 <li>Theo luật chính thức (WPA), bạn được đánh xuyên vào cue ball frozen với một <strong>stroke</strong> (cú ra cơ) bình thường.</li>
 <li>Đó không phải push hay double hit: quay chậm thấy rõ chỉ một lần chạm, gọn gàng.</li>
 <li>Có khe dù rất nhỏ, cùng cú đó là <strong>foul</strong> (lỗi): tip chạm cue ball hai lần.</li>
 <li>Dấu hiệu của lỗi đó: cue ball đi tới ngay sau cú chạm.</li>
 </ul>
-<h3 id="buoc-2-cue-ball-di-toi-cung-object-ball">Bước 2. Cue ball đi tới cùng object ball</h3>
+<h3 id="step-2">Bước 2. Cue ball đi tới cùng object ball</h3>
 <ul>
 <li>Có khe, cue ball đang trượt sẽ dừng lại lúc chạm. Frozen thì không dừng kiểu đó được.</li>
 <li><strong>Tip</strong> (đầu cơ) đẩy cả hai bi đi tới cùng lúc → cue ball tiếp tục đi tới, kể cả khi đánh giữa tâm.</li>
 <li>Hai bi thẳng hàng với <strong>pocket</strong> (lỗ) → coi chừng <strong>scratch</strong> (cue ball rơi lỗ).</li>
 <li>Cách sửa: đánh hơi chéo một chút, hoặc dùng <strong>backspin</strong> (xoáy lùi) để hãm cue ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-push-through.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-push-through.svg" alt="Thẳng hàng với pocket: cue ball đi theo object ball vào lỗ; lệch một chút thì nó đi ra khỏi line." loading="lazy"></a><figcaption>Hình: Thẳng hàng với pocket: cue ball đi theo object ball vào lỗ; lệch một chút thì nó đi ra khỏi line.</figcaption></figure>
+<figure id="fig-27-push-through"><a class="zoom" href="../img/vi/27-push-through.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-push-through.svg" alt="Thẳng hàng với pocket: cue ball đi theo object ball vào lỗ; lệch một chút thì nó đi ra khỏi line." width="203000" height="100447" loading="lazy"></a><figcaption>Hình: Thẳng hàng với pocket: cue ball đi theo object ball vào lỗ; lệch một chút thì nó đi ra khỏi line.</figcaption></figure>
 
-<h3 id="buoc-3-co-goc-la-co-throw">Bước 3. Có góc là có throw</h3>
+<h3 id="step-3">Bước 3. Có góc là có throw</h3>
 <ul>
 <li>Đánh vào cặp frozen theo một góc → <strong>object ball</strong> (bi mục tiêu) bị throw sang ngang → <a href="24-throw.html">24. Throw</a>.</li>
 <li>Góc nhỏ thì throw ít: thường vẫn vào. Góc quá lớn → lệch xa khỏi lỗ.</li>
 <li>Cần góc để lấy <strong>position</strong> (thế bi cho cú sau) → dùng <strong>gearing outside spin</strong> (lượng spin vừa đủ để không throw).</li>
 <li>Ít spin quá → <strong>cut-induced throw</strong>. Nhiều quá → <strong>spin-induced throw</strong>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-angle-throw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-angle-throw.svg" alt="Đánh xéo vào cặp bi frozen: object ball bị throw lệch khỏi đường qua hai bi." loading="lazy"></a><figcaption>Hình: Đánh xéo vào cặp bi frozen: object ball bị throw lệch khỏi đường qua hai bi.</figcaption></figure>
+<figure id="fig-27-angle-throw"><a class="zoom" href="../img/vi/27-angle-throw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-angle-throw.svg" alt="Đánh xéo vào cặp bi frozen: object ball bị throw lệch khỏi đường qua hai bi." width="396" height="320" loading="lazy"></a><figcaption>Hình: Đánh xéo vào cặp bi frozen: object ball bị throw lệch khỏi đường qua hai bi.</figcaption></figure>
 
-<h3 id="buoc-4-co-y-dung-throw">Bước 4. Cố ý dùng throw</h3>
+<h3 id="step-4">Bước 4. Cố ý dùng throw</h3>
 <ul>
 <li>Đường qua hai bi chỉ lệch khỏi lỗ → throw object ball vào lỗ.</li>
 <li>Cut-induced: đẩy cue ball về một phía → object ball bị throw về đúng phía đó.</li>
 <li>Spin-induced: dùng <strong>sidespin</strong> (xoáy ngang) → object ball bị throw về phía ngược với spin.</li>
 <li>Chọn cách nào mà đường đi của cue ball không bị bi khác chắn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-two-throws.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-two-throws.svg" alt="Throw do cut đi cùng bên với cue ball; throw do spin đi ngược bên với spin." loading="lazy"></a><figcaption>Hình: Throw do cut đi cùng bên với cue ball; throw do spin đi ngược bên với spin.</figcaption></figure>
+<figure id="fig-27-two-throws"><a class="zoom" href="../img/vi/27-two-throws.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-two-throws.svg" alt="Throw do cut đi cùng bên với cue ball; throw do spin đi ngược bên với spin." width="203000" height="97052" loading="lazy"></a><figcaption>Hình: Throw do cut đi cùng bên với cue ball; throw do spin đi ngược bên với spin.</figcaption></figure>
 
-<h3 id="buoc-5-two-times-fuller-cue-ball-lam-carom">Bước 5. Two-times-fuller: cue ball làm carom</h3>
+<h3 id="step-5">Bước 5. Two-times-fuller: cue ball làm carom</h3>
 <ul>
 <li><strong>Carom</strong> (bi bật qua một bi khác) = cue ball bật khỏi một bi để đưa bi khác vào lỗ.</li>
 <li>Tìm hai đường: đường đi qua hai bi frozen, và đường tới đích của bạn.</li>
@@ -64,53 +64,53 @@
 <li>Đo theo một đường vuông góc với đường qua hai bi. Đánh vào giữa tâm cue ball.</li>
 <li>Không sidespin thì bi tới hơi thiếu; gearing outside spin làm nó chính xác.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-two-times-fuller.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-two-times-fuller.svg" alt="Two-times-fuller: hai bi chỉ vào A; ngắm M, nửa đường tới đích B, cue ball đi rộng gấp đôi, tới B." loading="lazy"></a><figcaption>Hình: Two-times-fuller: hai bi chỉ vào A; ngắm M, nửa đường tới đích B, cue ball đi rộng gấp đôi, tới B.</figcaption></figure>
+<figure id="fig-27-two-times-fuller"><a class="zoom" href="../img/vi/27-two-times-fuller.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-two-times-fuller.svg" alt="Two-times-fuller: hai bi chỉ vào A; ngắm M, nửa đường tới đích B, cue ball đi rộng gấp đôi, tới B." width="635" height="440" loading="lazy"></a><figcaption>Hình: Two-times-fuller: hai bi chỉ vào A; ngắm M, nửa đường tới đích B, cue ball đi rộng gấp đôi, tới B.</figcaption></figure>
 
-<h2 id="phan-2-hai-object-ball-nam-sat-nhau">Phần 2. Hai object ball nằm sát nhau <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-6-combo-frozen">Bước 6. Combo frozen</h3>
+<h2 id="part-2">Phần 2. Hai object ball nằm sát nhau <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-6">Bước 6. Combo frozen</h3>
 <ul>
 <li>Cue ball chạm first ball, first ball đẩy second ball đang nằm sát nó.</li>
 <li>Chạm theo line of centers → không throw. Lệch khỏi đường đó → second ball bị throw.</li>
 <li>Đây là combo frozen trong <a href="26-combination.html">26. Combination Shots</a>, Bước 6 tới 8.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/26-frozen-steer.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/26-frozen-steer.svg" alt="Combo frozen: cách chạm bi đầu lái bi thứ hai (throw được phóng đại)." loading="lazy"></a><figcaption>Hình: Combo frozen: cách chạm bi đầu lái bi thứ hai (throw được phóng đại).</figcaption></figure>
+<figure id="fig-26-frozen-steer"><a class="zoom" href="../img/vi/26-frozen-steer.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/26-frozen-steer.svg" alt="Combo frozen: cách chạm bi đầu lái bi thứ hai (throw được phóng đại)." width="203000" height="200905" loading="lazy"></a><figcaption>Hình: Combo frozen: cách chạm bi đầu lái bi thứ hai (throw được phóng đại).</figcaption></figure>
 
-<h3 id="buoc-7-kiss-khoi-mot-bi-frozen-day-hon-thi-di-toi-hon">Bước 7. Kiss khỏi một bi frozen: dày hơn thì đi tới hơn</h3>
+<h3 id="step-7">Bước 7. Kiss khỏi một bi frozen: dày hơn thì đi tới hơn</h3>
 <ul>
 <li><strong>Kiss</strong> (hai bi chạm nhau) = ở đây, first ball bật khỏi bi frozen rồi đi tiếp vào lỗ.</li>
 <li>Chạm rất mỏng → first ball đi theo <strong>tangent line</strong> (đường vuông góc với hướng đi của object ball).</li>
 <li>Chạm dày hơn → nó bị đẩy tới trước tangent line. Càng dày càng tới trước.</li>
 <li>Nếu có khe nhỏ thì khác: hướng của nó gần như không đổi theo góc đánh.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-kiss-forward.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-kiss-forward.svg" alt="Chạm mỏng: bi 8 đi theo tangent line. Chạm dày hơn: nó đi về phía trước của đường đó." loading="lazy"></a><figcaption>Hình: Chạm mỏng: bi 8 đi theo tangent line. Chạm dày hơn: nó đi về phía trước của đường đó.</figcaption></figure>
+<figure id="fig-27-kiss-forward"><a class="zoom" href="../img/vi/27-kiss-forward.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-kiss-forward.svg" alt="Chạm mỏng: bi 8 đi theo tangent line. Chạm dày hơn: nó đi về phía trước của đường đó." width="440" height="382" loading="lazy"></a><figcaption>Hình: Chạm mỏng: bi 8 đi theo tangent line. Chạm dày hơn: nó đi về phía trước của đường đó.</figcaption></figure>
 
-<h3 id="buoc-8-ten-times-fuller">Bước 8. Ten-times-fuller</h3>
+<h3 id="step-8">Bước 8. Ten-times-fuller</h3>
 <ul>
 <li>Tìm đường qua hai bi và đường tới đích.</li>
 <li>Ngắm first ball vào điểm cách đường qua hai bi 1/10 khoảng cách tới đường đích.</li>
 <li>Ví dụ: đường qua hai bi cách lỗ 6 <strong>diamond</strong> (nút trên băng) → ngắm lệch 0,6 diamond khỏi đường đó.</li>
 <li>Sai số nào cũng bị nhân 10 → đo, ngắm và ra cơ phải gần như hoàn hảo.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-ten-times-fuller.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-ten-times-fuller.svg" alt="Ten-times-fuller: đường qua hai bi cách lỗ 6 diamond; đưa bi 8 vào điểm lệch 0,6 diamond khỏi đường đó, về phía lỗ." loading="lazy"></a><figcaption>Hình: Ten-times-fuller: đường qua hai bi cách lỗ 6 diamond; đưa bi 8 vào điểm lệch 0,6 diamond khỏi đường đó, về phía lỗ.</figcaption></figure>
+<figure id="fig-27-ten-times-fuller"><a class="zoom" href="../img/vi/27-ten-times-fuller.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-ten-times-fuller.svg" alt="Ten-times-fuller: đường qua hai bi cách lỗ 6 diamond; đưa bi 8 vào điểm lệch 0,6 diamond khỏi đường đó, về phía lỗ." width="756" height="528" loading="lazy"></a><figcaption>Hình: Ten-times-fuller: đường qua hai bi cách lỗ 6 diamond; đưa bi 8 vào điểm lệch 0,6 diamond khỏi đường đó, về phía lỗ.</figcaption></figure>
 
-<h3 id="buoc-9-ten-times-fuller-khi-dich-gan-tangent-line">Bước 9. Ten-times-fuller khi đích gần tangent line</h3>
+<h3 id="step-9">Bước 9. Ten-times-fuller khi đích gần tangent line</h3>
 <ul>
 <li>Khi đích gần tangent line, hãy đo từ tangent line.</li>
 <li>Lấy khoảng cách từ tangent line tới đích, rồi cộng thêm chín lần như thế nữa.</li>
 <li>→ Ngắm first ball vào đó. Nó chỉ lệch khỏi tangent line một phần mười → tới đúng đích.</li>
 <li>Đánh chậm hơn → hơi thiếu. Backspin trên cue ball → hơi tới trước hơn; <strong>topspin</strong> (xoáy tới) → hơi lùi lại.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-near-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-near-tangent.svg" alt="Gần tangent line: ngắm lệch khỏi ball line gấp mười lần độ lệch cần có so với tangent line." loading="lazy"></a><figcaption>Hình: Gần tangent line: ngắm lệch khỏi ball line gấp mười lần độ lệch cần có so với tangent line.</figcaption></figure>
+<figure id="fig-27-near-tangent"><a class="zoom" href="../img/vi/27-near-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-near-tangent.svg" alt="Gần tangent line: ngắm lệch khỏi ball line gấp mười lần độ lệch cần có so với tangent line." width="430" height="462" loading="lazy"></a><figcaption>Hình: Gần tangent line: ngắm lệch khỏi ball line gấp mười lần độ lệch cần có so với tangent line.</figcaption></figure>
 
-<h3 id="buoc-10-danh-stun-thang-vao-cap-frozen">Bước 10. Đánh stun thẳng vào cặp frozen</h3>
+<h3 id="step-10">Bước 10. Đánh stun thẳng vào cặp frozen</h3>
 <ul>
 <li>Có khe nhỏ: cue ball và first ball gần như đứng yên; second ball nhận hết tốc độ.</li>
 <li>Frozen: cue ball hơi lùi lại và first ball hơi đi tới.</li>
 <li>Đánh nhanh hơn → cả hai chuyển động đó rõ hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/27-straight-stun.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-straight-stun.svg" alt="Stun thẳng vào cặp bi frozen: bi xa nhận tốc độ; khi frozen, cue ball lùi lại một chút." loading="lazy"></a><figcaption>Hình: Stun thẳng vào cặp bi frozen: bi xa nhận tốc độ; khi frozen, cue ball lùi lại một chút.</figcaption></figure>
+<figure id="fig-27-straight-stun"><a class="zoom" href="../img/vi/27-straight-stun.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/27-straight-stun.svg" alt="Stun thẳng vào cặp bi frozen: bi xa nhận tốc độ; khi frozen, cue ball lùi lại một chút." width="100000" height="105427" loading="lazy"></a><figcaption>Hình: Stun thẳng vào cặp bi frozen: bi xa nhận tốc độ; khi frozen, cue ball lùi lại một chút.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Bi nằm sát băng.</strong> Cắt dọc băng, hoặc cả hai bi cùng sát một băng. → <a href="25-rail-cut.html">25. Rail Cut Shots</a></li>
 <li><strong>Điều khiển cue ball khỏi bi frozen.</strong> Backspin giữ cue ball lại; spin và nâng đuôi cơ làm nó đi cong. → <a href="https://youtu.be/gOCCvFcUhco" target="_blank" rel="noopener">frozen cue ball shots</a>, <a href="https://youtu.be/Vj7KWeSNIyI" target="_blank" rel="noopener">position control options</a></li>
@@ -120,13 +120,13 @@
 <li><strong>Bank từ bi frozen.</strong> Throw còn truyền xoáy sang object ball, làm đổi đường bank. → <a href="https://youtu.be/gOCCvFcUhco" target="_blank" rel="noopener">frozen cue ball shots</a></li>
 <li><strong>Lỗi.</strong> Khi nào cú đánh cue ball frozen thành lỗi (miscue, chạm nhiều lần). → <a href="https://drdavepoolinfo.com/faq/foul/frozen/" target="_blank" rel="noopener">frozen-ball fouls</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Two-times-fuller.</strong> Cho cue ball sát một bi chỉ thẳng vào băng. Đặt bi đích dọc băng đó và ngắm vào điểm giữa. (<a href="https://youtu.be/l2ruLOLPj4U" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Ten-times-fuller.</strong> Cho hai object ball sát nhau. Chọn lỗ, đo điểm 1/10, và đẩy first ball vào đó. (<a href="https://youtu.be/dYKRAW2zBvA" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cú frozen thẳng.</strong> Cue ball sát một bi thẳng hàng với lỗ. Tránh scratch: một lần đánh hơi chéo, một lần dùng draw. (<a href="https://youtu.be/gOCCvFcUhco" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Cue ball sát bi 8, thẳng hàng với lỗ góc. Bạn đánh giữa tâm, nhẹ. Vì sao có thể scratch?</li>
 <li>Cue ball frozen với bi 1, chỉ vào băng cách đích 4 diamond. Bạn ngắm vào đâu?</li>
@@ -139,7 +139,7 @@
 <li>Vào điểm lệch 0,3 diamond khỏi đường qua hai bi, về phía lỗ (Bước 8).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/gOCCvFcUhco" target="_blank" rel="noopener">frozen cue ball shots</a>, <a href="https://drdavepoolinfo.com/faq/foul/frozen/" target="_blank" rel="noopener">frozen-ball fouls</a>, <a href="https://youtu.be/Vj7KWeSNIyI" target="_blank" rel="noopener">position control options</a>, <a href="https://drdavepoolinfo.com/faq/frozen/aiming/" target="_blank" rel="noopener">trang aiming systems</a>, <a href="https://youtu.be/l2ruLOLPj4U" target="_blank" rel="noopener">video two-times-fuller</a></li>
 <li>Phần 2: <a href="https://youtu.be/dYKRAW2zBvA" target="_blank" rel="noopener">direction control with kiss shots</a>, <a href="https://youtu.be/2j_aWZWH7dM" target="_blank" rel="noopener">video ten-times-fuller</a></li>

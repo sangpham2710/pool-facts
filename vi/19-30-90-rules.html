@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>19. 30° and 90° rules · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,14 +15,14 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="13-cut.html">13. Cut Shot</a> · <a href="15-stun.html">15. Stun</a> · <a href="16-follow.html">16. Follow</a> · <a href="17-draw.html">17. Draw</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Sau một <strong>cut shot</strong> (cú cắt: object ball đi lệch một góc), <strong>cue ball</strong> (bi cái) đi về hướng nào?</li>
 <li>Biết điều đó, bạn tránh được <strong>scratch</strong> (cue ball rơi lỗ), tới được chỗ đánh cú sau, hoặc cố ý cho cue ball chạm một bi thứ hai.</li>
 <li>Câu trả lời tùy vào xoáy của cue ball lúc chạm. Ba kiểu xoáy → ba luật → ba hướng mốc. Mọi cú khác nằm giữa các hướng đó.</li>
 </ul>
-<h2 id="phan-1-ba-huong-moc">Phần 1. Ba hướng mốc <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-mot-thang-do-cho-ca-ba">Bước 1. Một thang đo cho cả ba</h3>
+<h2 id="part-1">Phần 1. Ba hướng mốc <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Một thang đo cho cả ba</h3>
 <ul>
 <li><strong>Ghost ball</strong> (bi ma) = chỗ cue ball nằm lúc chạm <strong>object ball</strong> (bi mục tiêu).</li>
 <li>Cue ball đi tới theo <strong>aiming line</strong> (đường ngắm). Object ball đi lệch khỏi đường đó một góc <strong>cut angle</strong> (góc cắt), gọi là c.</li>
@@ -30,22 +30,22 @@
 <li>Nó luôn rẽ về phía bên kia so với object ball.</li>
 <li><strong>Tangent line</strong> (<a href="15-stun.html">15. Stun</a>, Bước 5) vuông góc với đường đi của object ball → trên thang này nó ở 90° − c.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-scale.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-scale.svg" alt="Một thang đo tính từ aiming line: 0° là đi thẳng, 180° là quay ngược, về phía xa object ball. Với cut 30°, tangent line nằm ở 90° − c = 60°." loading="lazy"></a><figcaption>Hình: Một thang đo tính từ aiming line: 0° là đi thẳng, 180° là quay ngược, về phía xa object ball. Với cut 30°, tangent line nằm ở 90° − c = 60°.</figcaption></figure>
+<figure id="fig-19-scale"><a class="zoom" href="../img/vi/19-scale.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-scale.svg" alt="Một thang đo tính từ aiming line: 0° là đi thẳng, 180° là quay ngược, về phía xa object ball. Với cut 30°, tangent line nằm ở 90° − c = 60°." width="680" height="402" loading="lazy"></a><figcaption>Hình: Một thang đo tính từ aiming line: 0° là đi thẳng, 180° là quay ngược, về phía xa object ball. Với cut 30°, tangent line nằm ở 90° − c = 60°.</figcaption></figure>
 
-<h3 id="buoc-2-duong-di-nao-cung-xuat-phat-tren-tangent-line">Bước 2. Đường đi nào cũng xuất phát trên tangent line</h3>
+<h3 id="step-2">Bước 2. Đường đi nào cũng xuất phát trên tangent line</h3>
 <ul>
 <li>Lúc vừa rời object ball, cue ball luôn đi theo tangent line trước.</li>
 <li>Stun (không xoáy) → nó ở lại trên đường đó.</li>
 <li><strong>Topspin</strong> (xoáy tới) → nó cong về phía trước của đường đó. <strong>Backspin</strong> (xoáy lùi) → nó cong lùi lại.</li>
 <li>→ Mỗi luật dưới đây cho hướng cuối cùng, sau khi đã cong xong.</li>
 </ul>
-<h3 id="buoc-3-stun-90-rule">Bước 3. Stun → 90° rule</h3>
+<h3 id="step-3">Bước 3. Stun → 90° rule</h3>
 <ul>
 <li>Stun lúc chạm → cue ball ở lại trên tangent line, lệch 90° so với đường đi của object ball (sheet 15, Bước 6).</li>
 <li>Trên thang của ta: 90° − c. Ví dụ: c = 30° → 60°.</li>
 <li>Tốc độ không làm đổi hướng này.</li>
 </ul>
-<h3 id="buoc-4-rolling-30-rule">Bước 4. Rolling → 30° rule</h3>
+<h3 id="step-4">Bước 4. Rolling → 30° rule</h3>
 <ul>
 <li><strong>Ball-hit fraction</strong> = phần object ball bị cue ball che lúc chạm, nhìn từ chỗ người đánh.</li>
 <li><strong>Half-ball hit</strong> (tâm cue ball nhắm vào mép object ball) = 1/2-ball = cut 30°. 1/4-ball ≈ 48.6°. 3/4-ball ≈ 14.5°.</li>
@@ -53,9 +53,9 @@
 <li>Hướng đó gọi là <strong>natural angle</strong> (góc tự nhiên).</li>
 <li>Luật chỉ đúng khi cue ball đang rolling (<a href="16-follow.html">16. Follow</a>).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-natural-angle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-natural-angle.svg" alt="Cue ball đang lăn với cú 3/4, 1/2 và 1/4 ball: đi ra khoảng 28°, 34° và 27°, đều gần 30°." loading="lazy"></a><figcaption>Hình: Cue ball đang lăn với cú 3/4, 1/2 và 1/4 ball: đi ra khoảng 28°, 34° và 27°, đều gần 30°.</figcaption></figure>
+<figure id="fig-19-natural-angle"><a class="zoom" href="../img/vi/19-natural-angle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-natural-angle.svg" alt="Cue ball đang lăn với cú 3/4, 1/2 và 1/4 ball: đi ra khoảng 28°, 34° và 27°, đều gần 30°." width="204000" height="171505" loading="lazy"></a><figcaption>Hình: Cue ball đang lăn với cú 3/4, 1/2 và 1/4 ball: đi ra khoảng 28°, 34° và 27°, đều gần 30°.</figcaption></figure>
 
-<h3 id="buoc-5-vi-sao-mot-con-so-dung-duoc-cho-nhieu-goc-cat-den-vay">Bước 5. Vì sao một con số dùng được cho nhiều góc cắt đến vậy</h3>
+<h3 id="step-5">Bước 5. Vì sao một con số dùng được cho nhiều góc cắt đến vậy</h3>
 <ul>
 <li>Chạm dày hết cỡ (c = 0) → cue ball đi thẳng tiếp: 0°.</li>
 <li>Chạm rất mỏng → cue ball gần như không đổi hướng: lại gần 0°.</li>
@@ -63,24 +63,24 @@
 <li>→ Gần đỉnh thì đường cong phẳng: góc cắt đổi nhiều, hướng cue ball hầu như không đổi.</li>
 <li>Số kỹ hơn: khoảng 34° gần half-ball hit, khoảng 27° gần 1/4-ball và 3/4-ball. 30° là trung bình.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-rolling-graph.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-rolling-graph.svg" alt="Cue ball rolling: từ 3/4-ball tới 1/4-ball, nó chỉ đổi hướng trong khoảng 27° tới 34°." loading="lazy"></a><figcaption>Hình: Cue ball rolling: từ 3/4-ball tới 1/4-ball, nó chỉ đổi hướng trong khoảng 27° tới 34°.</figcaption></figure>
+<figure id="fig-19-rolling-graph"><a class="zoom" href="../img/vi/19-rolling-graph.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-rolling-graph.svg" alt="Cue ball rolling: từ 3/4-ball tới 1/4-ball, nó chỉ đổi hướng trong khoảng 27° tới 34°." width="750" height="466" loading="lazy"></a><figcaption>Hình: Cue ball rolling: từ 3/4-ball tới 1/4-ball, nó chỉ đổi hướng trong khoảng 27° tới 34°.</figcaption></figure>
 
-<h3 id="buoc-6-backspin-3-lan-goc-cat">Bước 6. Backspin → 3 lần góc cắt</h3>
+<h3 id="step-6">Bước 6. Backspin → 3 lần góc cắt</h3>
 <ul>
 <li>Good-action draw, c tới khoảng 40° → cue ball lùi về lệch 3 × c so với đường nó đi tới → <a href="17-draw.html">17. Draw</a>, Bước 13 và 14.</li>
 <li>Trên thang của ta: 180° − 3c.</li>
 <li>Half-ball hit, đặt cạnh nhau: rolling khoảng 34°, stun 60°, good-action draw 90°.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-three-paths.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-three-paths.svg" alt="Half-ball hit: rolling khoảng 34° (natural angle của luật 30°, lúc lớn nhất), stun 60°, good-action draw 90°, đo từ aiming line." loading="lazy"></a><figcaption>Hình: Half-ball hit: rolling khoảng 34° (natural angle của luật 30°, lúc lớn nhất), stun 60°, good-action draw 90°, đo từ aiming line.</figcaption></figure>
+<figure id="fig-19-three-paths"><a class="zoom" href="../img/vi/19-three-paths.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-three-paths.svg" alt="Half-ball hit: rolling khoảng 34° (natural angle của luật 30°, lúc lớn nhất), stun 60°, good-action draw 90°, đo từ aiming line." width="686" height="488" loading="lazy"></a><figcaption>Hình: Half-ball hit: rolling khoảng 34° (natural angle của luật 30°, lúc lớn nhất), stun 60°, good-action draw 90°, đo từ aiming line.</figcaption></figure>
 
-<h2 id="phan-2-nhin-ra-natural-angle-peace-sign">Phần 2. Nhìn ra natural angle: peace sign <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-ban-tay-ban-la-thuoc-do-30">Bước 7. Bàn tay bạn là thước đo 30°</h3>
+<h2 id="part-2">Phần 2. Nhìn ra natural angle: peace sign <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Bàn tay bạn là thước đo 30°</h3>
 <ul>
 <li><strong>Peace sign</strong> = ngón trỏ và ngón giữa xòe thành chữ V.</li>
 <li>Giữ chắc nhưng thả lỏng, chữ V gần 30° với đa số mọi người.</li>
 <li>Kiểm tra tay bạn bằng mẫu góc 30° in sẵn hoặc bằng ê-ke 30-60-90.</li>
 </ul>
-<h3 id="buoc-8-dat-no-o-dau">Bước 8. Đặt nó ở đâu</h3>
+<h3 id="step-8">Bước 8. Đặt nó ở đâu</h3>
 <ul>
 <li>Đặt một ngón dọc theo aiming line, chỉ theo chiều cue ball đi.</li>
 <li>Cho khớp giữa của ngón đó nằm trên aiming line, ngang với tâm object ball.</li>
@@ -88,25 +88,25 @@
 <li>Half-ball hit: aiming line đi qua mép ngoài object ball → khớp đó nằm ngay trên mép ấy.</li>
 <li>Muốn ngắm dọc ngón thứ hai, dời đầu sang và giữ yên bàn tay. Hoặc đặt cơ lên trên ngón đó.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-peace-sign.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-peace-sign.svg" alt="Peace sign, tay phải nhìn từ trên xuống: ngón trỏ dọc aiming line, khớp giữa của ngón trỏ ngay trên mép object ball; ngón giữa chỉ hướng cue ball rolling đi." loading="lazy"></a><figcaption>Hình: Peace sign, tay phải nhìn từ trên xuống: ngón trỏ dọc aiming line, khớp giữa của ngón trỏ ngay trên mép object ball; ngón giữa chỉ hướng cue ball rolling đi.</figcaption></figure>
+<figure id="fig-19-peace-sign"><a class="zoom" href="../img/vi/19-peace-sign.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-peace-sign.svg" alt="Peace sign, tay phải nhìn từ trên xuống: ngón trỏ dọc aiming line, khớp giữa của ngón trỏ ngay trên mép object ball; ngón giữa chỉ hướng cue ball rolling đi." width="230" height="149" loading="lazy"></a><figcaption>Hình: Peace sign, tay phải nhìn từ trên xuống: ngón trỏ dọc aiming line, khớp giữa của ngón trỏ ngay trên mép object ball; ngón giữa chỉ hướng cue ball rolling đi.</figcaption></figure>
 
-<h3 id="buoc-9-chinh-cho-ky">Bước 9. Chỉnh cho kỹ</h3>
+<h3 id="step-9">Bước 9. Chỉnh cho kỹ</h3>
 <ul>
 <li>Gần half-ball hit → xòe chữ V rộng thêm một chút, về phía 34°.</li>
 <li>Gần 1/4-ball hoặc 3/4-ball → thả chữ V hẹp lại một chút, về phía 27°.</li>
 <li>Half-ball hit dễ nhận ra: aiming line đi qua mép object ball.</li>
 </ul>
-<h3 id="buoc-10-ung-dung-dau-tien-doc-cu-danh-truoc-khi-danh">Bước 10. Ứng dụng đầu tiên: đọc cú đánh trước khi đánh</h3>
+<h3 id="step-10">Bước 10. Ứng dụng đầu tiên: đọc cú đánh trước khi đánh</h3>
 <ul>
 <li>Ngón thứ hai chỉ vào một <strong>pocket</strong> (lỗ) → cue ball đang rolling sẽ scratch.</li>
 <li>Sửa: tip thấp hơn (bi không rolling hẳn) hoặc draw → cue ball rời đi với góc rộng hơn.</li>
 <li>Tangent line chỉ vào một pocket → stun shot sẽ scratch → dùng follow hoặc draw.</li>
 <li>Cũng phép kiểm tra đó: cue ball có chạm <strong>cluster</strong> (cụm bi nằm sát nhau), lọt qua giữa các bi, tới đúng thế bi không? → <a href="20-cue-ball-control.html">20. Cue Ball Control</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-natural-scratch.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-natural-scratch.svg" alt="Đường lăn (khoảng 30°) chĩa vào pocket: scratch. Tip thấp hơn hoặc draw đưa cue ball đi rộng hơn." loading="lazy"></a><figcaption>Hình: Đường lăn (khoảng 30°) chĩa vào pocket: scratch. Tip thấp hơn hoặc draw đưa cue ball đi rộng hơn.</figcaption></figure>
+<figure id="fig-19-natural-scratch"><a class="zoom" href="../img/vi/19-natural-scratch.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-natural-scratch.svg" alt="Đường lăn (khoảng 30°) chĩa vào pocket: scratch. Tip thấp hơn hoặc draw đưa cue ball đi rộng hơn." width="566" height="547" loading="lazy"></a><figcaption>Hình: Đường lăn (khoảng 30°) chĩa vào pocket: scratch. Tip thấp hơn hoặc draw đưa cue ball đi rộng hơn.</figcaption></figure>
 
-<h2 id="phan-3-cai-gi-lam-cac-duong-nay-xe-dich">Phần 3. Cái gì làm các đường này xê dịch <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-toc-do-doi-duong-di-khong-doi-goc">Bước 11. Tốc độ dời đường đi, không đổi góc</h3>
+<h2 id="part-3">Phần 3. Cái gì làm các đường này xê dịch <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Tốc độ dời đường đi, không đổi góc</h3>
 <ul>
 <li>Stun: tốc độ không đổi gì cả (Bước 3).</li>
 <li>Rolling hoặc draw: nhanh hơn → cue ball ở trên tangent line lâu hơn rồi mới cong.</li>
@@ -114,9 +114,9 @@
 <li>→ Trượt peace sign dọc tangent line: chậm, không dời; vừa, khoảng ½ <strong>diamond</strong> (nút trên băng); nhanh, khoảng 1 diamond.</li>
 <li>Các mức đó tùy bàn và tùy tốc độ cụ thể → tập để quen.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-speed-shift.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-speed-shift.svg" alt="Nhanh hơn thì cue ball đi trên tangent line lâu hơn: đường đi dời song song, góc giữ nguyên (chậm: không dời, vừa: khoảng 1/2 diamond, nhanh: khoảng 1)." loading="lazy"></a><figcaption>Hình: Nhanh hơn thì cue ball đi trên tangent line lâu hơn: đường đi dời song song, góc giữ nguyên (chậm: không dời, vừa: khoảng 1/2 diamond, nhanh: khoảng 1).</figcaption></figure>
+<figure id="fig-19-speed-shift"><a class="zoom" href="../img/vi/19-speed-shift.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-speed-shift.svg" alt="Nhanh hơn thì cue ball đi trên tangent line lâu hơn: đường đi dời song song, góc giữ nguyên (chậm: không dời, vừa: khoảng 1/2 diamond, nhanh: khoảng 1)." width="525" height="507" loading="lazy"></a><figcaption>Hình: Nhanh hơn thì cue ball đi trên tangent line lâu hơn: đường đi dời song song, góc giữ nguyên (chậm: không dời, vừa: khoảng 1/2 diamond, nhanh: khoảng 1).</figcaption></figure>
 
-<h3 id="buoc-12-cham-day-hon-hoac-mong-hon-mot-chut">Bước 12. Chạm dày hơn hoặc mỏng hơn một chút</h3>
+<h3 id="step-12">Bước 12. Chạm dày hơn hoặc mỏng hơn một chút</h3>
 <ul>
 <li><strong>Cheating the pocket</strong> = cố ý đưa object ball vào lệch một bên pocket → cut angle c khác đi một chút.</li>
 <li>Stun: tangent line xoay đúng bằng chừng đó (90° − c).</li>
@@ -124,9 +124,9 @@
 <li>Draw: mức đổi bị nhân ba (3 × c) → ngắm lệch một chút là cue ball đi lệch xa.</li>
 <li>→ Với <strong>carom</strong> (cue ball bật qua một bi rồi tới một bi khác), ông ưu tiên cú rolling khi có thể.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-fuller-thinner.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-fuller-thinner.svg" alt="Cùng cú half-ball hit nhưng chạm dày hơn 5° (cut 25° thay vì 30°): đường stun lệch đúng 5°, đường rolling lệch chưa tới 1°, đường good-action draw lệch 15°." loading="lazy"></a><figcaption>Hình: Cùng cú half-ball hit nhưng chạm dày hơn 5° (cut 25° thay vì 30°): đường stun lệch đúng 5°, đường rolling lệch chưa tới 1°, đường good-action draw lệch 15°.</figcaption></figure>
+<figure id="fig-19-fuller-thinner"><a class="zoom" href="../img/vi/19-fuller-thinner.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-fuller-thinner.svg" alt="Cùng cú half-ball hit nhưng chạm dày hơn 5° (cut 25° thay vì 30°): đường stun lệch đúng 5°, đường rolling lệch chưa tới 1°, đường good-action draw lệch 15°." width="530" height="523" loading="lazy"></a><figcaption>Hình: Cùng cú half-ball hit nhưng chạm dày hơn 5° (cut 25° thay vì 30°): đường stun lệch đúng 5°, đường rolling lệch chưa tới 1°, đường good-action draw lệch 15°.</figcaption></figure>
 
-<h3 id="buoc-13-giua-cac-huong-moc-tweener">Bước 13. Giữa các hướng mốc: tweener</h3>
+<h3 id="step-13">Bước 13. Giữa các hướng mốc: tweener</h3>
 <ul>
 <li><strong>Tweener</strong> = ít topspin hơn rolling, hoặc ít backspin hơn good-action draw → cue ball đi giữa hai hướng mốc gần nhất.</li>
 <li>Khoảng một nửa topspin của rolling → đi giữa tangent line và natural angle.</li>
@@ -134,9 +134,9 @@
 <li>→ Ông nhắm tip thấp xuống khoảng 40% quãng từ độ cao stun tới độ cao good-action.</li>
 <li>Không có công thức: ông nói cách duy nhất để có cảm giác là tập thật nhiều.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-tweener.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-tweener.svg" alt="Tweener draw: đường đi nằm khoảng 40% từ đường stun tới đường good-action, và tip hạ khoảng 40% từ độ cao stun xuống độ cao good-action." loading="lazy"></a><figcaption>Hình: Tweener draw: đường đi nằm khoảng 40% từ đường stun tới đường good-action, và tip hạ khoảng 40% từ độ cao stun xuống độ cao good-action.</figcaption></figure>
+<figure id="fig-19-tweener"><a class="zoom" href="../img/vi/19-tweener.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-tweener.svg" alt="Tweener draw: đường đi nằm khoảng 40% từ đường stun tới đường good-action, và tip hạ khoảng 40% từ độ cao stun xuống độ cao good-action." width="204000" height="99639" loading="lazy"></a><figcaption>Hình: Tweener draw: đường đi nằm khoảng 40% từ đường stun tới đường good-action, và tip hạ khoảng 40% từ độ cao stun xuống độ cao good-action.</figcaption></figure>
 
-<h3 id="buoc-14-ngoai-khoang-1-4-toi-3-4">Bước 14. Ngoài khoảng 1/4 tới 3/4</h3>
+<h3 id="step-14">Bước 14. Ngoài khoảng 1/4 tới 3/4</h3>
 <ul>
 <li>Rolling, dày hơn 3/4-ball → cue ball lệch khoảng 3 × cut angle (gần 2.5 × hơn).</li>
 <li>Rolling, mỏng hơn 1/4-ball → lệch khoảng 70% góc từ aiming line tới tangent line.</li>
@@ -144,16 +144,16 @@
 <li>Trên thang của ta, luật chạm mỏng là khoảng 0.7 × (90° − c).</li>
 <li>Tốc độ vẫn dời các đường này dọc tangent line (Bước 11).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/19-outside-range.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-outside-range.svg" alt="Cue ball rolling ngoài khoảng 1/4- tới 3/4-ball: cắt 6° thì rẽ khoảng 14° (khoảng 2.5 × c); cắt 60° thì khoảng 21°, bằng 0.7 của 30° tới tangent line." loading="lazy"></a><figcaption>Hình: Cue ball rolling ngoài khoảng 1/4- tới 3/4-ball: cắt 6° thì rẽ khoảng 14° (khoảng 2.5 × c); cắt 60° thì khoảng 21°, bằng 0.7 của 30° tới tangent line.</figcaption></figure>
+<figure id="fig-19-outside-range"><a class="zoom" href="../img/vi/19-outside-range.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/19-outside-range.svg" alt="Cue ball rolling ngoài khoảng 1/4- tới 3/4-ball: cắt 6° thì rẽ khoảng 14° (khoảng 2.5 × c); cắt 60° thì khoảng 21°, bằng 0.7 của 30° tới tangent line." width="204000" height="86652" loading="lazy"></a><figcaption>Hình: Cue ball rolling ngoài khoảng 1/4- tới 3/4-ball: cắt 6° thì rẽ khoảng 14° (khoảng 2.5 × c); cắt 60° thì khoảng 21°, bằng 0.7 của 30° tới tangent line.</figcaption></figure>
 
-<h3 id="buoc-15-stun-hay-roll-len-ke-hoach-bang-cai-nao">Bước 15. Stun hay roll: lên kế hoạch bằng cái nào</h3>
+<h3 id="step-15">Bước 15. Stun hay roll: lên kế hoạch bằng cái nào</h3>
 <ul>
 <li>Stun: hướng đi không phụ thuộc tốc độ. Nhưng phải ngắm thật chính xác: rất ít chỗ cho sai số.</li>
 <li>Roll: hướng đi tha lỗi ngắm, và rolling dễ bảo đảm: đánh chậm, đường dài, hoặc tip cao.</li>
 <li>Cái giá của roll: đường đi dời theo tốc độ (Bước 11). Ít khi đánh chậm, nhiều khi đánh nhanh.</li>
 <li>Với cùng một điểm chạm, sidespin (xoáy ngang) không làm tangent line xê dịch. Công dụng chính của nó: đổi hướng bật khỏi <strong>rail</strong> (băng) → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Cú rất chậm.</strong> Khi đánh rất chậm, cue ball đang rolling lệch nhiều hơn natural angle một chút: ma sát giữa hai bi lớn hơn nên lấy đi nhiều topspin hơn. → <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">video</a></li>
 <li><strong>Thu hẹp natural angle.</strong> Chạm dày hơn một chút cộng với sidespin phía trong làm góc follow nhỏ đi một ít. → <a href="https://drdavepoolinfo.com/faq/sidespin/inside/" target="_blank" rel="noopener">inside spin</a>, <a href="https://drdavepoolinfo.com/faq/30-90-rules/sidespin/" target="_blank" rel="noopener">sidespin effects</a></li>
@@ -168,14 +168,14 @@
 <li><strong>Thêm về half-ball hit.</strong> Ví dụ: chạm mỏng hơn half-ball một li thì hai bi rời nhau với góc bằng nhau và tốc độ bằng nhau. → <a href="https://drdavepoolinfo.com/faq/30-90-rules/half-ball-gems/" target="_blank" rel="noopener">half-ball hit gems</a>, <a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">video</a></li>
 <li><strong>Chứng minh và đồ thị.</strong> → <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-1.pdf" target="_blank" rel="noopener">90° rule proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-3.pdf" target="_blank" rel="noopener">30° rule proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-13.pdf" target="_blank" rel="noopener">carom angle approximations</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Ba đường, một cú.</strong> Đặt một half-ball hit và đánh dấu vị trí các bi. Đoán hướng stun, rolling và good-action draw rồi đánh dấu từng hướng trên băng. Sau đó đánh cả ba. (<a href="https://youtu.be/cnHxYvYZ2S0" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cố ý scratch.</strong> Object ball ở foot spot, cue ball đặt đâu tùy bạn. Dùng peace sign tìm chỗ mà từ đó một half-ball hit với cue ball đang rolling sẽ scratch vào lỗ góc. Mục tiêu: 10 lần liên tiếp. (<a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Wagon wheel, cue ball cố định.</strong> Từ một chỗ, đưa object ball vào lỗ giữa bằng half-ball hit và đưa cue ball tới từng bi đích đặt dọc các băng. Hình dung ba đường mốc trước. (<a href="https://drdavepoolinfo.com/resource_files/Wagon_Wheel_fixed_CB.pdf" target="_blank" rel="noopener">bài tập</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Chỉnh bàn tay.</strong> In mẫu góc ra và tập ba độ xòe 30°, 34° và 27°. (<a href="https://drdavepoolinfo.com/resource_files/30-degree-rule_angle_templates.pdf" target="_blank" rel="noopener">mẫu góc</a>, <a href="https://youtu.be/NQcnKwOk0fg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Half-ball hit. Đo từ aiming line, cue ball đi về đâu khi nó đang rolling, khi stun, và khi good-action draw?</li>
 <li>Ở tốc độ chậm, peace sign của bạn cho thấy cue ball đang rolling sẽ vừa né được một bi. Bạn quyết định đánh cú đó thật mạnh. Dự đoán còn đúng không?</li>
@@ -188,7 +188,7 @@
 <li>Stun: 2°. Rolling: gần như không. Draw: 6° (Bước 12).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/30-90-rules/30-degree-rule/" target="_blank" rel="noopener">30° rule</a>, <a href="https://drdavepoolinfo.com/faq/30-90-rules/when-applies/" target="_blank" rel="noopener">when the 30° rule applies</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/where-cb-goes/" target="_blank" rel="noopener">where the cue ball goes</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">Cue ball control: everything you need to know</a>, <a href="https://youtu.be/JgKD-nqKTlQ" target="_blank" rel="noopener">The 30° rule peace sign</a>, <a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">The half-ball hit is important</a>, <a href="https://youtu.be/cnHxYvYZ2S0" target="_blank" rel="noopener">reference lines</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/30-90-rules/peace-sign/" target="_blank" rel="noopener">peace-sign technique</a>, <a href="https://drdavepoolinfo.com/bd_articles/2017/april17.pdf" target="_blank" rel="noopener">Peace Sign Subtleties</a>, <a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">12 ways to aim with a pool cue</a>, <a href="https://youtu.be/NQcnKwOk0fg" target="_blank" rel="noopener">chỉnh bàn tay</a>, <a href="https://drdavepoolinfo.com/faq/30-90-rules/poetry/" target="_blank" rel="noopener">poetry</a>, <a href="https://youtu.be/8qBfAhIIS7I" target="_blank" rel="noopener">tránh scratch</a></li>

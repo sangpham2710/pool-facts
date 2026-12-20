@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>31. Fouls · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,20 +15,20 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="03-rules.html">03. Pool rules</a> · <a href="15-stun.html">15. Stun</a> · <a href="17-draw.html">17. Draw shot</a> · <a href="29-safety.html">29. Safety play</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Foul</strong> (lỗi) làm hết lượt của bạn và cho đối thủ <strong>ball in hand</strong> (đặt cue ball tùy ý). Gặp người giỏi, thường là mất ván (<a href="03-rules.html">03. Pool rules</a>, Bước 4).</li>
 <li>Sheet 03 liệt kê các foul. Sheet này nói về những foul nằm trong cú ra cơ, quá nhanh để thấy: double hit, push, miscue, scoop, split hit.</li>
 <li>Một công cụ phân xử gần như tất cả: nhìn các bi chuyển động thế nào sau cú chạm.</li>
 </ul>
-<h2 id="phan-1-double-hit">Phần 1. Double hit <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-mot-cu-ra-co-hop-le">Bước 1. Một cú ra cơ hợp lệ</h3>
+<h2 id="part-1">Phần 1. Double hit <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Một cú ra cơ hợp lệ</h3>
 <ul>
 <li><strong>Legal stroke</strong> (cú ra cơ hợp lệ) = <strong>tip</strong> (đầu cơ) chạm <strong>cue ball</strong> (bi cái) đúng một lần, bằng động tác đẩy cơ tới trước.</li>
 <li>Tip chỉ được chạm cue ball, không chạm gì khác. Tip chạm bi khác lúc đưa cơ đi tiếp → foul.</li>
 <li>Các foul do cú ra cơ: double hit, push shot, scoop, miscue cố ý. Mỗi loại phá luật &quot;một cú chạm tới trước&quot;.</li>
 </ul>
-<h3 id="buoc-2-double-hit-la-gi">Bước 2. Double hit là gì</h3>
+<h3 id="step-2">Bước 2. Double hit là gì</h3>
 <ul>
 <li><strong>Double hit</strong> = tip chạm cue ball nhiều hơn một lần trong một cú.</li>
 <li>Ông gọi đây là foul thường gặp nhất và cũng bị hiểu sai nhiều nhất.</li>
@@ -36,27 +36,27 @@
 <li>Luật: tip vẫn còn trên cue ball khi cue ball chạm object ball nằm sát đó → foul.</li>
 <li>Thường quá nhanh để thấy hay nghe → xét bằng chuyển động của cue ball (Bước 3 và 4).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-double-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-double-hit.svg" alt="Double hit: tip vẫn còn trên cue ball khi nó chạm bi 1, nên tip đẩy nó lần thứ hai." loading="lazy"></a><figcaption>Hình: Double hit: tip vẫn còn trên cue ball khi nó chạm bi 1, nên tip đẩy nó lần thứ hai.</figcaption></figure>
+<figure id="fig-31-double-hit"><a class="zoom" href="../img/vi/31-double-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-double-hit.svg" alt="Double hit: tip vẫn còn trên cue ball khi nó chạm bi 1, nên tip đẩy nó lần thứ hai." width="100000" height="112603" loading="lazy"></a><figcaption>Hình: Double hit: tip vẫn còn trên cue ball khi nó chạm bi 1, nên tip đẩy nó lần thứ hai.</figcaption></figure>
 
-<h3 id="buoc-3-phep-thu-cu-thang">Bước 3. Phép thử cú thẳng</h3>
+<h3 id="step-3">Bước 3. Phép thử cú thẳng</h3>
 <ul>
 <li>Đánh giữa tâm, hợp lệ → cue ball gần như đứng lại (<a href="15-stun.html">15. Stun</a>, Bước 4).</li>
 <li>Trên tâm, hợp lệ → cue ball khựng một chút, rồi mới đi tới.</li>
 <li>Dưới tâm, cơ khá ngang, hợp lệ → cue ball không đi tới chút nào.</li>
 <li>→ Cue ball đi tới ngay, có tốc độ, không khựng → double hit.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-straight-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-straight-test.svg" alt="Phép thử cú thẳng: cú hợp lệ thì cue ball khựng lại rồi mới follow; double hit thì cue ball lao tới ngay." loading="lazy"></a><figcaption>Hình: Phép thử cú thẳng: cú hợp lệ thì cue ball khựng lại rồi mới follow; double hit thì cue ball lao tới ngay.</figcaption></figure>
+<figure id="fig-31-straight-test"><a class="zoom" href="../img/vi/31-straight-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-straight-test.svg" alt="Phép thử cú thẳng: cú hợp lệ thì cue ball khựng lại rồi mới follow; double hit thì cue ball lao tới ngay." width="203000" height="93105" loading="lazy"></a><figcaption>Hình: Phép thử cú thẳng: cú hợp lệ thì cue ball khựng lại rồi mới follow; double hit thì cue ball lao tới ngay.</figcaption></figure>
 
-<h3 id="buoc-4-phep-thu-cu-cat-tangent-line">Bước 4. Phép thử cú cắt: tangent line</h3>
+<h3 id="step-4">Bước 4. Phép thử cú cắt: tangent line</h3>
 <ul>
 <li>Một cú chạm hợp lệ → cue ball luôn bắt đầu theo <strong>tangent line</strong> (vuông góc với hướng đi của object ball; <a href="15-stun.html">15. Stun</a>, Bước 5 và 8).</li>
 <li>Stun thì đi luôn theo đường đó. Draw cong lùi khỏi nó, follow cong tới trước nó, từ từ, sau một chút trễ.</li>
 <li>Double hit → cue ball đi tới trước tangent line gần như ngay lập tức, và xa hơn bình thường.</li>
 <li>→ Để xét: hình dung tangent line trước cú đánh, rồi nhìn cue ball bắt đầu đi đâu.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-tangent-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-tangent-test.svg" alt="Hợp lệ: cue ball bắt đầu theo tangent line. Double hit: đi tới trước tangent line ngay lập tức." loading="lazy"></a><figcaption>Hình: Hợp lệ: cue ball bắt đầu theo tangent line. Double hit: đi tới trước tangent line ngay lập tức.</figcaption></figure>
+<figure id="fig-31-tangent-test"><a class="zoom" href="../img/vi/31-tangent-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-tangent-test.svg" alt="Hợp lệ: cue ball bắt đầu theo tangent line. Double hit: đi tới trước tangent line ngay lập tức." width="100000" height="92169" loading="lazy"></a><figcaption>Hình: Hợp lệ: cue ball bắt đầu theo tangent line. Double hit: đi tới trước tangent line ngay lập tức.</figcaption></figure>
 
-<h3 id="buoc-5-nhung-thu-khong-chung-minh-duoc-gi">Bước 5. Những thứ không chứng minh được gì</h3>
+<h3 id="step-5">Bước 5. Những thứ không chứng minh được gì</h3>
 <ul>
 <li>Âm thanh: &quot;a very poor indicator&quot; (dấu hiệu rất kém). Tip, khâu cơ, ngọn cơ và tiếng ồn trong phòng đều làm âm thanh đổi khác.</li>
 <li>&quot;Tôi nâng đuôi cơ và bi lùi lại, vậy là hợp lệ&quot;: nâng cơ không bảo đảm gì cả.</li>
@@ -64,7 +64,7 @@
 <li>Chuyển động của bi không cho bằng chứng rõ → không foul. Có nghi ngờ thì lợi về người đánh.</li>
 <li>Ví dụ: cú follow nâng cơ để qua một bi gần như luôn có nhiều lần chạm, nhưng không phải foul.</li>
 </ul>
-<h3 id="buoc-6-cue-ball-frozen-ngoai-le">Bước 6. Cue ball frozen: ngoại lệ</h3>
+<h3 id="step-6">Bước 6. Cue ball frozen: ngoại lệ</h3>
 <ul>
 <li><strong>Frozen</strong> (nằm sát) = chạm nhau, không có khe hở nào. Cue ball frozen vào object ball → bạn được đánh thẳng vào nó.</li>
 <li>Đó là một cú chạm sạch, không double hit, không push: cue ball rời tip ngay. Chỉ là cảm giác &quot;giống&quot; push.</li>
@@ -72,34 +72,34 @@
 <li>Cue ball chỉ được tính là đang chạm nếu trọng tài hoặc đối thủ đã xác nhận trước cú đánh. Hỏi trước.</li>
 <li>Đánh ra xa khỏi bi frozen không tính là đã chạm bi đó. Các cú từ thế frozen → <a href="27-frozen.html">27. Frozen balls</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-frozen-forward.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-frozen-forward.svg" alt="Cue ball frozen: đi tới trước tangent line, cắt càng nhiều thì càng ít." loading="lazy"></a><figcaption>Hình: Cue ball frozen: đi tới trước tangent line, cắt càng nhiều thì càng ít.</figcaption></figure>
+<figure id="fig-31-frozen-forward"><a class="zoom" href="../img/vi/31-frozen-forward.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-frozen-forward.svg" alt="Cue ball frozen: đi tới trước tangent line, cắt càng nhiều thì càng ít." width="203000" height="104658" loading="lazy"></a><figcaption>Hình: Cue ball frozen: đi tới trước tangent line, cắt càng nhiều thì càng ít.</figcaption></figure>
 
-<h2 id="phan-2-tranh-double-hit">Phần 2. Tránh double hit <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-khe-ho-nho-doi-goc-hoac-rut-ngan-cu-ra-co">Bước 7. Khe hở nhỏ: đổi góc hoặc rút ngắn cú ra cơ</h3>
+<h2 id="part-2">Phần 2. Tránh double hit <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Khe hở nhỏ: đổi góc hoặc rút ngắn cú ra cơ</h3>
 <ul>
 <li>Khe hở rất nhỏ → cách chắc chắn duy nhất: đánh cue ball theo một góc. Hợp lệ nếu nó bắt đầu theo tangent line.</li>
 <li>Bridge ngắn và stroke (cú ra cơ) ngắn.</li>
 <li>Khe hở nhỏ, cú ngắn → chỉ cần siết tay cầm: cơ chỉ nhích tới một chút. Hoặc giữ cơ trong một closed bridge (ngón trỏ vòng qua cơ) thật chặt.</li>
 <li>Khi có sidespin, <strong>inside spin</strong> (xoáy về phía trong) dễ hơn outside spin nhiều: tip và cue ball rời đi theo hai hướng ngược nhau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-angled-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-angled-hit.svg" alt="Khe hở rất nhỏ, đánh theo một góc: cue ball đi theo tangent line, còn tip vẫn đi thẳng vào chỗ cue ball vừa rời." loading="lazy"></a><figcaption>Hình: Khe hở rất nhỏ, đánh theo một góc: cue ball đi theo tangent line, còn tip vẫn đi thẳng vào chỗ cue ball vừa rời.</figcaption></figure>
+<figure id="fig-31-angled-hit"><a class="zoom" href="../img/vi/31-angled-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-angled-hit.svg" alt="Khe hở rất nhỏ, đánh theo một góc: cue ball đi theo tangent line, còn tip vẫn đi thẳng vào chỗ cue ball vừa rời." width="660" height="301" loading="lazy"></a><figcaption>Hình: Khe hở rất nhỏ, đánh theo một góc: cue ball đi theo tangent line, còn tip vẫn đi thẳng vào chỗ cue ball vừa rời.</figcaption></figure>
 
-<h3 id="buoc-8-chu-dong-chan-co-lai">Bước 8. Chủ động chặn cơ lại</h3>
+<h3 id="step-8">Bước 8. Chủ động chặn cơ lại</h3>
 <ul>
 <li>Tay chặn vào băng: đặt tip sát cue ball, trượt tay cầm tới cho chạm <strong>rail</strong> (băng), rồi mới ra cơ.</li>
 <li>Khó với tới: đặt cơ nằm trên bàn, một tay vẫn giữ cơ, cầm cơ sát một tay đỡ đặt chắc → tay đỡ chặn cơ lại.</li>
 <li>Khe hở lớn hơn → nâng đuôi cơ. Khe hở nhỏ → phải gần như dựng đứng. Cả hai đều không bảo đảm cú chạm hợp lệ.</li>
 <li>Một cây cơ jump nhẹ, cầm lỏng bằng đầu ngón tay, stroke ngắn → dễ tránh double hit.</li>
 </ul>
-<h2 id="phan-3-push-miscue-va-scoop">Phần 3. Push, miscue và scoop <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-9-push-shot">Bước 9. Push shot</h3>
+<h2 id="part-3">Phần 3. Push, miscue và scoop <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-9">Bước 9. Push shot</h3>
 <ul>
 <li><strong>Push shot</strong> = tip ở trên cue ball lâu hơn mức một cú ra cơ bình thường. Là foul.</li>
 <li>Ví dụ: đặt tip sát cue ball rồi từ từ đẩy nó vượt qua hoặc xuyên qua một bi.</li>
 <li>Làm cố ý để có cú không thể làm bằng cú ra cơ hợp lệ → <strong>unsportsmanlike conduct</strong> (hành vi phi thể thao; Bước 11).</li>
 <li>Không phải push: một cú ra cơ bình thường vào cue ball frozen (Bước 6).</li>
 </ul>
-<h3 id="buoc-10-miscue">Bước 10. Miscue</h3>
+<h3 id="step-10">Bước 10. Miscue</h3>
 <ul>
 <li><strong>Miscue</strong> (tip trượt khỏi bi) = tip trượt khỏi cue ball. Nguyên nhân thường gặp: đánh quá xa tâm, hoặc bôi lơ không tốt.</li>
 <li>Quay chậm cho thấy miscue gần như luôn có thêm lần chạm của tip, khâu cơ hoặc ngọn cơ.</li>
@@ -107,7 +107,7 @@
 <li>Ví dụ ông sẽ gọi foul: ngọn cơ rõ ràng chạm cue ball lần nữa; miscue khi follow làm cue ball bị kẹt dưới cơ.</li>
 <li>Lý do của ông cho luật này: miscue là một lỗi tự nó đã &quot;usually penalty enough&quot; (thường đủ bị phạt rồi).</li>
 </ul>
-<h3 id="buoc-11-co-y-pham-loi-bang-cu-ra-co">Bước 11. Cố ý phạm lỗi bằng cú ra cơ</h3>
+<h3 id="step-11">Bước 11. Cố ý phạm lỗi bằng cú ra cơ</h3>
 <ul>
 <li>Cố ý miscue, push hay double hit thì nặng hơn foul thường: unsportsmanlike conduct.</li>
 <li>Có trọng tài: phạt nặng hơn, ví dụ xử thua ván &quot;or worse&quot; (hoặc hơn nữa).</li>
@@ -115,7 +115,7 @@
 <li><strong>Cue lift</strong>: đặt tip dưới mép trước của cue ball, rồi nhấc thẳng lên. Không đẩy cơ tới trước → không hợp lệ.</li>
 <li>→ Dùng bất kỳ cú ra cơ phạm luật nào để làm một cú không thể làm bằng cách khác đều là unsportsmanlike.</li>
 </ul>
-<h3 id="buoc-12-scoop-shot">Bước 12. Scoop shot</h3>
+<h3 id="step-12">Bước 12. Scoop shot</h3>
 <ul>
 <li><strong>Scoop shot</strong> = tip chạm <strong>cloth</strong> (nỉ) và cue ball cùng lúc, và cue ball bị hất lên.</li>
 <li>Jump hợp lệ: đánh xuống cue ball để nó nảy lên từ mặt đá → <a href="35-jump.html">35. Jump shot</a>.</li>
@@ -123,17 +123,17 @@
 <li>Miscue vô tình làm cue ball bay lên, kể cả qua một bi → tính như một cú jump hợp lệ (<a href="03-rules.html">03. Pool rules</a>, Bước 18).</li>
 <li>Các luật khác vẫn áp dụng. Trong ví dụ của ông, cú scoop vô tình không sao, nhưng chạm sai bi trước → foul.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-scoop.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-scoop.svg" alt="Jump hợp lệ: tip chỉ chạm bi, bi nảy khỏi mặt slate. Scoop: tip chạm cloth và bi cùng lúc." loading="lazy"></a><figcaption>Hình: Jump hợp lệ: tip chỉ chạm bi, bi nảy khỏi mặt slate. Scoop: tip chạm cloth và bi cùng lúc.</figcaption></figure>
+<figure id="fig-31-scoop"><a class="zoom" href="../img/vi/31-scoop.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-scoop.svg" alt="Jump hợp lệ: tip chỉ chạm bi, bi nảy khỏi mặt slate. Scoop: tip chạm cloth và bi cùng lúc." width="203000" height="71055" loading="lazy"></a><figcaption>Hình: Jump hợp lệ: tip chỉ chạm bi, bi nảy khỏi mặt slate. Scoop: tip chạm cloth và bi cùng lúc.</figcaption></figure>
 
-<h2 id="phan-4-bi-nao-bi-cham-truoc">Phần 4. Bi nào bị chạm trước? <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-13-split-hit">Bước 13. Split hit</h3>
+<h2 id="part-4">Phần 4. Bi nào bị chạm trước? <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-13">Bước 13. Split hit</h3>
 <ul>
 <li><strong>Split hit</strong> = cue ball chạm hai bi gần như cùng một lúc (<a href="03-rules.html">03. Pool rules</a>, Bước 16).</li>
 <li>Đúng cùng một lúc thì thực tế gần như không thể. Ông cố làm vậy và cần 68 lần mới kéo được cue ball lùi thẳng.</li>
 <li>Không xác định được → cú đánh tính là hợp lệ.</li>
 <li>Pro và trọng tài giải pro vẫn xử sai. Bốn ví dụ pro của ông đều bị xử sai.</li>
 </ul>
-<h3 id="buoc-14-doc-tu-cue-ball">Bước 14. Đọc từ cue ball</h3>
+<h3 id="step-14">Bước 14. Đọc từ cue ball</h3>
 <ul>
 <li>Khi hai bi tách nhau, chúng bắt đầu đi lệch nhau 90° (<a href="15-stun.html">15. Stun</a>, Bước 6).</li>
 <li>Cue ball chạm bi A trước → đi theo tangent line của A → rồi chạm bi B và đi theo tangent line của B.</li>
@@ -141,24 +141,24 @@
 <li>→ Cue ball đi về phía nào cho biết bi nào bị chạm trước. Topspin hay backspin đổi xa gần, không đổi phía.</li>
 <li>Kể cả một khung hình mà hai bi đều đã chuyển động cũng không chứng minh gì: máy quay quá chậm. Hướng đi mới là bằng chứng.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/31-split-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-split-hit.svg" alt="Cue ball đi về phía nào cho biết bi nào bị chạm trước." loading="lazy"></a><figcaption>Hình: Cue ball đi về phía nào cho biết bi nào bị chạm trước.</figcaption></figure>
+<figure id="fig-31-split-hit"><a class="zoom" href="../img/vi/31-split-hit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/31-split-hit.svg" alt="Cue ball đi về phía nào cho biết bi nào bị chạm trước." width="203000" height="104123" loading="lazy"></a><figcaption>Hình: Cue ball đi về phía nào cho biết bi nào bị chạm trước.</figcaption></figure>
 
-<h3 id="buoc-15-khi-cue-ball-khong-noi-duoc-gi">Bước 15. Khi cue ball không nói được gì</h3>
+<h3 id="step-15">Bước 15. Khi cue ball không nói được gì</h3>
 <ul>
 <li>Chạm rất mỏng vào bi đầu → nhìn object ball đó.</li>
 <li>Nó đi tới trước → nó bị chạm trước. Nó đi lùi (bị back cut) → nó bị chạm sau.</li>
 <li>Trường hợp hiếm: ba bi tạo một góc vuông lúc chạm → chuyển động của cue ball không nói được gì. Xem trực tiếp thì không xử được.</li>
 <li>→ Không bi nào cho biết → lợi về người đánh.</li>
 </ul>
-<h2 id="phan-5-foul-co-y-nhu-mot-chien-thuat">Phần 5. Foul cố ý như một chiến thuật <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-16-co-y-foul-mot-cach-hop-le">Bước 16. Cố ý foul một cách hợp lệ</h3>
+<h2 id="part-5">Phần 5. Foul cố ý như một chiến thuật <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-16">Bước 16. Cố ý foul một cách hợp lệ</h3>
 <ul>
 <li><strong>Intentional foul</strong> (foul cố ý) = bạn cố ý chạm sai bi trước để được lợi, biết rằng đối thủ sẽ có ball in hand.</li>
 <li>Điều này được phép. &quot;Some people might think of this as dirty pool, but it is simply smart winning strategy&quot; (không phải chơi bẩn, mà là chiến thuật khôn).</li>
 <li>Trong các ví dụ của ông, đây thường là cú nên đánh khi không có cách hợp lý nào để chạm hợp lệ.</li>
 <li>Không được: cố ý ra cơ phạm luật (Bước 11). Foul phải là chạm sai bi bằng một cú ra cơ hợp lệ.</li>
 </ul>
-<h3 id="buoc-17-foul-co-y-lam-duoc-gi-8-ball">Bước 17. Foul cố ý làm được gì (8-ball)</h3>
+<h3 id="step-17">Bước 17. Foul cố ý làm được gì (8-ball)</h3>
 <ul>
 <li>Trói bi của đối thủ: đẩy nó vào một bi của bạn để tạo <strong>cluster</strong> (cụm bi nằm sát nhau).</li>
 <li>Đưa vào lỗ một bi của đối thủ đang treo miệng lỗ → bạn giành quyền kiểm soát lỗ đó.</li>
@@ -166,7 +166,7 @@
 <li>Cuối ván, bị snooker khỏi bi 8 sau bi của đối thủ → foul để giữ bi đó bị trói với bi 8.</li>
 <li>Cách đối thủ đáp lại: để cue ball nằm dưới blocker, có khoảng cách, để bạn không trói chúng lại được nữa.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Thêm cách tránh double hit.</strong> Cú fouetté (whip) với xoáy cực mạnh, cẳng tay gần nằm ngang, cơ rất nhẹ, dùng khớp ngón tay, dùng điểm dừng tự nhiên của cú đẩy cơ. → <a href="https://youtu.be/9RA9DZur99g" target="_blank" rel="noopener">video 10 cách</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/whip/" target="_blank" rel="noopener">whip shot</a></li>
 <li><strong>Draw nâng cơ với khe hở nhỏ.</strong> Loại double hit khó xử nhất; có ví dụ từ các trận pro. → <a href="https://youtu.be/5IyX1wMZfF4" target="_blank" rel="noopener">phát hiện double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a></li>
@@ -179,13 +179,13 @@
 <li><strong>Xử sai trong các trận pro.</strong> Danh sách dài các ví dụ, có phân tích. → <a href="https://drdavepoolinfo.com/faq/foul/examples/" target="_blank" rel="noopener">example calls</a></li>
 <li><strong>Khác biệt ở các giải phong trào.</strong> Các league vẫn chỉ phạt cue ball fouls, và vài luật khác đi. → <a href="03-rules.html">03. Pool rules</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Double hit hay không.</strong> Khe hở nhỏ, cú thẳng. Đánh giữa tâm, trên tâm, dưới tâm. Nhìn cue ball: đứng lại, khựng, hay không đi tới? Rồi thử một cú ngang, nhanh, và xem cue ball vọt tới. (<a href="https://youtu.be/5IyX1wMZfF4" target="_blank" rel="noopener">phát hiện double hit</a>)</li>
 <li><strong>Thử split hit.</strong> Hai bi nằm sát nhau cạnh nhau. Nhắm đúng giữa hai bi với draw và cố kéo cue ball lùi thẳng. Đếm số lần thử; ghi lại nó hay đi về phía nào hơn. (<a href="https://youtu.be/q5wN8mSGNeo" target="_blank" rel="noopener">video split hits</a>)</li>
 <li><strong>Rules quiz.</strong> 100 cú quay sẵn: foul hay không? (<a href="https://drdavepoolinfo.com/faq/rules/quiz/" target="_blank" rel="noopener">rules quiz</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Khe hở nhỏ, cú thẳng, đánh giữa tâm. Cue ball lăn tới ngay sau khi object ball đi. Có foul không? Một cú hợp lệ sẽ ra sao?</li>
 <li>Cue ball của bạn frozen vào object ball và bạn đánh thẳng qua. Đối thủ la &quot;push!&quot;. Ai đúng?</li>
@@ -198,7 +198,7 @@
 <li>Hình dung tangent line của từng bi. Thứ tự nào đưa cue ball sang phải thì đó là điều đã xảy ra. Nếu vẫn không rõ, cú đánh hợp lệ (Bước 13 và 14).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">Fouls in pool: everything you need to know</a>, <a href="https://youtu.be/5IyX1wMZfF4" target="_blank" rel="noopener">Pool Made Simple: detect a double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/" target="_blank" rel="noopener">fouls</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/sound/" target="_blank" rel="noopener">sound</a>, <a href="https://drdavepoolinfo.com/faq/foul/frozen/" target="_blank" rel="noopener">frozen-ball fouls</a>, <a href="https://youtu.be/gOCCvFcUhco" target="_blank" rel="noopener">Frozen cue ball shots</a></li>
 <li>Phần 2: <a href="https://youtu.be/9RA9DZur99g" target="_blank" rel="noopener">10 ways to avoid a double hit</a>, <a href="https://youtu.be/xo52NlpB4FQ" target="_blank" rel="noopener">Fouls in pool</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a></li>

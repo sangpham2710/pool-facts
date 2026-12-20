@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>16. Follow shot · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,41 +15,41 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="10-stroke.html">10. Stroke</a> · <a href="15-stun.html">15. Stun</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Follow shot</strong> đưa <strong>cue ball</strong> (bi cái) đi tiếp về phía trước sau khi chạm <strong>object ball</strong> (bi mục tiêu).</li>
 <li>Nó chỉ cần một điều: cue ball phải đang rolling lúc tới nơi.</li>
 <li>Follow dễ kiểm soát hơn draw nhiều, cả về quãng đường lẫn hướng đi: &quot;Draw for show, follow for dough.&quot;</li>
 </ul>
-<h2 id="phan-1-follow-hoat-dong-the-nao">Phần 1. Follow hoạt động thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-bi-nao-roi-cung-thanh-rolling">Bước 1. Bi nào rồi cũng thành rolling</h3>
+<h2 id="part-1">Phần 1. Follow hoạt động thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Bi nào rồi cũng thành rolling</h3>
 <ul>
 <li><strong>Rolling</strong> (lăn tự nhiên) = đi tới với đúng lượng <strong>topspin</strong> (xoáy tới) để bi không trượt trên <strong>cloth</strong> (nỉ) (<a href="15-stun.html">15. Stun</a>, Bước 1).</li>
 <li>Nỉ biến backspin thành stun, rồi biến stun thành rolling (sheet 15, Bước 2).</li>
 <li>→ Đi đủ xa thì cue ball nào tới nơi cũng đang rolling.</li>
 </ul>
-<h3 id="buoc-2-luc-cham-toc-do-mat-xoay-con">Bước 2. Lúc chạm: tốc độ mất, xoáy còn</h3>
+<h3 id="step-2">Bước 2. Lúc chạm: tốc độ mất, xoáy còn</h3>
 <ul>
 <li>Chạm thẳng hoặc gần thẳng → cue ball trao gần hết tốc độ cho object ball.</li>
 <li>Nhưng nó giữ lại gần như toàn bộ topspin.</li>
 <li>Xoáy nhiều, tốc độ ít → xoáy bám nỉ → cue ball tăng tốc về phía trước lần nữa. Đó là follow.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/16-spin-stays.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-spin-stays.svg" alt="Nhìn ngang: cue ball tới nơi đang lăn, trao tốc độ cho object ball nhưng giữ topspin; xoáy bám cloth và đẩy nó tiến lên lại." loading="lazy"></a><figcaption>Hình: Nhìn ngang: cue ball tới nơi đang lăn, trao tốc độ cho object ball nhưng giữ topspin; xoáy bám cloth và đẩy nó tiến lên lại.</figcaption></figure>
+<figure id="fig-16-spin-stays"><a class="zoom" href="../img/vi/16-spin-stays.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-spin-stays.svg" alt="Nhìn ngang: cue ball tới nơi đang lăn, trao tốc độ cho object ball nhưng giữ topspin; xoáy bám cloth và đẩy nó tiến lên lại." width="790" height="369" loading="lazy"></a><figcaption>Hình: Nhìn ngang: cue ball tới nơi đang lăn, trao tốc độ cho object ball nhưng giữ topspin; xoáy bám cloth và đẩy nó tiến lên lại.</figcaption></figure>
 
-<h3 id="buoc-3-rolling-la-toan-bo-topspin-ban-co">Bước 3. Rolling là toàn bộ topspin bạn có</h3>
+<h3 id="step-3">Bước 3. Rolling là toàn bộ topspin bạn có</h3>
 <ul>
 <li>Ở hầu hết follow shot, với mọi tốc độ, cue ball chỉ đơn giản là đang rolling lúc chạm.</li>
 <li>Topspin của bi đang rolling đi kèm với tốc độ: bi nhanh hơn → topspin nhiều hơn.</li>
 <li>→ Ở cú thẳng với cue ball đang rolling, chỉ riêng tốc độ quyết định nó đi tới bao xa.</li>
 </ul>
-<h3 id="buoc-4-hai-cach-de-toi-noi-voi-rolling">Bước 4. Hai cách để tới nơi với rolling</h3>
+<h3 id="step-4">Bước 4. Hai cách để tới nơi với rolling</h3>
 <ul>
 <li>Cách 1, nỉ lo việc đó: đánh chậm hoặc đường dài → tới nơi đã rolling, tip chạm ở đâu cũng vậy.</li>
 <li>Cách 2, đánh cao: bi rolling ngay từ đầu.</li>
 <li>Object ball ở gần, hoặc cú đánh nhanh → nỉ không kịp làm việc → bạn cần cách 2.</li>
 <li>Nhanh, gần mà tip chưa đủ cao → bi tới nơi chưa rolling hẳn → follow ít hơn.</li>
 </ul>
-<h3 id="buoc-5-cao-la-cao-toi-dau">Bước 5. Cao là cao tới đâu</h3>
+<h3 id="step-5">Bước 5. Cao là cao tới đâu</h3>
 <ul>
 <li><strong>Tip</strong> (đầu cơ) chạm ở 0.4 R trên tâm → bi rolling ngay. R = bán kính bi.</li>
 <li>Tức là ở 7/10 chiều cao viên bi, tính từ mặt bàn.</li>
@@ -57,16 +57,16 @@
 <li>Từ 0.4 R tới 0.5 R bạn gần như không được thêm gì mà dễ <strong>miscue</strong> (tip trượt khỏi bi).</li>
 <li>→ Nhắm 0.4 R, đừng nhắm sát giới hạn. Và đừng ngại nhắm cao tới mức đó.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/16-tip-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-tip-height.svg" alt="Tip cao hơn tâm 0.4 R (7/10 chiều cao bi): bi lăn ngay. Giới hạn miscue khoảng 0.5 R." loading="lazy"></a><figcaption>Hình: Tip cao hơn tâm 0.4 R (7/10 chiều cao bi): bi lăn ngay. Giới hạn miscue khoảng 0.5 R.</figcaption></figure>
+<figure id="fig-16-tip-height"><a class="zoom" href="../img/vi/16-tip-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-tip-height.svg" alt="Tip cao hơn tâm 0.4 R (7/10 chiều cao bi): bi lăn ngay. Giới hạn miscue khoảng 0.5 R." width="560" height="290" loading="lazy"></a><figcaption>Hình: Tip cao hơn tâm 0.4 R (7/10 chiều cao bi): bi lăn ngay. Giới hạn miscue khoảng 0.5 R.</figcaption></figure>
 
-<h2 id="phan-2-di-toi-bao-xa">Phần 2. Đi tới bao xa <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-6-tip-cao-chi-doi-do-dai-stroke">Bước 6. Tip cao, chỉ đổi độ dài stroke</h3>
+<h2 id="part-2">Phần 2. Đi tới bao xa <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-6">Bước 6. Tip cao, chỉ đổi độ dài stroke</h3>
 <ul>
 <li>Ông gọi đây có lẽ là lời khuyên hay nhất cho follow: tip cao, và thay đổi độ dài <strong>stroke</strong> (cú ra cơ).</li>
 <li>Lần nào cũng cùng một stroke êm, tăng tốc đều → stroke dài hơn nghĩa là nhanh hơn.</li>
 <li>→ Đổi một thứ, được một kết quả: quãng đường. Kiểm soát tốc độ nói chung → <a href="18-speed.html">18. Speed Control</a>.</li>
 </ul>
-<h3 id="buoc-7-1-8-rule-cho-follow">Bước 7. 1/8 rule cho follow</h3>
+<h3 id="step-7">Bước 7. 1/8 rule cho follow</h3>
 <ul>
 <li>Chia <strong>bridge length</strong> (đoạn cơ từ tay đỡ tới cue ball) thành 8 phần.</li>
 <li>Mỗi <strong>diamond</strong> (nút trên băng) muốn đi tới → kéo cơ về 1 phần.</li>
@@ -74,32 +74,32 @@
 <li>Khoảng cách giữa hai bi không cộng thêm gì. Với draw thì có → <a href="17-draw.html">17. Draw</a>.</li>
 <li>Con số đổi theo người và theo bàn → thử trên bàn của bạn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/18-eighth-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-eighth-rule.svg" alt="Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi." loading="lazy"></a><figcaption>Hình: Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi.</figcaption></figure>
+<figure id="fig-18-eighth-rule"><a class="zoom" href="../img/vi/18-eighth-rule.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/18-eighth-rule.svg" alt="Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi." width="100000" height="88348" loading="lazy"></a><figcaption>Hình: Luật 1/8: follow chỉ đếm số diamond muốn đi; stop và draw đếm thêm số diamond giữa hai bi.</figcaption></figure>
 
-<h3 id="buoc-8-vi-sao-nghi-toi-follow-truoc-draw">Bước 8. Vì sao nghĩ tới follow trước draw</h3>
+<h3 id="step-8">Bước 8. Vì sao nghĩ tới follow trước draw</h3>
 <ul>
 <li>Quãng đường: tới đúng cùng một đích bằng follow dễ hơn nhiều so với bằng draw.</li>
 <li>Hướng đi ở cú cắt: bi đang rolling rời đi gần 30° dù ngắm, tip hay tốc độ có sai chút ít → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>.</li>
 <li>Với draw, sai một chút về độ cao tip, tốc độ hoặc ngắm là hướng đi đổi nhiều.</li>
 <li>Tuy vậy follow không phải lúc nào cũng là đường tốt hơn → <a href="20-cue-ball-control.html">20. Cue Ball Control</a>.</li>
 </ul>
-<h2 id="phan-3-nhung-con-so-dang-sau-quang-duong">Phần 3. Những con số đằng sau quãng đường <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-9-hai-cho-chinh-cho-1-8-rule">Bước 9. Hai chỗ chỉnh cho 1/8 rule</h3>
+<h2 id="part-3">Phần 3. Những con số đằng sau quãng đường <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-9">Bước 9. Hai chỗ chỉnh cho 1/8 rule</h3>
 <ul>
 <li>Hai bi xa nhau, đánh chậm → mất một ít tốc độ trên đường → kéo cơ về thêm một chút.</li>
 <li>Cue ball đi tiếp qua một <strong>rail</strong> (băng) → băng lấy mất tốc độ → stroke dài hơn.</li>
 <li>Ví dụ của ông: tổng cộng 5 diamond, trong đó 1 diamond sau khi chạm băng → hơn 5/8 một chút.</li>
 </ul>
-<h3 id="buoc-10-object-ball-di-xa-gap-7-5-lan">Bước 10. Object ball đi xa gấp 7.5 lần</h3>
+<h3 id="step-10">Bước 10. Object ball đi xa gấp 7.5 lần</h3>
 <ul>
 <li>Chạm dày, cue ball đang rolling, bi bình thường → object ball đi xa khoảng 7.5 × quãng follow của cue ball.</li>
 <li>Ví dụ: cue ball đi tới 2 diamond → object ball có đủ tốc độ để đi 15.</li>
 <li>→ Follow ngắn nghĩa là object ball đi chậm. Nó có thể dừng trước khi tới một <strong>pocket</strong> (lỗ) ở xa.</li>
 <li>Thử: object ball cách băng cuối 7 diamond, follow 1 diamond → nó sẽ vừa tới băng đó và chỉ bật ra chút xíu.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/16-seven-half.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-seven-half.svg" alt="Thử 7.5 ×: object ball cách rail cuối 7 diamond, cue ball follow 1 diamond; object ball vừa chạm tới rail." loading="lazy"></a><figcaption>Hình: Thử 7.5 ×: object ball cách rail cuối 7 diamond, cue ball follow 1 diamond; object ball vừa chạm tới rail.</figcaption></figure>
+<figure id="fig-16-seven-half"><a class="zoom" href="../img/vi/16-seven-half.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-seven-half.svg" alt="Thử 7.5 ×: object ball cách rail cuối 7 diamond, cue ball follow 1 diamond; object ball vừa chạm tới rail." width="912" height="231" loading="lazy"></a><figcaption>Hình: Thử 7.5 ×: object ball cách rail cuối 7 diamond, cue ball follow 1 diamond; object ball vừa chạm tới rail.</figcaption></figure>
 
-<h3 id="buoc-11-khi-object-ball-gap-bang">Bước 11. Khi object ball gặp băng</h3>
+<h3 id="step-11">Bước 11. Khi object ball gặp băng</h3>
 <ul>
 <li>Bi đang rolling chạm thẳng vào băng thì mất khoảng một nửa tốc độ.</li>
 <li>Còn nửa tốc độ → chỉ đi được một phần tư quãng đường còn lại.</li>
@@ -107,17 +107,17 @@
 <li>Gặp băng sau 6 → còn 24 → 24 / 4 = 6 diamond bật ngược ra khỏi băng.</li>
 <li>Cả hai tỉ lệ đó tùy vào băng → thử trên bàn của bạn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/16-cushion-quarter.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-cushion-quarter.svg" alt="Stroke 4/8: đủ tốc độ cho 30, đi 6 tới băng còn 24; băng làm tốc độ còn một nửa, tức quãng đường còn một phần tư: dội lại 6." loading="lazy"></a><figcaption>Hình: Stroke 4/8: đủ tốc độ cho 30, đi 6 tới băng còn 24; băng làm tốc độ còn một nửa, tức quãng đường còn một phần tư: dội lại 6.</figcaption></figure>
+<figure id="fig-16-cushion-quarter"><a class="zoom" href="../img/vi/16-cushion-quarter.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/16-cushion-quarter.svg" alt="Stroke 4/8: đủ tốc độ cho 30, đi 6 tới băng còn 24; băng làm tốc độ còn một nửa, tức quãng đường còn một phần tư: dội lại 6." width="912" height="288" loading="lazy"></a><figcaption>Hình: Stroke 4/8: đủ tốc độ cho 30, đi 6 tới băng còn 24; băng làm tốc độ còn một nửa, tức quãng đường còn một phần tư: dội lại 6.</figcaption></figure>
 
-<h2 id="phan-4-force-follow">Phần 4. Force follow <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-force-follow-la-gi">Bước 12. Force follow là gì</h3>
+<h2 id="part-4">Phần 4. Force follow <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Force follow là gì</h3>
 <ul>
 <li><strong>Force follow</strong> = follow shot với topspin tối đa và tốc độ nhanh, chủ yếu ở cú gần thẳng.</li>
 <li>Không có gì mới xảy ra: cue ball vẫn chỉ đang rolling lúc chạm (Bước 3).</li>
 <li>Rolling nhanh = topspin nhiều. Chạm gần thẳng = mất gần hết tốc độ, giữ gần hết xoáy (Bước 2).</li>
 <li>→ Xoáy nhiều mà tốc độ rất ít → follow mạnh.</li>
 </ul>
-<h3 id="buoc-13-ky-thuat-force-follow">Bước 13. Kỹ thuật force follow</h3>
+<h3 id="step-13">Bước 13. Kỹ thuật force follow</h3>
 <ul>
 <li>Tip chưa đủ cao → phải đánh nhanh mà vẫn có thể thiếu. Tip ở độ cao rolling (Bước 5) → cần ít tốc độ hơn hẳn.</li>
 <li>Ít tốc độ hơn → object ball chậm hơn → pocket nhận bi dễ hơn.</li>
@@ -125,7 +125,7 @@
 <li>Cần lực: tay đỡ đặt xa bi hơn → có thêm chỗ để tăng tốc êm.</li>
 <li>Giữ đầu và thân đứng yên hết mức.</li>
 </ul>
-<h3 id="buoc-14-hai-cai-bay">Bước 14. Hai cái bẫy</h3>
+<h3 id="step-14">Bước 14. Hai cái bẫy</h3>
 <ul>
 <li>Đuôi cơ nâng cao → cue ball nảy lên.</li>
 <li>Cue ball đang ở trên không lúc chạm → object ball bị cắt quá tay.</li>
@@ -133,7 +133,7 @@
 <li>Đích nằm gần băng: tính cho bi tới băng, đừng cố dừng ngay trước băng.</li>
 <li>→ Băng làm bi mất tốc độ → hơi nhẹ hay hơi mạnh thì bi vẫn dừng gần đích.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Overspin.</strong> Topspin nhiều hơn rolling ngay khi rời tip là có thể, nhưng chỉ nhỉnh hơn chút xíu và rất dễ miscue. Nó mòn nhanh và gần như không thêm được gì. → <a href="https://drdavepoolinfo.com/faq/follow/roll-and-overspin/" target="_blank" rel="noopener">natural roll and overspin</a></li>
 <li><strong>Vì sao dân chuyên chỉ đặt tip cao hơn tâm một chút.</strong> Ở cú chậm hoặc cú xa, rolling đằng nào cũng tự có, và tốc độ dễ kiểm soát hơn một chút ở đó. Độ cao tốt nhất cho kiểm soát tốc độ là 0.2 R trên tâm. → <a href="https://drdavepoolinfo.com/faq/follow/effects/" target="_blank" rel="noopener">follow shot effects</a>, <a href="https://drdavepoolinfo.com/faq/speed/optimal-tip-height/" target="_blank" rel="noopener">optimal tip height</a></li>
@@ -146,13 +146,13 @@
 <li><strong>Khi nào draw là lựa chọn tốt hơn.</strong> → <a href="https://youtu.be/hhGsS2E-TDI" target="_blank" rel="noopener">video</a></li>
 <li><strong>Chứng minh và video quay chậm.</strong> → <a href="https://drdavepoolinfo.com/technical_proofs/TP_4-2.pdf" target="_blank" rel="noopener">center of percussion proof</a>, <a href="https://drdavepoolinfo.com/high-speed-video/" target="_blank" rel="noopener">danh sách video quay chậm</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Thang 1/8.</strong> Cú thẳng, tip cao. Kéo cơ về 1/8, 2/8, 4/8 rồi 6/8 bridge length. Ghi lại mỗi lần cue ball đi tới mấy diamond trên bàn của bạn. (<a href="https://youtu.be/3VE_SGqeYwo" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Thử 7.5 ×.</strong> Object ball cách băng cuối 7 diamond. Follow tới 1 diamond với cue ball đang rolling. Object ball sẽ vừa tới băng và chỉ bật ra chút xíu. (<a href="https://drdavepoolinfo.com/bd_articles/2025/aug25.pdf" target="_blank" rel="noopener">bài viết</a>)</li>
 <li><strong>Follow matrix drill.</strong> Follow shot thẳng, hai bi cách nhau từ 1 tới 5 diamond, đi tới từ 1 tới 5 diamond. Mỗi kiểu đánh ba cú. Đạt = cách đích không quá ½ diamond. (<a href="https://billiarduniversity.org/documents/BU_Exam-VIII_Follow_Matrix_Drill.pdf" target="_blank" rel="noopener">bài tập</a>, <a href="https://youtu.be/dJyJuZWhZdA" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Object ball chỉ cách vài centimet. Bạn đánh vào tâm cue ball, thật mạnh. Vì sao không có follow?</li>
 <li>Bạn dùng stroke 2/8 cho một follow shot thẳng. Cue ball đi tới bao xa? Object ball chạm thẳng vào băng sau 3 diamond: nó bật ngược ra bao xa?</li>
@@ -165,7 +165,7 @@
 <li>Ở 0.4 R bi đã rolling ngay. Cao hơn nữa bạn chỉ thêm được một chút xoáy rất nhỏ, mòn rất nhanh, mà lại dễ miscue (Bước 5).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/follow/effects/" target="_blank" rel="noopener">follow shot effects</a>, <a href="https://drdavepoolinfo.com/faq/follow/roll-and-overspin/" target="_blank" rel="noopener">natural roll and overspin</a>, <a href="https://drdavepoolinfo.com/faq/follow/rail-dribble/" target="_blank" rel="noopener">rail dribble</a>, <a href="https://drdavepoolinfo.com/bd_articles/2011/sept11.pdf" target="_blank" rel="noopener">How high or low should you hit the cue ball?</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">Cue ball control: everything you need to know</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a></li>
 <li>Phần 2: <a href="https://youtu.be/3VE_SGqeYwo" target="_blank" rel="noopener">Follow shot control</a>, <a href="https://drdavepoolinfo.com/faq/speed/1-8-rule/" target="_blank" rel="noopener">1/8 rule</a>, <a href="https://youtu.be/dJyJuZWhZdA" target="_blank" rel="noopener">How to control draw and follow distance</a>, <a href="https://youtu.be/NSy9xos4tG8" target="_blank" rel="noopener">Follow vs. draw</a>, <a href="https://drdavepoolinfo.com/faq/follow/accuracy/" target="_blank" rel="noopener">follow shot accuracy</a></li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>43. Cue tip · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,36 +15,36 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="16-follow.html">16. Follow</a> · <a href="21-sidespin.html">21. Sidespin</a> · <a href="42-cue.html">42. Cue</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li><strong>Tip</strong> (đầu cơ) là phần duy nhất của cơ chạm vào bi. Việc duy nhất của nó: bám bi, nhờ <strong>chalk</strong> (lơ), mà không trượt.</li>
 <li>Chọn tip nào không quan trọng mấy. Nhiều lời đồn về tip mềm và tip cứng là sai.</li>
 <li>Cái quan trọng: chalk, một dáng tip hợp lý, và thay tip khi nó không còn giữ chalk.</li>
 </ul>
-<h2 id="phan-1-tip-lam-gi">Phần 1. Tip làm gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-thoi-gian-cham-cuc-ngan">Bước 1. Thời gian chạm cực ngắn</h3>
+<h2 id="part-1">Phần 1. Tip làm gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Thời gian chạm cực ngắn</h3>
 <ul>
 <li>Phần lớn tip, ở phần lớn tốc độ, chạm bi khoảng 0.001 tới 0.002 giây.</li>
 <li>Tip mềm, đánh chậm: tới 0.002 đến 0.003 giây. Tip rất cứng, đánh nhanh: xuống tới 0.0008.</li>
 <li>Kể cả cú break với tip rất cứng, tip chỉ dính vào bi trong khoảng 3 mm (1/10 inch).</li>
 <li>→ Bạn làm gì với cơ trong lúc chạm cũng không ảnh hưởng tới cú đánh.</li>
 </ul>
-<h3 id="buoc-2-chi-diem-cham-quyet-dinh-luong-xoay">Bước 2. Chỉ điểm chạm quyết định lượng xoáy</h3>
+<h3 id="step-2">Bước 2. Chỉ điểm chạm quyết định lượng xoáy</h3>
 <ul>
 <li>Tỉ lệ giữa xoáy và tốc độ chỉ tùy vào chỗ tip chạm bi cách tâm bao xa.</li>
 <li>Xoáy nhiều nhất = chạm ở <strong>miscue limit</strong> (điểm xa tâm nhất còn đánh được mà không miscue), cách tâm nửa bán kính bi (<a href="21-sidespin.html">21. Sidespin</a>).</li>
 <li>→ Không tip nào tự &quot;thêm&quot; xoáy. Tip chỉ giúp bạn chạm tới giới hạn đó mà không trượt.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/43-miscue-limit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-miscue-limit.svg" alt="Contact point càng xa tâm càng nhiều spin, tối đa ở miscue limit (½ R)." loading="lazy"></a><figcaption>Hình: Contact point càng xa tâm càng nhiều spin, tối đa ở miscue limit (½ R).</figcaption></figure>
+<figure id="fig-43-miscue-limit"><a class="zoom" href="../img/vi/43-miscue-limit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-miscue-limit.svg" alt="Contact point càng xa tâm càng nhiều spin, tối đa ở miscue limit (½ R)." width="620" height="348" loading="lazy"></a><figcaption>Hình: Contact point càng xa tâm càng nhiều spin, tối đa ở miscue limit (½ R).</figcaption></figure>
 
-<h3 id="buoc-3-tip-mem-khong-cho-nhieu-xoay-hon">Bước 3. Tip mềm không cho nhiều xoáy hơn</h3>
+<h3 id="step-3">Bước 3. Tip mềm không cho nhiều xoáy hơn</h3>
 <ul>
 <li>Cùng điểm chạm và cùng tốc độ <strong>cue ball</strong> (bi cái) → cùng lượng xoáy, tip mềm hay cứng cũng vậy.</li>
 <li>Tip mềm cho bi ít tốc độ hơn một chút với cùng cú ra cơ → xoáy hao nhiều hơn trên đường đi.</li>
 <li>→ Vì vậy tip mềm thậm chí có thể trông như cho ít xoáy hơn.</li>
 <li>Kết luận của ông: tip cứng của cơ chơi, bôi chalk kỹ, cho xoáy bằng tip mềm, có khi còn hơn một chút.</li>
 </ul>
-<h3 id="buoc-4-do-cung-that-su-thay-doi-gi">Bước 4. Độ cứng thật sự thay đổi gì</h3>
+<h3 id="step-4">Bước 4. Độ cứng thật sự thay đổi gì</h3>
 <ul>
 <li>Tip cứng: bền hơn và giữ dáng. Cùng cú ra cơ, bi nhanh hơn một chút (<strong>efficiency</strong>, hiệu suất truyền lực, tốt hơn).</li>
 <li>Tip mềm: cảm giác êm hơn và tiếng &quot;bụp&quot;. Giữ chalk tốt hơn, có lợi nếu bạn bôi chalk ẩu.</li>
@@ -52,69 +52,69 @@
 <li>Tip mềm cứng dần khi dùng. Tip mòn thấp xuống cũng chơi cứng hơn.</li>
 <li>Squirt (cue ball bị lệch hướng khi đánh có sidespin): trong thử nghiệm của ông, độ cứng gần như không tạo khác biệt.</li>
 </ul>
-<h3 id="buoc-5-chon-tip">Bước 5. Chọn tip</h3>
+<h3 id="step-5">Bước 5. Chọn tip</h3>
 <ul>
 <li>Kết luận của ông: độ cứng không quan trọng mấy. Tip cứng có vài lợi thế nhỏ.</li>
 <li>Giống như chọn cơ: chọn một loại tip bạn thích rồi dùng mãi (<a href="42-cue.html">42. Cue</a>).</li>
 <li>Tip da nguyên khối hay <strong>layered</strong> (nhiều lớp da mỏng dán chồng lên nhau): tùy sở thích, chưa có số liệu chắc chắn bên nào hơn.</li>
 <li>→ Tip còn giữ chalk là bạn chơi tốt được với nó.</li>
 </ul>
-<h2 id="phan-2-dang-va-co-tip">Phần 2. Dáng và cỡ tip <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-6-dinh-tron-co-dong-dime-hay-nickel">Bước 6. Đỉnh tròn: cỡ đồng dime hay nickel</h3>
+<h2 id="part-2">Phần 2. Dáng và cỡ tip <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-6">Bước 6. Đỉnh tròn: cỡ đồng dime hay nickel</h3>
 <ul>
 <li>Tạo dáng đỉnh tip theo độ cong của đồng xu Mỹ dime hoặc nickel.</li>
 <li>Tròn hơn → mặt tiếp xúc đều hơn khi đánh xa tâm dần → ít miscue hơn.</li>
 <li>Tròn hơn → vùng tiếp xúc trên bi nhỏ hơn → ít cling hơn.</li>
 <li>Dime hay nickel: khác nhau không nhiều. Giữ đỉnh tip ở chính giữa, nếu không thì xoay cơ sẽ tạo sidespin ngoài ý muốn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/43-dime-nickel.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-dime-nickel.svg" alt="Đỉnh tip mài theo đồng dime (tròn hơn) và nickel (dẹt hơn chút)." loading="lazy"></a><figcaption>Hình: Đỉnh tip mài theo đồng dime (tròn hơn) và nickel (dẹt hơn chút).</figcaption></figure>
+<figure id="fig-43-dime-nickel"><a class="zoom" href="../img/vi/43-dime-nickel.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-dime-nickel.svg" alt="Đỉnh tip mài theo đồng dime (tròn hơn) và nickel (dẹt hơn chút)." width="760" height="317" loading="lazy"></a><figcaption>Hình: Đỉnh tip mài theo đồng dime (tròn hơn) và nickel (dẹt hơn chút).</figcaption></figure>
 
-<h3 id="buoc-7-ngam-bang-diem-cham-khong-bang-vi-tri-tip">Bước 7. Ngắm bằng điểm chạm, không bằng vị trí tip</h3>
+<h3 id="step-7">Bước 7. Ngắm bằng điểm chạm, không bằng vị trí tip</h3>
 <ul>
 <li>Cùng vị trí cơ, hai dáng tip: tip tròn hơn chạm bi xa tâm hơn → nhiều xoáy hơn.</li>
 <li>Cùng điểm chạm trên bi: dáng nào cũng cho cùng lượng xoáy.</li>
 <li>→ Nhìn chỗ tip sẽ chạm bi, không nhìn chỗ cây cơ nằm.</li>
 <li>Đếm độ lệch bằng số &quot;tip&quot; of english → cùng một con số cho lượng xoáy khác nhau với cỡ và dáng tip khác nhau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/43-contact-point.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-contact-point.svg" alt="Cùng độ lệch cơ: tip tròn hơn chạm bi xa tâm hơn → nhiều xoáy hơn. Cùng contact point (điểm chạm) = cùng xoáy, dáng tip nào cũng vậy (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Cùng độ lệch cơ: tip tròn hơn chạm bi xa tâm hơn → nhiều xoáy hơn. Cùng contact point (điểm chạm) = cùng xoáy, dáng tip nào cũng vậy (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-43-contact-point"><a class="zoom" href="../img/vi/43-contact-point.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-contact-point.svg" alt="Cùng độ lệch cơ: tip tròn hơn chạm bi xa tâm hơn → nhiều xoáy hơn. Cùng contact point (điểm chạm) = cùng xoáy, dáng tip nào cũng vậy (vẽ phóng đại)." width="825" height="531" loading="lazy"></a><figcaption>Hình: Cùng độ lệch cơ: tip tròn hơn chạm bi xa tâm hơn → nhiều xoáy hơn. Cùng contact point (điểm chạm) = cùng xoáy, dáng tip nào cũng vậy (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-8-nho-hon-hay-phang-hon">Bước 8. Nhỏ hơn hay phẳng hơn?</h3>
+<h3 id="step-8">Bước 8. Nhỏ hơn hay phẳng hơn?</h3>
 <ul>
 <li><strong>Shaft</strong> (phần ngọn cơ) và tip nhỏ hơn: ít endmass → ít squirt (<a href="22-squirt.html">22. Squirt</a>). Có thể cũng dễ nhắm đúng điểm chạm hơn.</li>
 <li>Nhỏ hơn và tròn hơn còn cho thêm khoảng hở với mặt bàn khi kéo bi mạnh.</li>
 <li>Tip phẳng hơn: dễ tha thứ hơn khi đánh gần tâm → ít sidespin ngoài ý muốn.</li>
 <li>Tip phẳng hơn: chạm được thấp hơn trên bi khi đánh qua băng hoặc qua bi chắn, với ít <strong>cue elevation</strong> (nâng đuôi cơ) hơn.</li>
 </ul>
-<h2 id="phan-3-giu-gin-va-thay-tip">Phần 3. Giữ gìn và thay tip <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-9-chalk-lam-phan-lon-viec-bao-duong">Bước 9. Chalk làm phần lớn việc bảo dưỡng</h3>
+<h2 id="part-3">Phần 3. Giữ gìn và thay tip <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-9">Bước 9. Chalk làm phần lớn việc bảo dưỡng</h3>
 <ul>
 <li>Bôi chalk trước mỗi cú. Chalk thường hơi nhám → giữ mặt tip luôn mới.</li>
 <li>Tránh loại chalk trơn &quot;kiểu mỹ phẩm&quot;, bôi mượt như son môi: không mài, lại dính vào bi → dễ cling hơn.</li>
 <li>Ngoài điều đó, hãng chalk nào cũng gần như nhau (<a href="44-chalk.html">44. Chalk</a>).</li>
 <li>Sau một cú <strong>miscue</strong> (tip trượt khỏi bi), tip có vết trượt → chà nhám chỗ đó trước khi nó gây thêm cú hỏng.</li>
 </ul>
-<h3 id="buoc-10-chi-tao-dang-va-cha-nham-khi-can">Bước 10. Chỉ tạo dáng và chà nhám khi cần</h3>
+<h3 id="step-10">Bước 10. Chỉ tạo dáng và chà nhám khi cần</h3>
 <ul>
 <li>Chỉ tạo dáng lại khi đỉnh tip đã phẳng. Tip cứng hiếm khi cần.</li>
 <li>Không giữ chalk → dùng dụng cụ châm tip trước, dụng cụ chà nhám chỉ khi cần.</li>
 <li>Tạo dáng và chà nhám làm tip mòn → phải thay sớm hơn.</li>
 </ul>
-<h3 id="buoc-11-tip-bi-be-chu-yeu-la-chuyen-tham-my">Bước 11. Tip bị bè chủ yếu là chuyện thẩm mỹ</h3>
+<h3 id="step-11">Bước 11. Tip bị bè chủ yếu là chuyện thẩm mỹ</h3>
 <ul>
 <li><strong>Mushrooming</strong> (tip bị bè) = da phình ra ở hai bên, rộng hơn <strong>ferrule</strong> (khâu đầu cơ).</li>
 <li>Tip có dáng đúng và đánh trong miscue limit thì mép đó không bao giờ chạm bi.</li>
 <li>Gọt đi cho tip gọn đẹp hơn, nhưng không bắt buộc. Chà nhám như trong các bước thay tip.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/43-mushroom.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-mushroom.svg" alt="Kể cả ở miscue limit, bi chỉ chạm đỉnh tip, không chạm phần mép bị mushroom." loading="lazy"></a><figcaption>Hình: Kể cả ở miscue limit, bi chỉ chạm đỉnh tip, không chạm phần mép bị mushroom.</figcaption></figure>
+<figure id="fig-43-mushroom"><a class="zoom" href="../img/vi/43-mushroom.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-mushroom.svg" alt="Kể cả ở miscue limit, bi chỉ chạm đỉnh tip, không chạm phần mép bị mushroom." width="100000" height="64984" loading="lazy"></a><figcaption>Hình: Kể cả ở miscue limit, bi chỉ chạm đỉnh tip, không chạm phần mép bị mushroom.</figcaption></figure>
 
-<h3 id="buoc-12-khi-nao-thay-tip">Bước 12. Khi nào thay tip</h3>
+<h3 id="step-12">Bước 12. Khi nào thay tip</h3>
 <ul>
 <li>Không còn giữ chalk, kể cả sau khi chà nhám.</li>
 <li>Bị hỏng, hoặc keo bung ra.</li>
 <li>Mòn tới mức còn rất ít da trên ferrule. Hoặc bạn muốn thử loại mới.</li>
 <li>Tip cứng, bôi chalk đúng cách, ít tạo dáng → có thể dùng vài năm.</li>
 </ul>
-<h3 id="buoc-13-tu-thay-tip-tom-tat">Bước 13. Tự thay tip, tóm tắt</h3>
+<h3 id="step-13">Bước 13. Tự thay tip, tóm tắt</h3>
 <ul>
 <li>Cắt bỏ tip cũ. Cạo mặt ferrule sạch và phẳng, không chạm vào mép.</li>
 <li>Chà mặt dưới của tip mới (to hơn ferrule một chút). Quấn băng keo quanh ferrule cho bằng cỡ tip.</li>
@@ -122,9 +122,9 @@
 <li>Gỡ băng keo, dùng dao gọt bớt tip cho gần bằng ferrule. Quấn lại băng keo quanh ferrule, rồi chà nhám hai bên cho bằng ferrule.</li>
 <li>Tạo dáng đỉnh theo độ cong đồng dime hoặc nickel. Bôi chalk thật kỹ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/43-tip-replace.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-tip-replace.svg" alt="Thay tip: cắt và cạo phẳng, chà và quấn băng keo, dán và ép, gọt bớt, chà cho bằng ferrule, tạo dáng và chalk." loading="lazy"></a><figcaption>Hình: Thay tip: cắt và cạo phẳng, chà và quấn băng keo, dán và ép, gọt bớt, chà cho bằng ferrule, tạo dáng và chalk.</figcaption></figure>
+<figure id="fig-43-tip-replace"><a class="zoom" href="../img/vi/43-tip-replace.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/43-tip-replace.svg" alt="Thay tip: cắt và cạo phẳng, chà và quấn băng keo, dán và ép, gọt bớt, chà cho bằng ferrule, tạo dáng và chalk." width="204000" height="245800" loading="lazy"></a><figcaption>Hình: Thay tip: cắt và cạo phẳng, chà và quấn băng keo, dán và ép, gọt bớt, chà cho bằng ferrule, tạo dáng và chalk.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Hiệu suất tip bằng số.</strong> Cơ chơi với tip vừa: 0.71–0.75; cơ nhảy và cơ break với tip phenolic: 0.81–0.87. Tip phenolic thêm khoảng 17% lực break. → <a href="https://drdavepoolinfo.com/faq/cue-tip/efficiency/" target="_blank" rel="noopener">cue efficiency</a></li>
 <li><strong>Bảng độ cứng theo hãng.</strong> Số đo Shore D của nhiều loại tip. → <a href="https://drdavepoolinfo.com/faq/cue-tip/hardness/chart/" target="_blank" rel="noopener">hardness chart</a></li>
@@ -134,13 +134,13 @@
 <li><strong>Các loại tip.</strong> Tip nguyên khối, nhiều lớp và &quot;milk dud&quot;, do người khác giải thích. → <a href="https://drdavepoolinfo.com/faq/cue-tip/types/" target="_blank" rel="noopener">tip types</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/layered/" target="_blank" rel="noopener">layered tips</a></li>
 <li><strong>Tip và ferrule ảnh hưởng squirt.</strong> Tip cao hơn đẩy ferrule nặng ra xa bi và có thể giảm squirt. → <a href="https://drdavepoolinfo.com/faq/cue-tip/size-and-shape/" target="_blank" rel="noopener">size and shape</a>, <a href="22-squirt.html">22. Squirt</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Thử lượng xoáy.</strong> Đánh một bi sọc ngay mép sọc, thẳng qua bàn, cùng tốc độ mỗi lần; so các tip hay các cây cơ bằng chỗ bi dội về. Xem vết chalk sau mỗi cú. (<a href="https://drdavepoolinfo.com/faq/cue/low-squirt/" target="_blank" rel="noopener">low-squirt page</a>)</li>
 <li><strong>Kiểm tra dáng tip.</strong> Áp đồng dime hoặc nickel vào tip và so độ cong. (<a href="https://youtu.be/uQDeHlFNdbg" target="_blank" rel="noopener">video giữ gìn</a>)</li>
 <li><strong>Thay một cái tip.</strong> Làm theo quy trình 10 phần, từ từ. (<a href="https://drdavepoolinfo.com/resource_files/cue-tip_replace_handout.pdf" target="_blank" rel="noopener">quy trình</a>, <a href="https://youtu.be/ta5M0uCKkZU" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Hai người chạm cue ball đúng cùng một điểm và cùng tốc độ, một người dùng tip mềm, một người tip cứng. Bi nào xoáy nhiều hơn?</li>
 <li>Shaft mới của bạn có tip nhỏ và tròn hơn. Bạn đặt cơ đúng chỗ quen thuộc cho &quot;một tip&quot; english. Lượng xoáy có như trước không?</li>
@@ -153,7 +153,7 @@
 <li>Không. Đánh trong miscue limit thì mép bè không bao giờ chạm bi (Bước 11).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/cue-tip/contact-time/" target="_blank" rel="noopener">contact time</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/hardness/" target="_blank" rel="noopener">hardness effects</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/efficiency/" target="_blank" rel="noopener">efficiency</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/types/" target="_blank" rel="noopener">tip types</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/layered/" target="_blank" rel="noopener">layered tips</a>, <a href="https://drdavepoolinfo.com/faq/cue-tip/height/" target="_blank" rel="noopener">tip height</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/cue-tip/size-and-shape/" target="_blank" rel="noopener">size and shape</a>, <a href="https://youtu.be/uQDeHlFNdbg" target="_blank" rel="noopener">video giữ gìn</a></li>

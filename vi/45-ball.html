@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>45. Balls · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,87 +15,87 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="19-30-90-rules.html">19. 30° and 90° rules</a> · <a href="24-throw.html">24. Throw</a> · <a href="44-chalk.html">44. Chalk</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Trên lý thuyết, mọi viên bi giống nhau. Thực tế có hai thứ thay đổi: cân nặng hay cỡ của cue ball, và bề mặt bi.</li>
 <li>Cue ball nặng hơn hay nhẹ hơn object ball sẽ làm stop, draw và follow khác đi.</li>
 <li>Bề mặt bi quyết định bi throw và cling bao nhiêu. Lau bi đúng cách thì điều kiện chơi giữ bình thường.</li>
 </ul>
-<h2 id="phan-1-can-nang-va-kich-co">Phần 1. Cân nặng và kích cỡ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-chuan">Bước 1. Chuẩn</h3>
+<h2 id="part-1">Phần 1. Cân nặng và kích cỡ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Chuẩn</h3>
 <ul>
 <li><strong>Cue ball</strong> (bi cái) và mọi <strong>object ball</strong> (bi mục tiêu) phải cùng cỡ: đường kính 2 1/4 in.</li>
 <li>Chúng cũng phải cùng cân nặng: thường 5.8 tới 5.9 oz.</li>
 <li>Mọi mô hình từ trước tới giờ, như 90° rule của stun, đều giả định điều này → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>.</li>
 </ul>
-<h3 id="buoc-2-bo-bi-that-thi-lech-dan">Bước 2. Bộ bi thật thì lệch dần</h3>
+<h3 id="step-2">Bước 2. Bộ bi thật thì lệch dần</h3>
 <ul>
 <li>Cue ball chịu va đập nhiều nhất: tip dính lơ đánh vào, trượt trên nỉ, đập vào bi và băng.</li>
 <li>→ Trong bộ bi cũ, cue ball thường nhỏ hơn và nhẹ hơn object ball một chút.</li>
 <li>Cue ball mới dùng với bộ bi cũ → cue ball nặng hơn một chút.</li>
 <li>Trên nhiều <strong>bar box</strong> (bàn nhỏ bỏ xu ở quán) đời cũ, cue ball được làm nặng hơn hoặc to hơn có chủ ý, để máy trả bi nhận ra nó.</li>
 </ul>
-<h3 id="buoc-3-cue-ball-nang-hon">Bước 3. Cue ball nặng hơn</h3>
+<h3 id="step-3">Bước 3. Cue ball nặng hơn</h3>
 <ul>
 <li>Dễ follow hơn, khó draw hơn.</li>
 <li>Cú cut → cue ball đi lệch về phía trước <strong>tangent line</strong> (đường đi 90° của stun).</li>
 <li>Stop shot → cue ball trôi tới một chút. Gọi là <strong>smash through</strong>.</li>
 <li>Nó cũng <strong>squirt</strong> (cue ball bị lệch hướng khi đánh có sidespin) ít hơn một chút → <a href="22-squirt.html">22. Squirt</a>.</li>
 </ul>
-<h3 id="buoc-4-cue-ball-nhe-hon">Bước 4. Cue ball nhẹ hơn</h3>
+<h3 id="step-4">Bước 4. Cue ball nhẹ hơn</h3>
 <ul>
 <li>Dễ draw hơn, khó follow hơn.</li>
 <li>Cú cut → cue ball kéo lùi về phía sau tangent line.</li>
 <li>Stop shot → cue ball bật lùi một chút.</li>
 <li>Nó squirt nhiều hơn một chút.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/45-cue-ball-weight.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/45-cue-ball-weight.svg" alt="Cú stun. Cú cắt: cue ball nặng hơn đi trước tangent line, nhẹ hơn thì lùi sau. Bắn thẳng: nặng hơn trôi tới, nhẹ hơn lùi lại (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Cú stun. Cú cắt: cue ball nặng hơn đi trước tangent line, nhẹ hơn thì lùi sau. Bắn thẳng: nặng hơn trôi tới, nhẹ hơn lùi lại (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-45-cue-ball-weight"><a class="zoom" href="../img/vi/45-cue-ball-weight.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/45-cue-ball-weight.svg" alt="Cú stun. Cú cắt: cue ball nặng hơn đi trước tangent line, nhẹ hơn thì lùi sau. Bắn thẳng: nặng hơn trôi tới, nhẹ hơn lùi lại (vẽ phóng đại)." width="204000" height="160210" loading="lazy"></a><figcaption>Hình: Cú stun. Cú cắt: cue ball nặng hơn đi trước tangent line, nhẹ hơn thì lùi sau. Bắn thẳng: nặng hơn trôi tới, nhẹ hơn lùi lại (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-5-khac-kich-co">Bước 5. Khác kích cỡ</h3>
+<h3 id="step-5">Bước 5. Khác kích cỡ</h3>
 <ul>
 <li>Cue ball to hơn hoặc nhỏ hơn chạm object ball cao hơn hoặc thấp hơn chính giữa → hai bi dễ nảy lên, nhất là khi đánh nhanh.</li>
 <li>Cue ball to hơn chạm dày hơn chỗ bạn nhắm một chút. Thay đổi rất nhỏ, trừ khi cue ball to trên bar box cũ.</li>
 <li>Với bi nằm gần băng, cue ball nhỏ hơn dễ cắt quá mỏng; cue ball to hơn thường chạm dày → <a href="25-rail-cut.html">25. Rail cut shots</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/45-size-contact.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/45-size-contact.svg" alt="Cue ball to hơn chạm object ball phía trên đường xích đạo." loading="lazy"></a><figcaption>Hình: Cue ball to hơn chạm object ball phía trên đường xích đạo.</figcaption></figure>
+<figure id="fig-45-size-contact"><a class="zoom" href="../img/vi/45-size-contact.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/45-size-contact.svg" alt="Cue ball to hơn chạm object ball phía trên đường xích đạo." width="770" height="387" loading="lazy"></a><figcaption>Hình: Cue ball to hơn chạm object ball phía trên đường xích đạo.</figcaption></figure>
 
-<h2 id="phan-2-be-mat-bi">Phần 2. Bề mặt bi <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-6-ma-sat-be-mat-quyet-dinh-throw">Bước 6. Ma sát bề mặt quyết định throw</h3>
+<h2 id="part-2">Phần 2. Bề mặt bi <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-6">Bước 6. Ma sát bề mặt quyết định throw</h3>
 <ul>
 <li><strong>Throw</strong> (object ball bị đẩy lệch hướng do ma sát giữa hai bi) → <a href="24-throw.html">24. Throw</a>.</li>
 <li>Bi cũ, bẩn, bàn có bụi lơ → throw nhiều hơn bình thường, và <strong>cling</strong> (throw rất lớn do vết lơ) nhiều hơn.</li>
 <li>Bi sạch, bóng tác dụng giống nỉ mới, trơn → <a href="46-table.html">46. Pool table</a>.</li>
 </ul>
-<h3 id="buoc-7-dung-qua-tron-dung-qua-sach">Bước 7. Đừng quá trơn, đừng quá sạch</h3>
+<h3 id="step-7">Bước 7. Đừng quá trơn, đừng quá sạch</h3>
 <ul>
 <li>Sai sản phẩm lau hoặc đánh bóng → bi có thể trơn → throw ít hơn.</li>
 <li>Dung môi mạnh → bi &quot;quá sạch&quot; → throw nhiều hơn bình thường rất nhiều, nhất là ở cut angle lớn.</li>
 <li>→ Dùng chất lau làm riêng cho bi bida. Aramith Ball Cleaner thường được khuyên dùng.</li>
 <li>Có thể pha loãng với cồn hoặc nước, tối đa theo tỉ lệ 1:1.</li>
 </ul>
-<h3 id="buoc-8-sap-hoac-silicone-tren-cue-ball">Bước 8. Sáp hoặc silicone trên cue ball</h3>
+<h3 id="step-8">Bước 8. Sáp hoặc silicone trên cue ball</h3>
 <ul>
 <li>Nó làm cue ball trơn → tác dụng giống nỉ rất trơn → <a href="46-table.html">46. Pool table</a>.</li>
 <li>Ví dụ: draw và massé dễ hơn, sidespin ăn ít hơn khi bi chạm băng.</li>
 <li>Silicone mòn dần, dính sang nỉ, và để lại lớp trơn trên tay bạn.</li>
 <li>Nó không làm tip trượt: hạt lơ vẫn khóa tip và bi lại với nhau → <a href="44-chalk.html">44. Chalk</a>.</li>
 </ul>
-<h2 id="phan-3-giu-gin-bi">Phần 3. Giữ gìn bi <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-9-trong-luc-choi">Bước 9. Trong lúc chơi</h3>
+<h2 id="part-3">Phần 3. Giữ gìn bi <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-9">Bước 9. Trong lúc chơi</h3>
 <ul>
 <li>Lau vết lơ khỏi cue ball trước mỗi cú break, mỗi lần <strong>ball in hand</strong> (được đặt cue ball ở bất cứ đâu), và trước khi xếp bi.</li>
 <li>Vết từ cú đánh mạnh, như lơ hay vết da từ lót túi lỗ, cạo sạch bằng móng tay thấm nước.</li>
 <li>Lau bi bằng khăn ẩm mỗi khi thấy bẩn.</li>
 <li>Đừng dùng cơ gõ vào object ball: vết lơ gây cling.</li>
 </ul>
-<h3 id="buoc-10-lau-bi-ky">Bước 10. Lau bi kỹ</h3>
+<h3 id="step-10">Bước 10. Lau bi kỹ</h3>
 <ul>
 <li>Khi bi trông bẩn hoặc mất độ bóng.</li>
 <li>Lắc chai chất lau. Nhỏ một hai giọt lên mỗi viên, rồi dùng hai tay chà mạnh khắp mặt bi.</li>
 <li>Để khô, rồi đánh bóng bằng khăn cotton hoặc microfiber sạch và khô.</li>
 <li>Mẹo của ông: chà từng viên qua một túi zip nhỏ có vài giọt chất lau bên trong.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Dấu trên cue ball.</strong> Các trích dẫn diễn đàn trên trang của ông mô tả các loại cue ball nặng nhẹ khác nhau; bi &quot;measles&quot; dùng ở giải nặng bằng object ball. → <a href="https://drdavepoolinfo.com/faq/ball/cue-ball-types/" target="_blank" rel="noopener">cue ball types</a></li>
 <li><strong>Bi mòn.</strong> Cỡ và hình dạng không đều → xếp bi không khít, break kém. Bi lệch tâm nặng không lăn thẳng. → <a href="https://drdavepoolinfo.com/faq/ball/weight/" target="_blank" rel="noopener">weight, size and wear</a>, <a href="46-table.html">46. Pool table</a></li>
@@ -105,13 +105,13 @@
 <li><strong>Môn khác.</strong> Snooker, carom và pool kiểu Anh dùng bi cỡ khác. → <a href="https://drdavepoolinfo.com/faq/ball/sizes/" target="_blank" rel="noopener">ball sizes</a></li>
 <li><strong>Thí nghiệm bi trơn.</strong> Danh sách đầy đủ tác dụng của bi bôi sáp, có số đo. → <a href="https://drdavepoolinfo.com/bd_articles/2025/oct25.pdf" target="_blank" rel="noopener">bài WaxGate</a>, <a href="https://youtu.be/_taEBDVQBYQ" target="_blank" rel="noopener">thí nghiệm chất lau</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Throw tối đa.</strong> Đặt hai object ball sát nhau. Đánh chậm, half-ball hit vào bi đầu. Bi bình thường throw khoảng 1 in cho mỗi foot object ball đi. Ít hơn → bi trơn; nhiều hơn → bi cũ, bẩn. (<a href="https://youtu.be/6nLrOQbPBwk" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Xem khác biệt cân nặng.</strong> Xem ông biểu diễn với một cue ball nặng, quá cỡ. (<a href="https://youtu.be/KoOHOL_fdk0" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Lau một bộ bi.</strong> Làm theo các bước lau và đánh bóng một lần. (<a href="https://youtu.be/uQDeHlFNdbg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Trên một bàn cũ, ai đó đặt một cue ball mới tinh với bộ object ball cũ. Bạn đánh một stop shot chuẩn. Điều gì xảy ra?</li>
 <li>Bộ bi vừa được lau bằng dung môi mạnh. Các cú cut chậm của bạn throw nhiều hơn hay ít hơn thường lệ?</li>
@@ -124,7 +124,7 @@
 <li>Để xóa vết lơ trước khi nó rơi vào điểm chạm và gây cling (Bước 6 và 9).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/ball/weight/" target="_blank" rel="noopener">weight, size and wear effects</a>, <a href="https://drdavepoolinfo.com/faq/strategy/bar-box/" target="_blank" rel="noopener">bar box vs. 9-foot table</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/ball/cleaning/" target="_blank" rel="noopener">ball cleaning and surface treatments</a>, <a href="https://drdavepoolinfo.com/faq/ball/silicone/" target="_blank" rel="noopener">silicone spray effects</a>, <a href="https://drdavepoolinfo.com/bd_articles/2025/oct25.pdf" target="_blank" rel="noopener">bài WaxGate</a>, <a href="https://drdavepoolinfo.com/faq/throw/cling/" target="_blank" rel="noopener">cling</a> (bi bẩn dễ cling hơn), <a href="https://youtu.be/6nLrOQbPBwk" target="_blank" rel="noopener">cách thử một bàn lạ</a> (bi trơn hoặc bẩn)</li>

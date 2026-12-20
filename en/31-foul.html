@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>31. Fouls · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,14 +21,14 @@
 <li>Sheet 03 lists the fouls. This sheet is about the ones inside the stroke, too fast to see: double hits, pushes, miscues, scoops, split hits.</li>
 <li>One tool judges almost all of them: watch how the balls move after the hit.</li>
 </ul>
-<h2 id="part-1-the-double-hit">Part 1. The double hit <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-a-legal-stroke">Step 1. A legal stroke</h3>
+<h2 id="part-1">Part 1. The double hit <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. A legal stroke</h3>
 <ul>
 <li><strong>Legal stroke</strong> = the <strong>tip</strong> hits the <strong>cue ball</strong> (the white ball) once only, with a forward stroking motion.</li>
 <li>The tip may touch the cue ball and nothing else. Tip hits another ball in the follow-through → foul.</li>
 <li>The stroke fouls: double hit, push shot, scoop, intentional miscue. Each one breaks &quot;one forward hit&quot;.</li>
 </ul>
-<h3 id="step-2-what-a-double-hit-is">Step 2. What a double hit is</h3>
+<h3 id="step-2">Step 2. What a double hit is</h3>
 <ul>
 <li><strong>Double hit</strong> = the tip hits the cue ball more than once during a shot.</li>
 <li>He calls it the most common foul that is also the most misunderstood.</li>
@@ -36,27 +36,27 @@
 <li>Rule: the tip still on the cue ball when the cue ball hits that close object ball → foul.</li>
 <li>It is usually too fast to see or hear → judge it from the cue ball&#39;s motion (Steps 3 and 4).</li>
 </ul>
-<figure><a class="zoom" href="../img/31-double-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-double-hit.svg" alt="Double hit: the tip is still on the cue ball when it hits the 1, so the tip pushes it a second time." loading="lazy"></a><figcaption>Figure: Double hit: the tip is still on the cue ball when it hits the 1, so the tip pushes it a second time.</figcaption></figure>
+<figure id="fig-31-double-hit"><a class="zoom" href="../img/31-double-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-double-hit.svg" alt="Double hit: the tip is still on the cue ball when it hits the 1, so the tip pushes it a second time." width="100000" height="112603" loading="lazy"></a><figcaption>Figure: Double hit: the tip is still on the cue ball when it hits the 1, so the tip pushes it a second time.</figcaption></figure>
 
-<h3 id="step-3-the-straight-shot-test">Step 3. The straight-shot test</h3>
+<h3 id="step-3">Step 3. The straight-shot test</h3>
 <ul>
 <li>Center hit, legal → the cue ball nearly stops (<a href="15-stun.html">15. Stun</a>, Step 4).</li>
 <li>Above center, legal → the cue ball hesitates slightly, then follows forward.</li>
 <li>Below center with a fairly level cue, legal → the cue ball does not go forward at all.</li>
 <li>→ Cue ball goes forward at once, with speed and no hesitation → double hit.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-straight-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-straight-test.svg" alt="Straight-in test: a legal hit hesitates before following; a double hit sends the cue ball forward at once." loading="lazy"></a><figcaption>Figure: Straight-in test: a legal hit hesitates before following; a double hit sends the cue ball forward at once.</figcaption></figure>
+<figure id="fig-31-straight-test"><a class="zoom" href="../img/31-straight-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-straight-test.svg" alt="Straight-in test: a legal hit hesitates before following; a double hit sends the cue ball forward at once." width="203000" height="93105" loading="lazy"></a><figcaption>Figure: Straight-in test: a legal hit hesitates before following; a double hit sends the cue ball forward at once.</figcaption></figure>
 
-<h3 id="step-4-the-angled-shot-test-the-tangent-line">Step 4. The angled-shot test: the tangent line</h3>
+<h3 id="step-4">Step 4. The angled-shot test: the tangent line</h3>
 <ul>
 <li>Legal single hit → the cue ball always starts along the <strong>tangent line</strong> (90° to the object ball&#39;s path; <a href="15-stun.html">15. Stun</a>, Steps 5 and 8).</li>
 <li>Stun stays on it. Draw curves back from it, and follow curves forward of it, gradually, after a slight delay.</li>
 <li>Double hit → the cue ball goes forward of the tangent line almost at once, and farther than it should.</li>
 <li>→ To judge, picture the tangent line before the shot, then watch where the cue ball starts.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-tangent-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-tangent-test.svg" alt="Legal: the cue ball starts on the tangent line. Double hit: forward of it at once." loading="lazy"></a><figcaption>Figure: Legal: the cue ball starts on the tangent line. Double hit: forward of it at once.</figcaption></figure>
+<figure id="fig-31-tangent-test"><a class="zoom" href="../img/31-tangent-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-tangent-test.svg" alt="Legal: the cue ball starts on the tangent line. Double hit: forward of it at once." width="100000" height="92169" loading="lazy"></a><figcaption>Figure: Legal: the cue ball starts on the tangent line. Double hit: forward of it at once.</figcaption></figure>
 
-<h3 id="step-5-what-does-not-prove-anything">Step 5. What does not prove anything</h3>
+<h3 id="step-5">Step 5. What does not prove anything</h3>
 <ul>
 <li>Sound: &quot;a very poor indicator&quot;. Tip, ferrule, shaft and room noise all change it.</li>
 <li>&quot;I raised the cue and the ball drew back, so it was legal&quot;: raising the cue gives no guarantee.</li>
@@ -64,7 +64,7 @@
 <li>No clear evidence in the ball motion → no foul. The benefit of the doubt goes to the shooter.</li>
 <li>Example: a raised-cue follow shot over a ball almost always has several hits, but it is not a foul.</li>
 </ul>
-<h3 id="step-6-frozen-cue-ball-the-exception">Step 6. Frozen cue ball: the exception</h3>
+<h3 id="step-6">Step 6. Frozen cue ball: the exception</h3>
 <ul>
 <li><strong>Frozen</strong> = touching, no gap at all. Cue ball frozen to an object ball → you may stroke straight into it.</li>
 <li>It is one clean hit, no double hit, no push: the cue ball leaves the tip at once. It just &quot;feels&quot; like a push.</li>
@@ -72,34 +72,34 @@
 <li>The cue ball counts as touching only if the referee or opponent agreed before the shot. Ask first.</li>
 <li>Stroking away from a frozen ball does not count as hitting it. Shots from frozen positions → <a href="27-frozen.html">27. Frozen balls</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-frozen-forward.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-frozen-forward.svg" alt="Frozen cue ball: it goes forward of the tangent line, less so on bigger cuts." loading="lazy"></a><figcaption>Figure: Frozen cue ball: it goes forward of the tangent line, less so on bigger cuts.</figcaption></figure>
+<figure id="fig-31-frozen-forward"><a class="zoom" href="../img/31-frozen-forward.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-frozen-forward.svg" alt="Frozen cue ball: it goes forward of the tangent line, less so on bigger cuts." width="203000" height="104658" loading="lazy"></a><figcaption>Figure: Frozen cue ball: it goes forward of the tangent line, less so on bigger cuts.</figcaption></figure>
 
-<h2 id="part-2-avoiding-a-double-hit">Part 2. Avoiding a double hit <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-a-small-gap-change-the-angle-or-shorten-the-stroke">Step 7. A small gap: change the angle or shorten the stroke</h3>
+<h2 id="part-2">Part 2. Avoiding a double hit <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. A small gap: change the angle or shorten the stroke</h3>
 <ul>
 <li>Really small gap → the only reliable way: hit the cue ball at an angle. Legal if it starts along the tangent line.</li>
 <li>A short bridge and a short stroke.</li>
 <li>Small gap, short shot → just tighten the grip: the cue moves forward only slightly. Or hold it in a tight closed bridge.</li>
 <li>With sidespin, <strong>inside spin</strong> is much easier than outside spin: the tip and cue ball leave in opposite directions.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-angled-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-angled-hit.svg" alt="A tiny gap, hit at an angle: the cue ball leaves along the tangent line while the tip goes on straight into the spot it has left." loading="lazy"></a><figcaption>Figure: A tiny gap, hit at an angle: the cue ball leaves along the tangent line while the tip goes on straight into the spot it has left.</figcaption></figure>
+<figure id="fig-31-angled-hit"><a class="zoom" href="../img/31-angled-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-angled-hit.svg" alt="A tiny gap, hit at an angle: the cue ball leaves along the tangent line while the tip goes on straight into the spot it has left." width="660" height="301" loading="lazy"></a><figcaption>Figure: A tiny gap, hit at an angle: the cue ball leaves along the tangent line while the tip goes on straight into the spot it has left.</figcaption></figure>
 
-<h3 id="step-8-stop-the-cue-on-purpose">Step 8. Stop the cue on purpose</h3>
+<h3 id="step-8">Step 8. Stop the cue on purpose</h3>
 <ul>
 <li>Hand against the rail: tip close to the cue ball, slide the grip hand forward to touch the rail, then stroke.</li>
 <li>Hard to reach: cue laid on the table, a hand kept on it, gripped close to a planted bridge hand → that hand stops it.</li>
 <li>Bigger gap → raise the back of the cue. Small gap → it must be nearly vertical. Neither guarantees a legal hit.</li>
 <li>A light jump cue, a loose fingertip grip and a short stroke → the double hit is easy to avoid.</li>
 </ul>
-<h2 id="part-3-push-miscue-and-scoop">Part 3. Push, miscue and scoop <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-9-push-shot">Step 9. Push shot</h3>
+<h2 id="part-3">Part 3. Push, miscue and scoop <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-9">Step 9. Push shot</h3>
 <ul>
 <li><strong>Push shot</strong> = the tip stays on the cue ball longer than a normal stroke allows. A foul.</li>
 <li>Example: touch the tip to the cue ball and slowly push it past or through a ball.</li>
 <li>Done on purpose to make a shot impossible with a legal stroke → <strong>unsportsmanlike conduct</strong> (Step 11).</li>
 <li>Not a push: a normal stroke into a frozen cue ball (Step 6).</li>
 </ul>
-<h3 id="step-10-miscue">Step 10. Miscue</h3>
+<h3 id="step-10">Step 10. Miscue</h3>
 <ul>
 <li><strong>Miscue</strong> = the tip slides off the cue ball. Usual causes: hitting too far from center, or poor chalking.</li>
 <li>Slow motion shows that miscues almost always include extra contact by the tip, ferrule or shaft.</li>
@@ -107,7 +107,7 @@
 <li>Examples he would call: the shaft clearly hits the cue ball again; on a follow miscue the cue ball is trapped under the cue.</li>
 <li>His reason for this rule: a miscue is a mistake that is &quot;usually penalty enough&quot;.</li>
 </ul>
-<h3 id="step-11-fouling-on-purpose-with-the-stroke">Step 11. Fouling on purpose with the stroke</h3>
+<h3 id="step-11">Step 11. Fouling on purpose with the stroke</h3>
 <ul>
 <li>An intentional miscue, push or double hit is worse than a normal foul: unsportsmanlike conduct.</li>
 <li>With a referee: a stiffer penalty, such as loss of game &quot;or worse&quot;.</li>
@@ -115,7 +115,7 @@
 <li><strong>Cue lift</strong>: tip under the front edge of the cue ball, lifted straight up. No forward stroke → illegal.</li>
 <li>→ Any illegal stroke used to play a shot that is not possible otherwise is unsportsmanlike.</li>
 </ul>
-<h3 id="step-12-scoop-shot">Step 12. Scoop shot</h3>
+<h3 id="step-12">Step 12. Scoop shot</h3>
 <ul>
 <li><strong>Scoop shot</strong> = the tip hits the cloth and the cue ball at the same time, and the cue ball rises.</li>
 <li>Legal jump: hit down on the cue ball so it bounces off the slate → <a href="35-jump.html">35. Jump shot</a>.</li>
@@ -123,17 +123,17 @@
 <li>Accidental miscue that lifts the cue ball, even over a ball → treated like a legal jump shot (<a href="03-rules.html">03. Pool rules</a>, Step 18).</li>
 <li>The other rules still apply. In his example the accidental scoop was fine, but the wrong ball was hit first → foul.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-scoop.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-scoop.svg" alt="Legal jump: the tip hits only the ball and it bounces off the slate. Scoop: the tip hits the cloth and the ball at the same time." loading="lazy"></a><figcaption>Figure: Legal jump: the tip hits only the ball and it bounces off the slate. Scoop: the tip hits the cloth and the ball at the same time.</figcaption></figure>
+<figure id="fig-31-scoop"><a class="zoom" href="../img/31-scoop.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-scoop.svg" alt="Legal jump: the tip hits only the ball and it bounces off the slate. Scoop: the tip hits the cloth and the ball at the same time." width="203000" height="71055" loading="lazy"></a><figcaption>Figure: Legal jump: the tip hits only the ball and it bounces off the slate. Scoop: the tip hits the cloth and the ball at the same time.</figcaption></figure>
 
-<h2 id="part-4-which-ball-was-hit-first">Part 4. Which ball was hit first? <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-13-split-hit">Step 13. Split hit</h3>
+<h2 id="part-4">Part 4. Which ball was hit first? <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-13">Step 13. Split hit</h3>
 <ul>
 <li><strong>Split hit</strong> = the cue ball hits two balls at almost the same time (<a href="03-rules.html">03. Pool rules</a>, Step 16).</li>
 <li>Exactly the same time is practically impossible. Aiming for it, he needed 68 tries to draw the cue ball back straight.</li>
 <li>Cannot tell → the shot counts as legal.</li>
 <li>Pros and pro referees still get these wrong. His four pro examples were all called wrong.</li>
 </ul>
-<h3 id="step-14-read-it-from-the-cue-ball">Step 14. Read it from the cue ball</h3>
+<h3 id="step-14">Step 14. Read it from the cue ball</h3>
 <ul>
 <li>When two balls separate, they start at 90° (<a href="15-stun.html">15. Stun</a>, Step 6).</li>
 <li>Cue ball hits ball A first → it leaves along A&#39;s tangent line → then hits ball B and leaves along B&#39;s tangent line.</li>
@@ -141,24 +141,24 @@
 <li>→ Which side the cue ball goes tells you which ball was hit first. Topspin or backspin change how far, not which side.</li>
 <li>Even a video frame where both balls already move proves nothing: the camera is too slow. The direction is the proof.</li>
 </ul>
-<figure><a class="zoom" href="../img/31-split-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-split-hit.svg" alt="The side the cue ball goes shows which ball was hit first." loading="lazy"></a><figcaption>Figure: The side the cue ball goes shows which ball was hit first.</figcaption></figure>
+<figure id="fig-31-split-hit"><a class="zoom" href="../img/31-split-hit.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/31-split-hit.svg" alt="The side the cue ball goes shows which ball was hit first." width="203000" height="104123" loading="lazy"></a><figcaption>Figure: The side the cue ball goes shows which ball was hit first.</figcaption></figure>
 
-<h3 id="step-15-when-the-cue-ball-cannot-tell-you">Step 15. When the cue ball cannot tell you</h3>
+<h3 id="step-15">Step 15. When the cue ball cannot tell you</h3>
 <ul>
 <li>Very thin hit on the first ball → watch that object ball instead.</li>
 <li>It moves forward → it was hit first. It moves backward (back cut) → it was hit second.</li>
 <li>Rare case: the three balls form a right angle at contact → the cue ball&#39;s motion cannot tell. Live, you cannot call it.</li>
 <li>→ Cannot tell from any ball&#39;s motion → benefit of the doubt to the shooter.</li>
 </ul>
-<h2 id="part-5-intentional-fouls-as-strategy">Part 5. Intentional fouls as strategy <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-16-a-legal-foul-on-purpose">Step 16. A legal foul on purpose</h3>
+<h2 id="part-5">Part 5. Intentional fouls as strategy <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-16">Step 16. A legal foul on purpose</h3>
 <ul>
 <li><strong>Intentional foul</strong> = you hit the wrong ball first on purpose, for a benefit, knowing the opponent gets ball in hand.</li>
 <li>This is allowed. &quot;Some people might think of this as dirty pool, but it is simply smart winning strategy.&quot;</li>
 <li>In his examples it is often the play when there is no reasonable way to make a legal hit.</li>
 <li>Not allowed: an illegal stroke on purpose (Step 11). The foul must be a wrong-ball hit with a legal stroke.</li>
 </ul>
-<h3 id="step-17-what-an-intentional-foul-can-do-8-ball">Step 17. What an intentional foul can do (8-ball)</h3>
+<h3 id="step-17">Step 17. What an intentional foul can do (8-ball)</h3>
 <ul>
 <li>Tie up an opponent&#39;s ball: knock it into one of your balls to make a <strong>cluster</strong> (balls lying together).</li>
 <li>Pocket an opponent&#39;s ball that hangs in a pocket → you get control of that pocket.</li>
@@ -166,7 +166,7 @@
 <li>End game, snookered on the 8 behind the opponent&#39;s ball → foul to keep that ball tied up with the 8.</li>
 <li>The opponent&#39;s answer: leave the cue ball under the blocker with some separation, so you cannot tie them up again.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>More ways to avoid a double hit.</strong> Fouetté (whip) shot with extreme spin, near-horizontal forearm, a very light cue, knuckles, using the natural end of the forward stroke. → <a href="https://youtu.be/9RA9DZur99g" target="_blank" rel="noopener">10 ways video</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/whip/" target="_blank" rel="noopener">whip shot</a></li>
 <li><strong>Raised-cue draw with a small gap.</strong> The hardest double hit to call; examples from pro matches. → <a href="https://youtu.be/5IyX1wMZfF4" target="_blank" rel="noopener">detect a double hit</a>, <a href="https://drdavepoolinfo.com/faq/foul/double-hit/" target="_blank" rel="noopener">double hit</a></li>
@@ -179,13 +179,13 @@
 <li><strong>Bad calls in pro matches.</strong> A long list of examples, with analysis. → <a href="https://drdavepoolinfo.com/faq/foul/examples/" target="_blank" rel="noopener">example calls</a></li>
 <li><strong>League differences.</strong> Leagues still use cue-ball fouls only, and some rules differ. → <a href="03-rules.html">03. Pool rules</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Double hit or not.</strong> Small gap, straight shot. Hit center, above center, below center. Watch the cue ball: stop, hesitate, or no forward motion? Then try a fast level stroke and see the cue ball jump forward. (<a href="https://youtu.be/5IyX1wMZfF4" target="_blank" rel="noopener">detect a double hit</a>)</li>
 <li><strong>Split hit attempt.</strong> Two balls frozen side by side. Aim right between them with draw and try to bring the cue ball straight back. Count your tries; note which side it goes more often. (<a href="https://youtu.be/q5wN8mSGNeo" target="_blank" rel="noopener">split hits video</a>)</li>
 <li><strong>Rules quiz.</strong> 100 filmed shots: foul or not? (<a href="https://drdavepoolinfo.com/faq/rules/quiz/" target="_blank" rel="noopener">rules quiz</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Small gap, straight shot, center hit. The cue ball rolls forward right away after the object ball leaves. Foul? What would a legal hit have done?</li>
 <li>Your cue ball is frozen to the object ball and you stroke straight through. Your opponent shouts &quot;push!&quot;. Who is right?</li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>19. 30° and 90° rules · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>Know that, and you can avoid a <strong>scratch</strong> (the cue ball falls in a pocket), reach the next shot, or hit a second ball on purpose.</li>
 <li>The answer depends on the cue ball&#39;s spin at the hit. Three spins → three rules → three reference directions. Every other shot lies between them.</li>
 </ul>
-<h2 id="part-1-three-reference-directions">Part 1. Three reference directions <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-one-scale-for-all-three">Step 1. One scale for all three</h3>
+<h2 id="part-1">Part 1. Three reference directions <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. One scale for all three</h3>
 <ul>
 <li><strong>Ghost ball</strong> = where the cue ball is when it touches the <strong>object ball</strong> (the ball you want to pocket).</li>
 <li>The cue ball arrives along the <strong>aiming line</strong>. The object ball leaves at the <strong>cut angle</strong> c from that line.</li>
@@ -30,22 +30,22 @@
 <li>It always turns to the side away from the object ball.</li>
 <li>The <strong>tangent line</strong> (<a href="15-stun.html">15. Stun</a>, Step 5) is at 90° to the object ball&#39;s path → at 90° − c on this scale.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-scale.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-scale.svg" alt="One scale from the aiming line: 0° straight on, 180° straight back, on the side away from the object ball. For a 30° cut the tangent line sits at 90° − c = 60°." loading="lazy"></a><figcaption>Figure: One scale from the aiming line: 0° straight on, 180° straight back, on the side away from the object ball. For a 30° cut the tangent line sits at 90° − c = 60°.</figcaption></figure>
+<figure id="fig-19-scale"><a class="zoom" href="../img/19-scale.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-scale.svg" alt="One scale from the aiming line: 0° straight on, 180° straight back, on the side away from the object ball. For a 30° cut the tangent line sits at 90° − c = 60°." width="680" height="402" loading="lazy"></a><figcaption>Figure: One scale from the aiming line: 0° straight on, 180° straight back, on the side away from the object ball. For a 30° cut the tangent line sits at 90° − c = 60°.</figcaption></figure>
 
-<h3 id="step-2-every-path-starts-on-the-tangent-line">Step 2. Every path starts on the tangent line</h3>
+<h3 id="step-2">Step 2. Every path starts on the tangent line</h3>
 <ul>
 <li>The cue ball always leaves the object ball along the tangent line first.</li>
 <li>Stun (no spin) → it stays on that line.</li>
 <li><strong>Topspin</strong> → it curves forward of the line. <strong>Backspin</strong> → it curves back.</li>
 <li>→ Each rule below gives the final direction, after the curve.</li>
 </ul>
-<h3 id="step-3-stun-the-90-rule">Step 3. Stun → the 90° rule</h3>
+<h3 id="step-3">Step 3. Stun → the 90° rule</h3>
 <ul>
 <li>Stun at the hit → the cue ball stays on the tangent line, 90° from the object ball&#39;s path (sheet 15, Step 6).</li>
 <li>On our scale: 90° − c. Example: c = 30° → 60°.</li>
 <li>Speed does not change it.</li>
 </ul>
-<h3 id="step-4-rolling-the-30-rule">Step 4. Rolling → the 30° rule</h3>
+<h3 id="step-4">Step 4. Rolling → the 30° rule</h3>
 <ul>
 <li><strong>Ball-hit fraction</strong> = how much of the object ball the cue ball covers at the hit, as the shooter sees it.</li>
 <li><strong>Half-ball hit</strong> (center of the cue ball aimed at the object ball&#39;s edge) = 1/2-ball = a 30° cut. 1/4-ball ≈ 48.6°. 3/4-ball ≈ 14.5°.</li>
@@ -53,9 +53,9 @@
 <li>That direction is the <strong>natural angle</strong>.</li>
 <li>The rule holds only for a rolling cue ball (<a href="16-follow.html">16. Follow</a>).</li>
 </ul>
-<figure><a class="zoom" href="../img/19-natural-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-natural-angle.svg" alt="Rolling cue ball at a 3/4-, 1/2- and 1/4-ball hit: it leaves at about 28°, 34° and 27°, all close to 30°." loading="lazy"></a><figcaption>Figure: Rolling cue ball at a 3/4-, 1/2- and 1/4-ball hit: it leaves at about 28°, 34° and 27°, all close to 30°.</figcaption></figure>
+<figure id="fig-19-natural-angle"><a class="zoom" href="../img/19-natural-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-natural-angle.svg" alt="Rolling cue ball at a 3/4-, 1/2- and 1/4-ball hit: it leaves at about 28°, 34° and 27°, all close to 30°." width="204000" height="171505" loading="lazy"></a><figcaption>Figure: Rolling cue ball at a 3/4-, 1/2- and 1/4-ball hit: it leaves at about 28°, 34° and 27°, all close to 30°.</figcaption></figure>
 
-<h3 id="step-5-why-one-number-covers-so-many-cuts">Step 5. Why one number covers so many cuts</h3>
+<h3 id="step-5">Step 5. Why one number covers so many cuts</h3>
 <ul>
 <li>Full hit (c = 0) → the cue ball follows straight on: 0°.</li>
 <li>Very thin hit → the cue ball hardly changes direction: close to 0° again.</li>
@@ -63,24 +63,24 @@
 <li>→ Near a peak a curve is flat: the cut changes a lot, the cue ball&#39;s direction hardly at all.</li>
 <li>Finer numbers: about 34° near a half-ball hit, about 27° near 1/4-ball and 3/4-ball. 30° is the average.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-rolling-graph.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-rolling-graph.svg" alt="Rolling cue ball: from 3/4-ball to 1/4-ball it turns only between about 27° and 34°." loading="lazy"></a><figcaption>Figure: Rolling cue ball: from 3/4-ball to 1/4-ball it turns only between about 27° and 34°.</figcaption></figure>
+<figure id="fig-19-rolling-graph"><a class="zoom" href="../img/19-rolling-graph.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-rolling-graph.svg" alt="Rolling cue ball: from 3/4-ball to 1/4-ball it turns only between about 27° and 34°." width="750" height="466" loading="lazy"></a><figcaption>Figure: Rolling cue ball: from 3/4-ball to 1/4-ball it turns only between about 27° and 34°.</figcaption></figure>
 
-<h3 id="step-6-backspin-3-times-the-angle">Step 6. Backspin → 3 times the angle</h3>
+<h3 id="step-6">Step 6. Backspin → 3 times the angle</h3>
 <ul>
 <li>Good-action draw, c up to about 40° → the cue ball comes back 3 × c off its incoming line → <a href="17-draw.html">17. Draw</a>, Steps 13 and 14.</li>
 <li>On our scale: 180° − 3c.</li>
 <li>Half-ball hit, side by side: rolling about 34°, stun 60°, good-action draw 90°.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-three-paths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-three-paths.svg" alt="Half-ball hit: rolling about 34° (the 30° rule's natural angle, at its largest), stun 60°, good-action draw 90°, measured from the aiming line." loading="lazy"></a><figcaption>Figure: Half-ball hit: rolling about 34° (the 30° rule&#39;s natural angle, at its largest), stun 60°, good-action draw 90°, measured from the aiming line.</figcaption></figure>
+<figure id="fig-19-three-paths"><a class="zoom" href="../img/19-three-paths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-three-paths.svg" alt="Half-ball hit: rolling about 34° (the 30° rule's natural angle, at its largest), stun 60°, good-action draw 90°, measured from the aiming line." width="686" height="488" loading="lazy"></a><figcaption>Figure: Half-ball hit: rolling about 34° (the 30° rule&#39;s natural angle, at its largest), stun 60°, good-action draw 90°, measured from the aiming line.</figcaption></figure>
 
-<h2 id="part-2-seeing-the-natural-angle-the-peace-sign">Part 2. Seeing the natural angle: the peace sign <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-your-hand-is-a-30-gauge">Step 7. Your hand is a 30° gauge</h3>
+<h2 id="part-2">Part 2. Seeing the natural angle: the peace sign <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. Your hand is a 30° gauge</h3>
 <ul>
 <li><strong>Peace sign</strong> = index finger and middle finger spread in a V.</li>
 <li>Held firm but relaxed, the V is close to 30° for most people.</li>
 <li>Check yours against a printed 30° template or a 30-60-90 drafting triangle.</li>
 </ul>
-<h3 id="step-8-where-to-put-it">Step 8. Where to put it</h3>
+<h3 id="step-8">Step 8. Where to put it</h3>
 <ul>
 <li>Lay one finger along the aiming line, pointing the way the cue ball travels.</li>
 <li>Put that finger&#39;s middle knuckle on the aiming line, level with the object ball&#39;s center.</li>
@@ -88,25 +88,25 @@
 <li>Half-ball hit: the aiming line passes the object ball&#39;s outer edge → the knuckle sits right over that edge.</li>
 <li>To sight along the second finger, move your head and keep the hand still. Or lay your cue over that finger.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-peace-sign.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-peace-sign.svg" alt="Peace sign, right hand seen from above: the index finger on the aiming line, its middle knuckle over the object ball's edge; the middle finger points where a rolling cue ball goes." loading="lazy"></a><figcaption>Figure: Peace sign, right hand seen from above: the index finger on the aiming line, its middle knuckle over the object ball&#39;s edge; the middle finger points where a rolling cue ball goes.</figcaption></figure>
+<figure id="fig-19-peace-sign"><a class="zoom" href="../img/19-peace-sign.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-peace-sign.svg" alt="Peace sign, right hand seen from above: the index finger on the aiming line, its middle knuckle over the object ball's edge; the middle finger points where a rolling cue ball goes." width="230" height="149" loading="lazy"></a><figcaption>Figure: Peace sign, right hand seen from above: the index finger on the aiming line, its middle knuckle over the object ball&#39;s edge; the middle finger points where a rolling cue ball goes.</figcaption></figure>
 
-<h3 id="step-9-fine-tuning">Step 9. Fine tuning</h3>
+<h3 id="step-9">Step 9. Fine tuning</h3>
 <ul>
 <li>Near a half-ball hit → stretch the V a little, toward 34°.</li>
 <li>Near a 1/4-ball or a 3/4-ball hit → relax it a little, toward 27°.</li>
 <li>A half-ball hit is easy to spot: the aiming line runs through the edge of the object ball.</li>
 </ul>
-<h3 id="step-10-first-use-read-the-shot-before-you-shoot">Step 10. First use: read the shot before you shoot</h3>
+<h3 id="step-10">Step 10. First use: read the shot before you shoot</h3>
 <ul>
 <li>The second finger points into a <strong>pocket</strong> → a rolling cue ball will scratch.</li>
 <li>Fix: a lower tip (not fully rolling) or draw → the cue ball leaves at a wider angle.</li>
 <li>The tangent line points into a pocket → a stun shot will scratch → use follow or draw.</li>
 <li>Same check: will the cue ball hit a <strong>cluster</strong> (balls close together), pass between balls, reach position? → <a href="20-cue-ball-control.html">20. Cue Ball Control</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-natural-scratch.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-natural-scratch.svg" alt="The rolling path (about 30°) points into a pocket: scratch. A lower tip or draw sends the cue ball wider." loading="lazy"></a><figcaption>Figure: The rolling path (about 30°) points into a pocket: scratch. A lower tip or draw sends the cue ball wider.</figcaption></figure>
+<figure id="fig-19-natural-scratch"><a class="zoom" href="../img/19-natural-scratch.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-natural-scratch.svg" alt="The rolling path (about 30°) points into a pocket: scratch. A lower tip or draw sends the cue ball wider." width="566" height="547" loading="lazy"></a><figcaption>Figure: The rolling path (about 30°) points into a pocket: scratch. A lower tip or draw sends the cue ball wider.</figcaption></figure>
 
-<h2 id="part-3-what-moves-the-lines">Part 3. What moves the lines <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-11-speed-shifts-the-path-not-its-angle">Step 11. Speed shifts the path, not its angle</h3>
+<h2 id="part-3">Part 3. What moves the lines <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-11">Step 11. Speed shifts the path, not its angle</h3>
 <ul>
 <li>Stun: speed changes nothing (Step 3).</li>
 <li>Rolling or draw: more speed → the cue ball stays on the tangent line longer before it curves.</li>
@@ -114,9 +114,9 @@
 <li>→ Slide your peace sign along the tangent line: slow, no shift; medium, about ½ <strong>diamond</strong> (mark on the rail); fast, about 1 diamond.</li>
 <li>These amounts depend on the table and the exact speed → learn them by practice.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-speed-shift.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-speed-shift.svg" alt="More speed keeps the cue ball on the tangent line longer: the path moves parallel, not its angle (slow: none, medium: about 1/2 diamond, fast: about 1)." loading="lazy"></a><figcaption>Figure: More speed keeps the cue ball on the tangent line longer: the path moves parallel, not its angle (slow: none, medium: about 1/2 diamond, fast: about 1).</figcaption></figure>
+<figure id="fig-19-speed-shift"><a class="zoom" href="../img/19-speed-shift.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-speed-shift.svg" alt="More speed keeps the cue ball on the tangent line longer: the path moves parallel, not its angle (slow: none, medium: about 1/2 diamond, fast: about 1)." width="525" height="507" loading="lazy"></a><figcaption>Figure: More speed keeps the cue ball on the tangent line longer: the path moves parallel, not its angle (slow: none, medium: about 1/2 diamond, fast: about 1).</figcaption></figure>
 
-<h3 id="step-12-a-slightly-fuller-or-thinner-hit">Step 12. A slightly fuller or thinner hit</h3>
+<h3 id="step-12">Step 12. A slightly fuller or thinner hit</h3>
 <ul>
 <li><strong>Cheating the pocket</strong> = sending the object ball to one side of the pocket on purpose → a slightly different cut angle c.</li>
 <li>Stun: the tangent line turns by the same amount (90° − c).</li>
@@ -124,9 +124,9 @@
 <li>Draw: the change is tripled (3 × c) → a small aim error sends the cue ball far off.</li>
 <li>→ For a <strong>carom</strong> (the cue ball goes off one ball into another) he prefers the rolling shot when possible.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-fuller-thinner.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-fuller-thinner.svg" alt="The same half-ball shot hit 5° fuller (25° cut instead of 30°): the stun line moves the same 5°, the rolling path less than 1°, the good-action draw path 15°." loading="lazy"></a><figcaption>Figure: The same half-ball shot hit 5° fuller (25° cut instead of 30°): the stun line moves the same 5°, the rolling path less than 1°, the good-action draw path 15°.</figcaption></figure>
+<figure id="fig-19-fuller-thinner"><a class="zoom" href="../img/19-fuller-thinner.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-fuller-thinner.svg" alt="The same half-ball shot hit 5° fuller (25° cut instead of 30°): the stun line moves the same 5°, the rolling path less than 1°, the good-action draw path 15°." width="530" height="523" loading="lazy"></a><figcaption>Figure: The same half-ball shot hit 5° fuller (25° cut instead of 30°): the stun line moves the same 5°, the rolling path less than 1°, the good-action draw path 15°.</figcaption></figure>
 
-<h3 id="step-13-between-the-references-tweeners">Step 13. Between the references: tweeners</h3>
+<h3 id="step-13">Step 13. Between the references: tweeners</h3>
 <ul>
 <li><strong>Tweener</strong> = less topspin than rolling, or less backspin than good-action draw → the cue ball goes between the two nearest reference directions.</li>
 <li>About half of rolling topspin → between the tangent line and the natural angle.</li>
@@ -134,9 +134,9 @@
 <li>→ He aims the tip about 40% of the way down from the stun height to the good-action height.</li>
 <li>There is no formula: he says the only way to get the feel is a lot of practice.</li>
 </ul>
-<figure><a class="zoom" href="../img/19-tweener.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-tweener.svg" alt="Tweener draw: the path lies about 40% of the way from the stun line to the good-action line, and the tip about 40% of the way down from stun height to good-action height." loading="lazy"></a><figcaption>Figure: Tweener draw: the path lies about 40% of the way from the stun line to the good-action line, and the tip about 40% of the way down from stun height to good-action height.</figcaption></figure>
+<figure id="fig-19-tweener"><a class="zoom" href="../img/19-tweener.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-tweener.svg" alt="Tweener draw: the path lies about 40% of the way from the stun line to the good-action line, and the tip about 40% of the way down from stun height to good-action height." width="204000" height="99639" loading="lazy"></a><figcaption>Figure: Tweener draw: the path lies about 40% of the way from the stun line to the good-action line, and the tip about 40% of the way down from stun height to good-action height.</figcaption></figure>
 
-<h3 id="step-14-outside-the-1-4-to-3-4-range">Step 14. Outside the 1/4 to 3/4 range</h3>
+<h3 id="step-14">Step 14. Outside the 1/4 to 3/4 range</h3>
 <ul>
 <li>Rolling, fuller than 3/4-ball → the cue ball deflects about 3 × the cut angle (closer to 2.5 ×).</li>
 <li>Rolling, thinner than 1/4-ball → about 70% of the angle from the aiming line to the tangent line.</li>
@@ -144,16 +144,16 @@
 <li>On our scale the thin-hit rule is about 0.7 × (90° − c).</li>
 <li>Speed still shifts these paths along the tangent line (Step 11).</li>
 </ul>
-<figure><a class="zoom" href="../img/19-outside-range.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-outside-range.svg" alt="Rolling cue ball outside the 1/4- to 3/4-ball range: at a 6° cut it turns about 14° (about 2.5 × c); at a 60° cut about 21°, 0.7 of the 30° to the tangent line." loading="lazy"></a><figcaption>Figure: Rolling cue ball outside the 1/4- to 3/4-ball range: at a 6° cut it turns about 14° (about 2.5 × c); at a 60° cut about 21°, 0.7 of the 30° to the tangent line.</figcaption></figure>
+<figure id="fig-19-outside-range"><a class="zoom" href="../img/19-outside-range.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/19-outside-range.svg" alt="Rolling cue ball outside the 1/4- to 3/4-ball range: at a 6° cut it turns about 14° (about 2.5 × c); at a 60° cut about 21°, 0.7 of the 30° to the tangent line." width="204000" height="86652" loading="lazy"></a><figcaption>Figure: Rolling cue ball outside the 1/4- to 3/4-ball range: at a 6° cut it turns about 14° (about 2.5 × c); at a 60° cut about 21°, 0.7 of the 30° to the tangent line.</figcaption></figure>
 
-<h3 id="step-15-stun-or-roll-which-one-to-plan-with">Step 15. Stun or roll: which one to plan with</h3>
+<h3 id="step-15">Step 15. Stun or roll: which one to plan with</h3>
 <ul>
 <li>Stun: the direction does not depend on speed. But the aim must be very exact: very little room for error.</li>
 <li>Roll: the direction forgives aim errors, and rolling is easy to guarantee: slow speed, distance, or a high tip.</li>
 <li>The cost of roll: the path shifts with speed (Step 11). Small at slow speed, large at fast speed.</li>
 <li>Sidespin does not move the tangent line for a given contact point. Its main use: changing the bounce off a <strong>rail</strong> (cushion) → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Very slow shots.</strong> At very slow speed a rolling cue ball deflects a little more than the natural angle: more friction between the balls takes away more topspin. → <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">video</a></li>
 <li><strong>Narrowing the natural angle.</strong> A slightly fuller hit plus inside sidespin makes the follow angle a little smaller. → <a href="https://drdavepoolinfo.com/faq/sidespin/inside/" target="_blank" rel="noopener">inside spin</a>, <a href="https://drdavepoolinfo.com/faq/30-90-rules/sidespin/" target="_blank" rel="noopener">sidespin effects</a></li>
@@ -168,14 +168,14 @@
 <li><strong>More on the half-ball hit.</strong> For example: on a hit a hair thinner than half-ball, the two balls leave at equal angles and equal speeds. → <a href="https://drdavepoolinfo.com/faq/30-90-rules/half-ball-gems/" target="_blank" rel="noopener">half-ball hit gems</a>, <a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">video</a></li>
 <li><strong>Proofs and plots.</strong> → <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-1.pdf" target="_blank" rel="noopener">90° rule proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-3.pdf" target="_blank" rel="noopener">30° rule proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-13.pdf" target="_blank" rel="noopener">carom angle approximations</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Three lines, one shot.</strong> Set up a half-ball hit and mark the ball positions. Predict the stun, rolling and good-action draw directions and mark each on the rail. Then shoot all three. (<a href="https://youtu.be/cnHxYvYZ2S0" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Scratch on purpose.</strong> Object ball on the foot spot, cue ball anywhere you like. Use the peace sign to find the place from which a rolling half-ball hit scratches in the corner pocket. Goal: 10 in a row. (<a href="https://youtu.be/yr8jGPcyQ1M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Wagon wheel, fixed cue ball.</strong> From one spot, pocket the object ball in the side pocket with a half-ball hit and send the cue ball to each target ball along the rails. Picture the three reference lines first. (<a href="https://drdavepoolinfo.com/resource_files/Wagon_Wheel_fixed_CB.pdf" target="_blank" rel="noopener">drill sheet</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Calibrate your hand.</strong> Print the template and learn the 30°, 34° and 27° spreads. (<a href="https://drdavepoolinfo.com/resource_files/30-degree-rule_angle_templates.pdf" target="_blank" rel="noopener">template</a>, <a href="https://youtu.be/NQcnKwOk0fg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Half-ball hit. Measured from the aiming line, where does the cue ball go with a rolling ball, with stun, and with good-action draw?</li>
 <li>At slow speed your peace sign says a rolling cue ball will just miss a ball. You decide to hit the same shot hard. Is the prediction still good?</li>

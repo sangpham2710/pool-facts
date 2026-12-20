@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>02. Fundamentals · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>They come first: in his Pyramid of Progress they are the bottom layer, and every other skill is built on top → <a href="05-advice.html">05. Advice</a>.</li>
 <li>This sheet is the map: how the fundamentals depend on each other, what he ranks highest, and how to find your own faults. Sheets 06 to 12 teach each one in full.</li>
 </ul>
-<h2 id="part-1-one-shot-three-links">Part 1. One shot, three links <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-every-shot-is-three-links">Step 1. Every shot is three links</h3>
+<h2 id="part-1">Part 1. One shot, three links <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Every shot is three links</h3>
 <ul>
 <li><strong>Shot line</strong> = the line the <strong>cue</strong> (the stick) must point along for the shot to work.</li>
 <li>Link 1, see: you see the shot line correctly.</li>
@@ -30,7 +30,7 @@
 <li>Link 3, deliver: the cue moves straight along that line, at the chosen speed.</li>
 <li>→ The cue ball does what you planned only if all three links hold.</li>
 </ul>
-<h3 id="step-2-an-early-error-cannot-be-repaired-later">Step 2. An early error cannot be repaired later</h3>
+<h3 id="step-2">Step 2. An early error cannot be repaired later</h3>
 <ul>
 <li>Each link works with what the link before it produced.</li>
 <li>See the wrong line → align the cue to the wrong line → even a perfectly straight delivery sends the ball wrong.</li>
@@ -38,9 +38,9 @@
 <li>→ The links are done in this order on every shot. That fixed order is the <strong>pre-shot routine</strong> → <a href="09-pre-shot-routine.html">09. Pre-shot routine</a>.</li>
 <li>→ When something is off, check the earliest link first.</li>
 </ul>
-<figure><a class="zoom" href="../img/02-three-links.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/02-three-links.svg" alt="Three links in a fixed order: an error in an earlier link is carried into the later ones." loading="lazy"></a><figcaption>Figure: Three links in a fixed order: an error in an earlier link is carried into the later ones.</figcaption></figure>
+<figure id="fig-02-three-links"><a class="zoom" href="../img/02-three-links.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/02-three-links.svg" alt="Three links in a fixed order: an error in an earlier link is carried into the later ones." width="750" height="261" loading="lazy"></a><figcaption>Figure: Three links in a fixed order: an error in an earlier link is carried into the later ones.</figcaption></figure>
 
-<h3 id="step-3-link-1-seeing-vision-center-and-aiming">Step 3. Link 1, seeing: vision center and aiming</h3>
+<h3 id="step-3">Step 3. Link 1, seeing: vision center and aiming</h3>
 <ul>
 <li><strong>Vision center</strong> = your own head position, relative to the cue, from which you see the line of a shot correctly → <a href="11-eyes.html">11. Eyes</a>.</li>
 <li>It is different for each person, and not always tied to which eye is dominant.</li>
@@ -48,9 +48,9 @@
 <li><strong>Aiming</strong> = finding the shot line that sends the <strong>object ball</strong> (the ball you want to pocket) to the pocket → <a href="12-aiming.html">12. Aiming</a>.</li>
 <li>Aim while standing: from higher up, the angle and the line are much easier to see than from down on the shot.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-parallax.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-parallax.svg" alt="The same straight shot from three head positions: only from the vision center does it look straight." loading="lazy"></a><figcaption>Figure: The same straight shot from three head positions: only from the vision center does it look straight.</figcaption></figure>
+<figure id="fig-11-parallax"><a class="zoom" href="../img/11-parallax.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-parallax.svg" alt="The same straight shot from three head positions: only from the vision center does it look straight." width="308000" height="149398" loading="lazy"></a><figcaption>Figure: The same straight shot from three head positions: only from the vision center does it look straight.</figcaption></figure>
 
-<h3 id="step-4-link-2-aligning-stance-and-bridge">Step 4. Link 2, aligning: stance and bridge</h3>
+<h3 id="step-4">Step 4. Link 2, aligning: stance and bridge</h3>
 <ul>
 <li><strong>Stance</strong> = how you place your feet and body → <a href="06-stance.html">06. Stance</a>.</li>
 <li>Its main purpose: get the head in the right place, and allow consistent, accurate cue motion.</li>
@@ -58,9 +58,9 @@
 <li><strong>Bridge</strong> = the front hand that supports the cue. It gives the cue its line and its stability → <a href="08-bridge.html">08. Bridge</a>.</li>
 <li>Link 2 ends with a check: cue still, tip close to the cue ball, eyes moving slowly between the two balls.</li>
 </ul>
-<figure><a class="zoom" href="../img/06-three-jobs.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/06-three-jobs.svg" alt="From above: cue on the shot line, vision center over the cue, and the grip arm free to stroke straight." loading="lazy"></a><figcaption>Figure: From above: cue on the shot line, vision center over the cue, and the grip arm free to stroke straight.</figcaption></figure>
+<figure id="fig-06-three-jobs"><a class="zoom" href="../img/06-three-jobs.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/06-three-jobs.svg" alt="From above: cue on the shot line, vision center over the cue, and the grip arm free to stroke straight." width="600" height="377" loading="lazy"></a><figcaption>Figure: From above: cue on the shot line, vision center over the cue, and the grip arm free to stroke straight.</figcaption></figure>
 
-<h3 id="step-5-link-3-delivering-grip-and-stroke">Step 5. Link 3, delivering: grip and stroke</h3>
+<h3 id="step-5">Step 5. Link 3, delivering: grip and stroke</h3>
 <ul>
 <li><strong>Grip</strong> = how the back hand holds the cue. It delivers the cue to the cue ball, and stays relaxed throughout → <a href="07-grip.html">07. Grip</a>.</li>
 <li><strong>Stroke</strong> = the cue&#39;s motion that sends the cue ball → <a href="10-stroke.html">10. Stroke</a>.</li>
@@ -68,10 +68,10 @@
 <li>His recommended type: the <strong>pendulum stroke</strong>, where shoulder and elbow stay still.</li>
 <li>Head and body stay still during and after the shot: &quot;be a relaxed statue&quot;.</li>
 </ul>
-<figure><a class="zoom" href="../img/01-body.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/01-body.svg" alt="Links 2 and 3 in one picture: stance and bridge hold the cue on the line; grip and stroke deliver it." loading="lazy"></a><figcaption>Figure: Links 2 and 3 in one picture: stance and bridge hold the cue on the line; grip and stroke deliver it.</figcaption></figure>
+<figure id="fig-01-body"><a class="zoom" href="../img/01-body.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/01-body.svg" alt="Links 2 and 3 in one picture: stance and bridge hold the cue on the line; grip and stroke deliver it." width="740" height="456" loading="lazy"></a><figcaption>Figure: Links 2 and 3 in one picture: stance and bridge hold the cue on the line; grip and stroke deliver it.</figcaption></figure>
 
-<h2 id="part-2-best-practices-and-priorities">Part 2. Best practices and priorities <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-6-a-best-practice-is-a-default-judged-by-results">Step 6. A best practice is a default, judged by results</h3>
+<h2 id="part-2">Part 2. Best practices and priorities <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-6">Step 6. A best practice is a default, judged by results</h3>
 <ul>
 <li><strong>Best practice</strong> = a generally recommended way of doing something, because it gives most people better accuracy and consistency.</li>
 <li>It is not a law: &quot;textbook&quot; fundamentals are not required for everyone to play at a high level.</li>
@@ -79,7 +79,7 @@
 <li>Accurate and consistent already → no reason to change. Trouble with either → try the best practices.</li>
 <li>Top players keep moving toward them over time: most now play with the chin very close to the cue.</li>
 </ul>
-<h3 id="step-7-his-short-list-sorted-by-link">Step 7. His short list, sorted by link</h3>
+<h3 id="step-7">Step 7. His short list, sorted by link</h3>
 <ul>
 <li>Seeing: vision center always aligned properly; a consistent, purposeful pre-shot routine; cue still and eyes quiet while you check alignment and aim.</li>
 <li>Aligning, stance: stable, comfortable, and with <strong>clearance</strong> (room for the stroke to pass the body).</li>
@@ -87,7 +87,7 @@
 <li>Delivering: grip relaxed for the entire stroke; no rush between back stroke and forward stroke; no elbow drop into the ball.</li>
 <li>Throughout: stay down, with head and body still during the stroke; no more speed than the shot needs.</li>
 </ul>
-<h3 id="step-8-what-he-ranks-highest">Step 8. What he ranks highest</h3>
+<h3 id="step-8">Step 8. What he ranks highest</h3>
 <ul>
 <li>Accurate, consistent visual alignment: &quot;the most important fundamental of pool&quot;.</li>
 <li>Aiming while standing: &quot;the most important thing pros do when they aim&quot;. He says it may be what helped his own game most.</li>
@@ -95,8 +95,8 @@
 <li>Fun and a strong mental game: &quot;two of the most important FUNdaMENTALs&quot;. Solid fundamentals → playing well → more fun and confidence → <a href="32-mental.html">32. Mental game</a>.</li>
 <li>→ The first two both belong to Link 1. That fits Step 2: seeing comes first.</li>
 </ul>
-<h2 id="part-3-finding-your-own-faults">Part 3. Finding your own faults <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-9-common-faults-in-seeing-and-aligning">Step 9. Common faults in seeing and aligning</h3>
+<h2 id="part-3">Part 3. Finding your own faults <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-9">Step 9. Common faults in seeing and aligning</h3>
 <ul>
 <li>Head off your vision center → the line looks right but is wrong → misses, most of all on long shots.</li>
 <li>Head too high → you cannot see both balls, the line and the tip without moving head and eyes a lot.</li>
@@ -104,7 +104,7 @@
 <li>Cue and eyes moving while you check → the eyes get no time to focus. Check with the cue still.</li>
 <li>Back of the cue raised → a slightly off-center hit sends the cue ball off line. A sloppy bridge → the cue is guided badly.</li>
 </ul>
-<h3 id="step-10-common-faults-in-delivering-and-one-in-choosing">Step 10. Common faults in delivering, and one in choosing</h3>
+<h3 id="step-10">Step 10. Common faults in delivering, and one in choosing</h3>
 <ul>
 <li>Grip tightens during the stroke → the tip moves down → on low hits, a <strong>miscue</strong> (the tip slips off the ball).</li>
 <li>A jerked change from back stroke to forward stroke → it usually brings unwanted body motion.</li>
@@ -112,9 +112,9 @@
 <li>Head or body moves during the shot → often a miss. Stay down and still after it, and you cannot have moved during it.</li>
 <li><strong>Sidespin</strong> (hitting the cue ball left or right of center) when the shot does not need it → extra risk of missing, for nothing → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/10-elbow-drop.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/10-elbow-drop.svg" alt="Shoulder moves and elbow drops before the hit: the cue pivots on the bridge and the tip hits higher than aimed." loading="lazy"></a><figcaption>Figure: Shoulder moves and elbow drops before the hit: the cue pivots on the bridge and the tip hits higher than aimed.</figcaption></figure>
+<figure id="fig-10-elbow-drop"><a class="zoom" href="../img/10-elbow-drop.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/10-elbow-drop.svg" alt="Shoulder moves and elbow drops before the hit: the cue pivots on the bridge and the tip hits higher than aimed." width="835" height="314" loading="lazy"></a><figcaption>Figure: Shoulder moves and elbow drops before the hit: the cue pivots on the bridge and the tip hits higher than aimed.</figcaption></figure>
 
-<h3 id="step-11-the-stop-shot-test-reading-the-result">Step 11. The stop-shot test: reading the result</h3>
+<h3 id="step-11">Step 11. The stop-shot test: reading the result</h3>
 <ul>
 <li><strong>Stop shot</strong> = a straight shot where the cue ball should stop dead at the hit → <a href="15-stun.html">15. Stun</a>. It stops → seeing, tip position and aim were right.</li>
 <li>It drifts to the same side every time → your head is probably not at your vision center.</li>
@@ -122,11 +122,11 @@
 <li>It spins sideways → the tip was off center. It comes back or rolls on a little → tip height or speed was off.</li>
 <li>Stay down and look at the cue: tip finished to one side, though the aim looked right → you steered the stroke.</li>
 </ul>
-<figure><a class="zoom" href="../img/02-stop-shot-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/02-stop-shot-test.svg" alt="Stop-shot test on the diagonal: object ball halfway to the pocket, both spots marked, and a mark where the tip should finish." loading="lazy"></a><figcaption>Figure: Stop-shot test on the diagonal: object ball halfway to the pocket, both spots marked, and a mark where the tip should finish.</figcaption></figure>
+<figure id="fig-02-stop-shot-test"><a class="zoom" href="../img/02-stop-shot-test.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/02-stop-shot-test.svg" alt="Stop-shot test on the diagonal: object ball halfway to the pocket, both spots marked, and a mark where the tip should finish." width="826" height="563" loading="lazy"></a><figcaption>Figure: Stop-shot test on the diagonal: object ball halfway to the pocket, both spots marked, and a mark where the tip should finish.</figcaption></figure>
 
-<figure><a class="zoom" href="../img/11-stop-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-stop-pattern.svg" alt="Ten stop shots: random spread is normal; misses always to one side point to the head." loading="lazy"></a><figcaption>Figure: Ten stop shots: random spread is normal; misses always to one side point to the head.</figcaption></figure>
+<figure id="fig-11-stop-pattern"><a class="zoom" href="../img/11-stop-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-stop-pattern.svg" alt="Ten stop shots: random spread is normal; misses always to one side point to the head." width="205000" height="176595" loading="lazy"></a><figcaption>Figure: Ten stop shots: random spread is normal; misses always to one side point to the head.</figcaption></figure>
 
-<h3 id="step-12-the-check-sheet-and-a-diagnosis-after-every-miss">Step 12. The check-sheet, and a diagnosis after every miss</h3>
+<h3 id="step-12">Step 12. The check-sheet, and a diagnosis after every miss</h3>
 <ul>
 <li>His check-sheet turns the best practices into yes/no lines. Each &quot;no&quot; is a flaw to diagnose and fix.</li>
 <li>Its groups: cue and tip, grip, hand bridge, <strong>mechanical bridge</strong> (a bridge on a stick), pre-shot routine, stance, alignment, stroke preparation, stroke execution.</li>
@@ -134,7 +134,7 @@
 <li>His ranking of causes: most misses come from not aiming with enough care; a poor stroke is also common.</li>
 <li>Some faults you cannot see in yourself: record yourself on video, or ask an instructor → <a href="05-advice.html">05. Advice</a>.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Speed by stroke length.</strong> For a slower shot, pull back less and speed up in the same smooth way. He calls this probably his most useful speed-control advice. → <a href="18-speed.html">18. Speed control</a>, <a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a></li>
 <li><strong>Where the cue ball goes.</strong> The 90° rule, the 30° rule and the 3-times-the-angle system: learning them is one of the seven changes that helped his game most. → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>, <a href="https://youtu.be/7SBpDMnyAdw" target="_blank" rel="noopener">video</a></li>
@@ -149,13 +149,13 @@
 <li><strong>What feels natural.</strong> It is not always what works best. → <a href="05-advice.html">05. Advice</a></li>
 <li><strong>&quot;Most important&quot;, more than once.</strong> He gives that title to visual alignment in one video and to having fun in another. Step 8 lists them all. → <a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">mental game video</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Stop-shot test.</strong> Put the two balls on the table&#39;s diagonal, object ball halfway between cue ball and pocket, and mark both spots. Shoot stop shots. Goal: at least 10 in a row with the cue ball stopping within one ball of where it hit the object ball. Stay down after each one and read the result with Step 11. Shoot many and look for a pattern. (<a href="https://youtu.be/IvEYuRUpI8A" target="_blank" rel="noopener">stance and stroke video</a>, <a href="https://youtu.be/5vgY89yDrjE" target="_blank" rel="noopener">vision center video</a>)</li>
 <li><strong>Check-sheet session.</strong> Fill in the date and go through the sheet line by line, yes or no. A mirror in front of you, or a video of yourself, shows what you cannot feel. (<a href="https://drdavepoolinfo.com/resource_files/fundamentals_check_list.pdf" target="_blank" rel="noopener">check-sheet</a>, <a href="https://youtu.be/Uqw5sCEx190" target="_blank" rel="noopener">mirror: perfect stance video</a>, <a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">recording yourself: mental game video</a>)</li>
 <li><strong>Miss, diagnose, repeat.</strong> In practice, when you miss: diagnose what happened, then play the same shot again. Do not stop when you make it once; stop when you make it almost every time. (<a href="https://youtu.be/eac6OQxOL2w" target="_blank" rel="noopener">mental game video</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Your stroke is straight and repeatable. On straight shots the cue ball still goes right every time, though each shot looks perfectly straight to you. Which link is broken, and why can a better stroke not fix it?</li>
 <li>A friend has an odd-looking stroke, but it is accurate and consistent in direction and speed. Should they switch to the textbook stroke? Why?</li>

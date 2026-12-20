@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>11. Eyes and vision · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>Two questions: where must your head be to see the line correctly, and where should your eyes look at each moment?</li>
 <li>Dr. Dave calls accurate and consistent visual alignment probably one of the most important fundamentals of pool.</li>
 </ul>
-<h2 id="part-1-why-head-position-matters">Part 1. Why head position matters <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-what-looks-straight-depends-on-where-your-head-is">Step 1. What looks straight depends on where your head is</h3>
+<h2 id="part-1">Part 1. Why head position matters <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. What looks straight depends on where your head is</h3>
 <ul>
 <li>Each eye sees the line of the <strong>cue</strong> (the stick) from its own side: two different pictures. This effect is called <strong>parallax</strong>.</li>
 <li>The brain fuses the two pictures into one. That one picture changes when the head moves sideways.</li>
@@ -30,9 +30,9 @@
 <li>Head too far left → the tip looks right of center, and the cue looks aimed to the left.</li>
 <li>Head too far right → the mirror image.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-parallax.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-parallax.svg" alt="The same straight shot from three head positions: only from the vision center does it look straight." loading="lazy"></a><figcaption>Figure: The same straight shot from three head positions: only from the vision center does it look straight.</figcaption></figure>
+<figure id="fig-11-parallax"><a class="zoom" href="../img/11-parallax.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-parallax.svg" alt="The same straight shot from three head positions: only from the vision center does it look straight." width="308000" height="149398" loading="lazy"></a><figcaption>Figure: The same straight shot from three head positions: only from the vision center does it look straight.</figcaption></figure>
 
-<h3 id="step-2-you-fix-what-you-see-and-make-a-real-error">Step 2. You fix what you see, and make a real error</h3>
+<h3 id="step-2">Step 2. You fix what you see, and make a real error</h3>
 <ul>
 <li>You move the cue until the picture looks right.</li>
 <li>Head too far left → the tip ends up a little left of center, and the cue is pivoted a little to the right.</li>
@@ -40,9 +40,9 @@
 <li>→ The <strong>object ball</strong> (the ball you want to pocket) goes left. Head too far right → all of it mirrored.</li>
 <li>→ The shot looks straight to you and still misses, to the same side again and again.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-compensate.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-compensate.svg" alt="Head left: you set the tip left of center and pivot the cue right → cue ball right of the target, object ball left of the pocket." loading="lazy"></a><figcaption>Figure: Head left: you set the tip left of center and pivot the cue right → cue ball right of the target, object ball left of the pocket.</figcaption></figure>
+<figure id="fig-11-compensate"><a class="zoom" href="../img/11-compensate.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-compensate.svg" alt="Head left: you set the tip left of center and pivot the cue right → cue ball right of the target, object ball left of the pocket." width="204000" height="239509" loading="lazy"></a><figcaption>Figure: Head left: you set the tip left of center and pivot the cue right → cue ball right of the target, object ball left of the pocket.</figcaption></figure>
 
-<h3 id="step-3-the-vision-center">Step 3. The vision center</h3>
+<h3 id="step-3">Step 3. The vision center</h3>
 <ul>
 <li><strong>Vision center</strong> = the head position, relative to the cue, from which a straight, center-ball shot looks straight and the tip looks centered.</li>
 <li>Everybody has their own. For many people: the cue under the nose, centered between the eyes.</li>
@@ -50,9 +50,9 @@
 <li>Rule: put the vision center over the <strong>shot line</strong> (the line you aim along) on every shot, straight or cut.</li>
 <li>Same place every time → the brain learns to judge all shots from one viewpoint.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-vision-center.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-vision-center.svg" alt="Vision centers seen from above: cue under the nose, under one eye, or in between." loading="lazy"></a><figcaption>Figure: Vision centers seen from above: cue under the nose, under one eye, or in between.</figcaption></figure>
+<figure id="fig-11-vision-center"><a class="zoom" href="../img/11-vision-center.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-vision-center.svg" alt="Vision centers seen from above: cue under the nose, under one eye, or in between." width="775" height="323" loading="lazy"></a><figcaption>Figure: Vision centers seen from above: cue under the nose, under one eye, or in between.</figcaption></figure>
 
-<h3 id="step-4-it-is-not-the-dominant-eye">Step 4. It is not the dominant eye</h3>
+<h3 id="step-4">Step 4. It is not the dominant eye</h3>
 <ul>
 <li><strong>Dominant eye</strong> = the eye whose picture the brain favors over the other&#39;s.</li>
 <li>His words: &quot;Knowing your dominant eye, if you have one, is not important.&quot;</li>
@@ -60,8 +60,8 @@
 <li>The two are not necessarily related: he is right-eye dominant, yet his vision center has the cue centered between his eyes.</li>
 <li>&quot;Dominant eye over the cue&quot; might work for some; for most it is wrong. It usually fits an extremely dominant eye, or one seeing eye.</li>
 </ul>
-<h2 id="part-2-finding-your-vision-center-and-keeping-it">Part 2. Finding your vision center, and keeping it <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-5-first-build-a-line-you-know-is-straight">Step 5. First build a line you know is straight</h3>
+<h2 id="part-2">Part 2. Finding your vision center, and keeping it <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-5">Step 5. First build a line you know is straight</h3>
 <ul>
 <li>Put the cue ball and an object ball exactly on the line between the middle <strong>diamonds</strong> (rail marks) of both end <strong>rails</strong> (cushioned sides).</li>
 <li>To check them: close one eye, get low, and look over the tops of the balls. A ball off the line shows clearly.</li>
@@ -69,9 +69,9 @@
 <li>Now aim a straight shot your usual way. Then, head still, glance down: is the cue over the rail mark?</li>
 <li>Not over it, time after time → your head is not at your vision center.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-known-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-known-line.svg" alt="A known straight line: both balls on the line between the middle diamonds, with a mark under each and one on the near rail." loading="lazy"></a><figcaption>Figure: A known straight line: both balls on the line between the middle diamonds, with a mark under each and one on the near rail.</figcaption></figure>
+<figure id="fig-11-known-line"><a class="zoom" href="../img/11-known-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-known-line.svg" alt="A known straight line: both balls on the line between the middle diamonds, with a mark under each and one on the near rail." width="912" height="568" loading="lazy"></a><figcaption>Figure: A known straight line: both balls on the line between the middle diamonds, with a mark under each and one on the near rail.</figcaption></figure>
 
-<h3 id="step-6-hold-the-cue-move-the-head">Step 6. Hold the cue, move the head</h3>
+<h3 id="step-6">Step 6. Hold the cue, move the head</h3>
 <ul>
 <li>Lay the cue over the rail mark, with the tip at the center of the cue ball. Now it truly is on the line.</li>
 <li>Hold it still, with slight pressure down on the rail.</li>
@@ -79,9 +79,9 @@
 <li>Too far either way looks wrong. Make smaller and smaller moves until the picture looks perfect.</li>
 <li>→ That head position is your vision center. No shot is needed, so a bad stroke cannot spoil the result.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-head-sweep.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-head-sweep.svg" alt="Cue held still on the line; the head moves in smaller and smaller steps until it looks perfect." loading="lazy"></a><figcaption>Figure: Cue held still on the line; the head moves in smaller and smaller steps until it looks perfect.</figcaption></figure>
+<figure id="fig-11-head-sweep"><a class="zoom" href="../img/11-head-sweep.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-head-sweep.svg" alt="Cue held still on the line; the head moves in smaller and smaller steps until it looks perfect." width="470" height="464" loading="lazy"></a><figcaption>Figure: Cue held still on the line; the head moves in smaller and smaller steps until it looks perfect.</figcaption></figure>
 
-<h3 id="step-7-remember-it-and-use-it-on-every-shot">Step 7. Remember it, and use it on every shot</h3>
+<h3 id="step-7">Step 7. Remember it, and use it on every shot</h3>
 <ul>
 <li>At the vision center, glance down with the eyes only: note where the cue sits under nose and eyes.</li>
 <li>With a low <strong>stance</strong> (body position, <a href="06-stance.html">06. Stance</a>): note where the cue touches your chin. He touches chin to cue before every shot.</li>
@@ -89,8 +89,8 @@
 <li>Head held the same way → the vision center is the same at every head height and every shot distance.</li>
 <li>Keep it over the shot line the whole time: aiming while standing, and all the way down (<a href="09-pre-shot-routine.html">09. Pre-shot routine</a>, Steps 4 and 5).</li>
 </ul>
-<h2 id="part-3-where-to-look-and-when">Part 3. Where to look, and when <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-8-quiet-eyes">Step 8. Quiet eyes</h3>
+<h2 id="part-3">Part 3. Where to look, and when <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-8">Step 8. Quiet eyes</h3>
 <ul>
 <li><strong>Eye pattern</strong> = how you move your eyes before and during a shot.</li>
 <li><strong>Quiet eyes</strong> = focusing on one target with still eyes for a period of time.</li>
@@ -98,7 +98,7 @@
 <li>A pause gives the eyes time to settle and become quiet.</li>
 <li>→ Whatever pattern you use: quiet eyes while you line up the cue, and quiet eyes during the final stroke.</li>
 </ul>
-<h3 id="step-9-before-the-final-stroke-check-with-a-still-cue">Step 9. Before the final stroke: check with a still cue</h3>
+<h3 id="step-9">Step 9. Before the final stroke: check with a still cue</h3>
 <ul>
 <li>Going down into the stance: eyes on the target at the object ball. Look at the cue ball as the tip gets close.</li>
 <li>Cue still: look slowly back and forth between the two balls. Is the tip where you want it? Is the cue on the line?</li>
@@ -106,9 +106,9 @@
 <li>Stop at the cue ball. One more check of tip and line, with the cue still.</li>
 <li>Keep the tip close to the cue ball for these checks: the farther away it is, the bigger the error of Step 1.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-eye-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-eye-pattern.svg" alt="Where the eyes look, step by step, from going down to the final stroke." loading="lazy"></a><figcaption>Figure: Where the eyes look, step by step, from going down to the final stroke.</figcaption></figure>
+<figure id="fig-11-eye-pattern"><a class="zoom" href="../img/11-eye-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-eye-pattern.svg" alt="Where the eyes look, step by step, from going down to the final stroke." width="765" height="467" loading="lazy"></a><figcaption>Figure: Where the eyes look, step by step, from going down to the final stroke.</figcaption></figure>
 
-<h3 id="step-10-the-last-look-the-target-at-the-object-ball">Step 10. The last look: the target at the object ball</h3>
+<h3 id="step-10">Step 10. The last look: the target at the object ball</h3>
 <ul>
 <li>Before the final stroke, lock your eyes on the target at the object ball. Give them time to settle.</li>
 <li>&quot;The target&quot; = a point along the shot line, through to the center of the <strong>ghost ball</strong> (where the cue ball must be at contact → <a href="12-aiming.html">12. Aiming</a>).</li>
@@ -116,7 +116,7 @@
 <li>To follow the balls after the hit, move only the eyes.</li>
 <li>Switching the eyes during a pause at the end of the backstroke: only with a long pause, about 2 to 3 seconds.</li>
 </ul>
-<h3 id="step-11-error-result-fix">Step 11. Error → result → fix</h3>
+<h3 id="step-11">Step 11. Error → result → fix</h3>
 <ul>
 <li>Head where it feels natural, not at the tested vision center → misses to one side. Fix: Steps 5 to 7.</li>
 <li>Head turned or tilted, or brought onto the line from the side → hard to align the same way each time. Fix: square, level, straight down.</li>
@@ -124,8 +124,8 @@
 <li>No lock on the target before the final stroke → no still focus during the shot. Fix: Step 10.</li>
 <li>Head too high → head and eyes must move a lot between the two balls. Fix: a lower stance (<a href="06-stance.html">06. Stance</a>, Step 6).</li>
 </ul>
-<h2 id="part-4-finer-points">Part 4. Finer points <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-test-your-vision-center-with-stop-shots">Step 12. Test your vision center with stop shots</h3>
+<h2 id="part-4">Part 4. Finer points <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. Test your vision center with stop shots</h3>
 <ul>
 <li>Do this once you trust your stroke: a miss can also come from the stroke.</li>
 <li>Mark a long straight shot. Hit ten or more <strong>stop shots</strong> (the cue ball stops dead → <a href="15-stun.html">15. Stun</a>).</li>
@@ -133,9 +133,9 @@
 <li>Cue ball keeps going right, object ball left → head probably too far left → move it a little to the right. And the reverse.</li>
 <li>Some random error is normal. Only a pattern to one side points to the head.</li>
 </ul>
-<figure><a class="zoom" href="../img/11-stop-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-stop-pattern.svg" alt="Ten stop shots: random spread is normal; misses always to one side point to the head." loading="lazy"></a><figcaption>Figure: Ten stop shots: random spread is normal; misses always to one side point to the head.</figcaption></figure>
+<figure id="fig-11-stop-pattern"><a class="zoom" href="../img/11-stop-pattern.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/11-stop-pattern.svg" alt="Ten stop shots: random spread is normal; misses always to one side point to the head." width="205000" height="176595" loading="lazy"></a><figcaption>Figure: Ten stop shots: random spread is normal; misses always to one side point to the head.</figcaption></figure>
 
-<h3 id="step-13-why-the-object-ball-last">Step 13. Why the object ball last</h3>
+<h3 id="step-13">Step 13. Why the object ball last</h3>
 <ul>
 <li>The far target keeps the picture of your aim in view.</li>
 <li>A far target helps you deliver the cue straight at it, as with a basketball free throw or a dart.</li>
@@ -143,14 +143,14 @@
 <li>You see at once where the cue ball goes and where it hits → you learn more from each shot.</li>
 <li>He calls these slight advantages. Most top players look at the object ball last; some look at the cue ball last and succeed too.</li>
 </ul>
-<h3 id="step-14-when-the-cue-ball-last-is-better">Step 14. When the cue ball last is better</h3>
+<h3 id="step-14">Step 14. When the cue ball last is better</h3>
 <ul>
 <li>What matters most: still focus, and a still head and body, during the final stroke.</li>
 <li>Cue raised high (over a ball, or a jump shot → <a href="35-jump.html">35. Jump</a>): the exact tip contact point is critical → cue ball last often works better.</li>
 <li>Object ball close to the cue ball → it hardly matters which.</li>
 <li>Stroke not yet trustworthy → cue ball last can help. Stroke solid → object ball last, for the slight advantages.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Other ways to find it.</strong> A spare shaft laid on the table, a mirror with a vertical line, a row of balls, a sighting tool. He prefers the method of Steps 5 and 6, done in your own stance. → <a href="https://drdavepoolinfo.com/faq/eyes/vision-center/" target="_blank" rel="noopener">vision center</a>, <a href="https://youtu.be/680o8EChP_o" target="_blank" rel="noopener">older drill video</a></li>
 <li><strong>Why square and level.</strong> With the face turned, one eye sits behind the other, and what you see can shift with the distance you focus at. A centered, square head is his preferred setup, but he adds that any alignment can be made to work if it is consistent. → <a href="https://drdavepoolinfo.com/bd_articles/2011/july11.pdf" target="_blank" rel="noopener">article</a></li>
@@ -165,13 +165,13 @@
 <li><strong>Glasses.</strong> Most players prefer single-vision lenses. Wear them high and close, so that you cannot look over the top rim. → <a href="https://drdavepoolinfo.com/faq/eyes/glasses/" target="_blank" rel="noopener">glasses</a>, <a href="https://youtu.be/Vc7Yzygzl6U" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2021/dec21.pdf" target="_blank" rel="noopener">article</a></li>
 <li><strong>Older advice.</strong> A 2008 article of his says it does not matter where the head is, if you can line the tip up. From 2011 on he teaches the vision center. This sheet follows the later material. → <a href="https://drdavepoolinfo.com/bd_articles/BD_StrokeChecklist.pdf" target="_blank" rel="noopener">2008 article</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>One eye at a time.</strong> Get down on a straight shot. Hold head and cue still and close each eye in turn. Each picture differs from the one you see with both eyes: that is Step 1. (<a href="https://drdavepoolinfo.com/bd_articles/2011/july11.pdf" target="_blank" rel="noopener">article</a>)</li>
 <li><strong>Find your vision center.</strong> Steps 5 to 7, with the table marked as in his video, or on the table diagonal as in his two-page sheet. (<a href="https://youtu.be/5vgY89yDrjE" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/vision_center_summary.pdf" target="_blank" rel="noopener">two-page sheet</a>, <a href="https://drdavepoolinfo.com/bd_articles/2023/june23.pdf" target="_blank" rel="noopener">article</a>)</li>
 <li><strong>Ten stop shots.</strong> Step 12 on the table diagonal, with one mark on the pocket to check your aim and one where the tip should finish. Look for a pattern to one side. (<a href="https://youtu.be/5vgY89yDrjE" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/vision_center_summary.pdf" target="_blank" rel="noopener">two-page sheet</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>On a long straight shot everything looks lined up, yet the cue ball goes to the right of the target again and again. Which way is your head probably off, which way do you move it, and why did the shot look straight?</li>
 <li>A friend says: &quot;I am right-eye dominant, so the cue goes under my right eye.&quot; What would Dr. Dave answer?</li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>46. Pool table · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,124 +15,124 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="14-pocket.html">14. Pocket</a> · <a href="18-speed.html">18. Speed control</a> · <a href="21-sidespin.html">21. Sidespin</a> · <a href="24-throw.html">24. Throw</a> · <a href="34-bank-kick.html">34. Bank and kick shots</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Không có hai bàn nào chạy giống hệt nhau. Nỉ, băng, lỗ, độ phẳng và không khí đều đổi cách bi chạy.</li>
 <li>Phần lớn những thứ này không nhìn thấy được. Bạn tìm ra chúng bằng vài cú thử trước khi chơi.</li>
 <li>Rồi bạn điều chỉnh: tốc độ, draw, xoáy, cách nhắm bank và lượng throw cần tính.</li>
 </ul>
-<h2 id="phan-1-nhung-gi-khac-nhau-giua-cac-ban">Phần 1. Những gì khác nhau giữa các bàn <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-ni-tron-hay-rit-nhanh-hay-cham">Bước 1. Nỉ: trơn hay rít, nhanh hay chậm</h3>
+<h2 id="part-1">Phần 1. Những gì khác nhau giữa các bàn <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Nỉ: trơn hay rít, nhanh hay chậm</h3>
 <ul>
 <li>Nỉ <strong>slick</strong> (trơn) = ít ma sát trượt → cue ball giữ xoáy lâu hơn. <strong>Sticky</strong> (rít) = ngược lại.</li>
 <li>Nỉ <strong>fast</strong> (nhanh) = ít cản lăn → bi lăn xa hơn nhiều. <strong>Slow</strong> (chậm) = ngược lại.</li>
 <li>Nỉ mới, sạch trong không khí khô thường trơn hơn và nhanh hơn nỉ cũ, bẩn trong không khí ẩm.</li>
 <li>Nỉ bẩn cũng làm bi bẩn → nhiều cling hơn → <a href="45-ball.html">45. Balls</a>.</li>
 </ul>
-<h3 id="buoc-2-dieu-kien-tron-xoay-giu-lau-hon">Bước 2. Điều kiện trơn: xoáy giữ lâu hơn</h3>
+<h3 id="step-2">Bước 2. Điều kiện trơn: xoáy giữ lâu hơn</h3>
 <ul>
 <li>Draw dễ hơn nhiều: ít backspin bị mất trên đường đi → <a href="17-draw.html">17. Draw</a>.</li>
 <li>Ở cú cut có draw hoặc follow, cue ball đi theo <strong>tangent line</strong> (đường vuông góc với hướng đi của object ball) lâu hơn rồi mới cong.</li>
 <li>Massé cong nhiều hơn. Khi đánh sidespin, tổng độ lệch của cue ball lớn hơn → phải chỉnh nhắm nhiều hơn → <a href="23-swerve.html">23. Swerve</a>.</li>
 <li>Bi đánh bóng hoặc bôi sáp có tác dụng giống nỉ trơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-slick-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-slick-tangent.svg" alt="Sau cú cắt, vải trơn (slick) cho cue ball trượt xa hơn theo tangent line." loading="lazy"></a><figcaption>Hình: Sau cú cắt, vải trơn (slick) cho cue ball trượt xa hơn theo tangent line.</figcaption></figure>
+<figure id="fig-46-slick-tangent"><a class="zoom" href="../img/vi/46-slick-tangent.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-slick-tangent.svg" alt="Sau cú cắt, vải trơn (slick) cho cue ball trượt xa hơn theo tangent line." width="586" height="467" loading="lazy"></a><figcaption>Hình: Sau cú cắt, vải trơn (slick) cho cue ball trượt xa hơn theo tangent line.</figcaption></figure>
 
-<h3 id="buoc-3-dieu-kien-tron-bang-va-lo">Bước 3. Điều kiện trơn: băng và lỗ</h3>
+<h3 id="step-3">Bước 3. Điều kiện trơn: băng và lỗ</h3>
 <ul>
 <li>Sidespin ăn ít hơn khi chạm băng.</li>
 <li>Kick và bank lăn đi dài hơn → <a href="34-bank-kick.html">34. Bank and kick shots</a>.</li>
 <li>Lỗ chơi rộng hơn: bi trượt qua mũi lỗ và mặt lỗ mà không nhận xoáy khiến nó bật ra.</li>
 <li>Bi throw ít hơn. Điều kiện rít, bẩn hoặc ẩm → ngược lại với tất cả những điều trên.</li>
 </ul>
-<h3 id="buoc-4-bang">Bước 4. Băng</h3>
+<h3 id="step-4">Bước 4. Băng</h3>
 <ul>
 <li>Đi gần vuông góc vào băng, bi mất khoảng một nửa tốc độ → <a href="18-speed.html">18. Speed control</a>.</li>
 <li><strong>Nose</strong> (mép băng chạm vào bi) phải cao hơn mặt bàn 62.5% tới 64.5% đường kính bi.</li>
 <li>Nose cao hơn một chút → bật ra chậm hơn, bank dài hơn. Thấp hơn một chút → bật nhanh hơn, bank ngắn hơn.</li>
 <li>Bàn hiệu Diamond có băng nảy → bàn chạy nhanh và bank ngắn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-cushion-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-cushion-height.svg" alt="Nose của băng cao khoảng 0.635 đường kính bi, cao hơn tâm bi." loading="lazy"></a><figcaption>Hình: Nose của băng cao khoảng 0.635 đường kính bi, cao hơn tâm bi.</figcaption></figure>
+<figure id="fig-46-cushion-height"><a class="zoom" href="../img/vi/46-cushion-height.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-cushion-height.svg" alt="Nose của băng cao khoảng 0.635 đường kính bi, cao hơn tâm bi." width="840" height="372" loading="lazy"></a><figcaption>Hình: Nose của băng cao khoảng 0.635 đường kính bi, cao hơn tâm bi.</figcaption></figure>
 
-<h3 id="buoc-5-lo-ban-kho-toi-dau">Bước 5. Lỗ: bàn khó tới đâu</h3>
+<h3 id="step-5">Bước 5. Lỗ: bàn khó tới đâu</h3>
 <ul>
 <li><strong>Table Difficulty Factor (TDF)</strong> = một con số cho biết bàn khó tới đâu.</li>
 <li>Đầu vào: cỡ bàn và ba số đo ở lỗ góc: độ rộng miệng lỗ, độ rộng cổ lỗ (hoặc góc mặt lỗ), độ sâu thềm lỗ.</li>
 <li>TDF = 1 → trung bình. Lớn hơn 1 → khó hơn. Nhỏ hơn 1 → dễ hơn.</li>
 <li>Cỡ lỗ quan trọng nhất. Nỉ cũ, bẩn cũng làm lỗ chơi chật hơn → <a href="14-pocket.html">14. Pocket</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-pocket-measure.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-pocket-measure.svg" alt="Pocket khó hay dễ: mouth, throat, shelf depth và góc facing." loading="lazy"></a><figcaption>Hình: Pocket khó hay dễ: mouth, throat, shelf depth và góc facing.</figcaption></figure>
+<figure id="fig-46-pocket-measure"><a class="zoom" href="../img/vi/46-pocket-measure.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-pocket-measure.svg" alt="Pocket khó hay dễ: mouth, throat, shelf depth và góc facing." width="640" height="384" loading="lazy"></a><figcaption>Hình: Pocket khó hay dễ: mouth, throat, shelf depth và góc facing.</figcaption></figure>
 
-<h3 id="buoc-6-roll-off">Bước 6. Roll-off</h3>
+<h3 id="step-6">Bước 6. Roll-off</h3>
 <ul>
 <li><strong>Roll-off</strong> (bi lăn chậm bị trôi lệch đường) = bi lăn chậm trôi khỏi đường của nó.</li>
 <li>Nguyên nhân: bàn không phẳng, bụi bẩn hoặc bụi lơ trên nỉ, hoặc cue ball lệch tâm nặng.</li>
 <li>Trên bàn như vậy, tránh cú lăn chậm. Đánh nhanh hơn: stop shot, hoặc <strong>drag shot</strong> (đánh thấp để bi chậm dần trên đường) → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 <li>Nếu biết bàn trôi về phía nào, đôi khi bạn có thể lợi dụng nó.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-roll-off.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-roll-off.svg" alt="Roll-off: bi lăn chậm trôi lệch đường và chạm bi 1 lệch tâm; đánh mạnh hơn (stop hoặc drag shot) thì giữ đúng đường." loading="lazy"></a><figcaption>Hình: Roll-off: bi lăn chậm trôi lệch đường và chạm bi 1 lệch tâm; đánh mạnh hơn (stop hoặc drag shot) thì giữ đúng đường.</figcaption></figure>
+<figure id="fig-46-roll-off"><a class="zoom" href="../img/vi/46-roll-off.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-roll-off.svg" alt="Roll-off: bi lăn chậm trôi lệch đường và chạm bi 1 lệch tâm; đánh mạnh hơn (stop hoặc drag shot) thì giữ đúng đường." width="590" height="336" loading="lazy"></a><figcaption>Hình: Roll-off: bi lăn chậm trôi lệch đường và chạm bi 1 lệch tâm; đánh mạnh hơn (stop hoặc drag shot) thì giữ đúng đường.</figcaption></figure>
 
-<h2 id="phan-2-nam-cu-thu-cho-mot-ban-la">Phần 2. Năm cú thử cho một bàn lạ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-lag-shot-toc-do-do-nay-do-phang">Bước 7. Lag shot: tốc độ, độ nảy, độ phẳng</h3>
+<h2 id="part-2">Phần 2. Năm cú thử cho một bàn lạ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Lag shot: tốc độ, độ nảy, độ phẳng</h3>
 <ul>
 <li>Đánh cú <strong>lag</strong> bình thường (tới băng cuối rồi về sát băng đầu) → <a href="33-lag.html">33. Lag shot</a>.</li>
 <li>Thiếu → nỉ chậm, băng mềm. Dư nhiều → nỉ nhanh, băng nảy, như bàn Diamond thông thường.</li>
 <li>Nhìn cả đường bi: nó có trôi lệch không? → roll-off (Bước 6).</li>
 <li>Nếu có thời gian, đánh lại tới khi tìm được độ dài stroke dừng sát băng đầu.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/39-lag-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/39-lag-test.svg" alt="Lag test: bi dừng ở đâu cho biết tốc độ bàn." loading="lazy"></a><figcaption>Hình: Lag test: bi dừng ở đâu cho biết tốc độ bàn.</figcaption></figure>
+<figure id="fig-39-lag-test"><a class="zoom" href="../img/vi/39-lag-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/39-lag-test.svg" alt="Lag test: bi dừng ở đâu cho biết tốc độ bàn." width="912" height="642" loading="lazy"></a><figcaption>Hình: Lag test: bi dừng ở đâu cho biết tốc độ bàn.</figcaption></figure>
 
-<h3 id="buoc-8-stop-va-draw-tron-toi-dau">Bước 8. Stop và draw: trơn tới đâu</h3>
+<h3 id="step-8">Bước 8. Stop và draw: trơn tới đâu</h3>
 <ul>
 <li>Stop shot chậm có backspin. Đứng lại → như dự đoán. Lăn tới → nỉ kém trơn. Lùi về → nỉ mới hơn, trơn hơn.</li>
 <li>Rồi kéo cue ball lùi xa tới băng đầu: backspin giữ được qua quãng đường tốt tới đâu?</li>
 <li>Lùi không tới → khi chơi dùng thêm tốc độ hoặc backspin. Lùi quá → dùng ít hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/39-stop-draw-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/39-stop-draw-test.svg" alt="Thử stop và draw: vải trơn đến đâu." loading="lazy"></a><figcaption>Hình: Thử stop và draw: vải trơn đến đâu.</figcaption></figure>
+<figure id="fig-39-stop-draw-test"><a class="zoom" href="../img/vi/39-stop-draw-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/39-stop-draw-test.svg" alt="Thử stop và draw: vải trơn đến đâu." width="100000" height="115105" loading="lazy"></a><figcaption>Hình: Thử stop và draw: vải trơn đến đâu.</figcaption></figure>
 
-<h3 id="buoc-9-kick-dung-he-ngan-hay-dai">Bước 9. Kick: đúng hệ, ngắn hay dài</h3>
+<h3 id="step-9">Bước 9. Kick: đúng hệ, ngắn hay dài</h3>
 <ul>
 <li>Kick lăn theo 2-to-1 system: nhắm từ diamond 4 (ngang lỗ giữa) tới diamond 2 bên kia → <a href="34-bank-kick.html">34. Bank and kick shots</a>.</li>
 <li>Đúng hệ → bi tới lỗ góc. Khi đó không cần chỉnh gì.</li>
 <li>Nỉ mới, trơn thường đi dài. Bàn Diamond băng nảy thường đi ngắn.</li>
 <li>Dài hoặc ngắn → dời điểm nhắm khi dùng bất kỳ hệ kick hay bank nào trên bàn này.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-kick-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-kick-test.svg" alt="Cú thử kick 2-to-1: đúng hệ thì vào lỗ góc, nếu không thì short hoặc long." loading="lazy"></a><figcaption>Hình: Cú thử kick 2-to-1: đúng hệ thì vào lỗ góc, nếu không thì short hoặc long.</figcaption></figure>
+<figure id="fig-46-kick-test"><a class="zoom" href="../img/vi/46-kick-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-kick-test.svg" alt="Cú thử kick 2-to-1: đúng hệ thì vào lỗ góc, nếu không thì short hoặc long." width="576" height="658" loading="lazy"></a><figcaption>Hình: Cú thử kick 2-to-1: đúng hệ thì vào lỗ góc, nếu không thì short hoặc long.</figcaption></figure>
 
-<h3 id="buoc-10-xoay-toi-da-bang-an-xoay-bao-nhieu">Bước 10. Xoáy tối đa: băng ăn xoáy bao nhiêu</h3>
+<h3 id="step-10">Bước 10. Xoáy tối đa: băng ăn xoáy bao nhiêu</h3>
 <ul>
 <li>Kick thẳng ngang bàn, cách <strong>foot spot</strong> (chỗ đặt bi đầu khi xếp bi) nửa diamond về phía đầu bàn, với sidespin tối đa.</li>
 <li>Dùng drag shot để đưa nhiều xoáy nhất vào băng.</li>
 <li>Điều kiện thường: góc bật đổi đủ để đưa bi tới lỗ góc.</li>
 <li>Nỉ đã cũ, bẩn và không khí ẩm → đổi nhiều hơn. Nỉ mới, trơn và không khí khô → đổi ít hơn nhiều.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-spin-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-spin-test.svg" alt="Max sidespin đánh thẳng ngang bàn: góc dội lệch bao nhiêu tùy nỉ và độ ẩm." loading="lazy"></a><figcaption>Hình: Max sidespin đánh thẳng ngang bàn: góc dội lệch bao nhiêu tùy nỉ và độ ẩm.</figcaption></figure>
+<figure id="fig-46-spin-test"><a class="zoom" href="../img/vi/46-spin-test.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-spin-test.svg" alt="Max sidespin đánh thẳng ngang bàn: góc dội lệch bao nhiêu tùy nỉ và độ ẩm." width="512" height="618" loading="lazy"></a><figcaption>Hình: Max sidespin đánh thẳng ngang bàn: góc dội lệch bao nhiêu tùy nỉ và độ ẩm.</figcaption></figure>
 
-<h3 id="buoc-11-throw-toi-da-bi-throw-toi-dau">Bước 11. Throw tối đa: bi throw tới đâu</h3>
+<h3 id="step-11">Bước 11. Throw tối đa: bi throw tới đâu</h3>
 <ul>
 <li>Đặt hai object ball sát nhau. Đánh chậm, <strong>half-ball hit</strong> (tâm cue ball nhắm vào mép object ball) vào bi đầu.</li>
 <li>Bi bình thường: bi thứ hai bị throw khoảng 1 inch cho mỗi foot nó đi → <a href="24-throw.html">24. Throw</a>.</li>
 <li>Ít hơn → bi trơn hoặc lau sai cách. Nhiều hơn → bi cũ, bẩn và bụi lơ.</li>
 <li>→ Bạn biết được nên tin vào bao nhiêu throw khi vào ván.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/46-max-throw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-max-throw.svg" alt="Throw tối đa: lệch khoảng 2 inch sau 2 feet." loading="lazy"></a><figcaption>Hình: Throw tối đa: lệch khoảng 2 inch sau 2 feet.</figcaption></figure>
+<figure id="fig-46-max-throw"><a class="zoom" href="../img/vi/46-max-throw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/46-max-throw.svg" alt="Throw tối đa: lệch khoảng 2 inch sau 2 feet." width="380" height="383" loading="lazy"></a><figcaption>Hình: Throw tối đa: lệch khoảng 2 inch sau 2 feet.</figcaption></figure>
 
-<h2 id="phan-3-giu-gin-ban">Phần 3. Giữ gìn bàn <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-12-thoi-quen-o-ban">Bước 12. Thói quen ở bàn</h3>
+<h2 id="part-3">Phần 3. Giữ gìn bàn <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-12">Bước 12. Thói quen ở bàn</h3>
 <ul>
 <li>Đừng ngồi, tựa hay đặt đồ lên bàn. Không để đồ ăn thức uống trên đó.</li>
 <li>Bôi lơ xa bàn; đặt viên lơ ngửa trên băng. Đừng dùng phấn talc; tay đỡ kín mà trời ẩm thì dùng găng tay.</li>
 <li>Tập break, nhảy bi hay massé: lót một miếng nỉ thừa dưới cue ball → không để vết cháy.</li>
 <li>Tấm phủ bàn giữ bụi, lông thú và đồ trẻ con nghịch tránh xa mặt bàn.</li>
 </ul>
-<h3 id="buoc-13-lam-sach-ni">Bước 13. Làm sạch nỉ</h3>
+<h3 id="step-13">Bước 13. Làm sạch nỉ</h3>
 <ul>
 <li>Hút bụi và lau: hằng ngày nếu chơi nhiều, hằng tuần nếu vừa, hằng tháng nếu ít.</li>
 <li>Hút chỗ bẩn trước, rồi mặt trên băng, dưới mép băng và dọc <strong>rail groove</strong> (vệt trên nỉ nơi bi nằm khi chạm băng), rồi cả mặt bàn.</li>
 <li>Sau đó lau bằng khăn ẩm, vắt không nhỏ giọt: microfiber là tốt nhất.</li>
 <li>Chải bàn làm bụi bay lên rồi bám khắp nơi. Chỉ chải nếu bạn sẽ không hút bụi.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Cỡ bàn.</strong> Mặt chơi bàn 9 foot: 100 × 50 in; bàn 8 foot ở nhà: 88 × 44 in. Khoảng cách diamond = chiều dài ÷ 8. → <a href="https://drdavepoolinfo.com/faq/table/sizes/" target="_blank" rel="noopener">table sizes</a></li>
 <li><strong>Bàn nhỏ.</strong> Bar box nhiều bi cản đường hơn, lỗ góc dễ, lỗ giữa chật và bi thường bẩn hơn. → <a href="https://drdavepoolinfo.com/faq/strategy/bar-box/" target="_blank" rel="noopener">bar box vs. 9-foot</a>, <a href="28-strategy.html">28. Strategy</a></li>
@@ -144,13 +144,13 @@
 <li><strong>Đá bàn và loại nỉ.</strong> Đá một tấm hay ba tấm gần như không quan trọng nếu được cân phẳng. Hai loại nỉ: worsted và nỉ truyền thống. → <a href="https://drdavepoolinfo.com/faq/table/slate/" target="_blank" rel="noopener">slate</a>, <a href="https://drdavepoolinfo.com/faq/table/cloth-types/" target="_blank" rel="noopener">cloth types</a></li>
 <li><strong>Tên các bộ phận bàn.</strong> → <a href="https://drdavepoolinfo.com/faq/table/terminology/" target="_blank" rel="noopener">table terminology</a>, <a href="01-terminology.html">01. Terminology</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Kiểm tra năm cú.</strong> Trước trận sau trên một bàn mới, đánh mỗi cú từ Bước 7 tới Bước 11 một lần và ghi lại kết quả. (<a href="https://youtu.be/6nLrOQbPBwk" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Đo một lỗ.</strong> Lấy ba số đo lỗ góc ở Bước 5 và tính TDF. (<a href="https://youtu.be/XYau6pv6zaU" target="_blank" rel="noopener">video TDF</a>, <a href="https://billiarduniversity.org/documents/BU_table_difficulty_factor.pdf" target="_blank" rel="noopener">tài liệu TDF</a>)</li>
 <li><strong>Lau bàn của bạn.</strong> Làm theo thứ tự hút bụi rồi lau của ông một lần. (<a href="https://youtu.be/uQDeHlFNdbg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Cú stop thử của bạn lùi về, và cú kick thử đi quá lỗ góc. Nỉ thuộc loại nào, và bạn còn nên chờ đợi điều gì?</li>
 <li>Cú lag của bạn trôi lệch sang một bên. Bạn cần một cú lăn chậm để lấy thế bi. Nên làm gì thay vào đó?</li>
@@ -163,7 +163,7 @@
 <li>Khó hơn (lớn hơn 1). Cỡ lỗ quan trọng nhất (Bước 5).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/table/cloth-effects/" target="_blank" rel="noopener">cloth effects</a>, <a href="https://drdavepoolinfo.com/bd_articles/2025/oct25.pdf" target="_blank" rel="noopener">bài WaxGate</a>, <a href="https://drdavepoolinfo.com/faq/table/cushion-efficiency/" target="_blank" rel="noopener">cushion rebound efficiency</a>, <a href="https://drdavepoolinfo.com/faq/table/cushion-nose-height/" target="_blank" rel="noopener">cushion nose height</a>, <a href="https://drdavepoolinfo.com/faq/table/tdf/" target="_blank" rel="noopener">TDF</a>, <a href="https://drdavepoolinfo.com/faq/table/roll-off/" target="_blank" rel="noopener">roll-off</a>, <a href="https://youtu.be/PajpsoPEnjA" target="_blank" rel="noopener">Top 10 reasons for missing</a></li>
 <li>Phần 2: <a href="https://youtu.be/6nLrOQbPBwk" target="_blank" rel="noopener">How to test out an unfamiliar table</a>, <a href="https://drdavepoolinfo.com/faq/table/checking-out/" target="_blank" rel="noopener">checking out a table</a></li>

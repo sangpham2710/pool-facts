@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>23. Swerve · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,105 +21,105 @@
 <li>Almost every sidespin shot swerves, because the cue must clear the rails.</li>
 <li>Swerve partly undoes squirt → that is why the aim with sidespin changes with speed and distance.</li>
 </ul>
-<h2 id="part-1-how-swerve-works">Part 1. How swerve works <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-raised-cue-sidespin-a-curve">Step 1. Raised cue + sidespin → a curve</h3>
+<h2 id="part-1">Part 1. How swerve works <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Raised cue + sidespin → a curve</h3>
 <ul>
 <li><strong>Swerve</strong> = the curve in the cue ball&#39;s path while it slides, from sidespin with the back of the cue raised.</li>
 <li>It curves back against squirt: right spin → the ball squirts left, then swerves back to the right.</li>
 <li>Swerve is a small <strong>massé</strong> (a big curve made with a much more raised cue) → <a href="36-masse.html">36. Massé</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-swerve-path.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-swerve-path.svg" alt="Right spin, raised cue: squirt to the left, swerve to the right while sliding, straight once rolling (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Right spin, raised cue: squirt to the left, swerve to the right while sliding, straight once rolling (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-swerve-path"><a class="zoom" href="../img/23-swerve-path.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-swerve-path.svg" alt="Right spin, raised cue: squirt to the left, swerve to the right while sliding, straight once rolling (drawn exaggerated)." width="750" height="291" loading="lazy"></a><figcaption>Figure: Right spin, raised cue: squirt to the left, swerve to the right while sliding, straight once rolling (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-2-why-the-cue-must-be-raised">Step 2. Why the cue must be raised</h3>
+<h3 id="step-2">Step 2. Why the cue must be raised</h3>
 <ul>
 <li>Hitting down on one side of the cue ball makes it curve toward that side.</li>
 <li>Hitting up at the ball, for example a ball resting on chalk on the rail, curves it the other way.</li>
 <li>→ A perfectly level cue gives no curve.</li>
 <li>But the rail forces some cue elevation → practically every sidespin shot swerves.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-elevation.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-elevation.svg" alt="Right spin each time: hitting down curves the ball toward the tip side, a level cue gives squirt only, hitting up curves it the other way (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Right spin each time: hitting down curves the ball toward the tip side, a level cue gives squirt only, hitting up curves it the other way (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-elevation"><a class="zoom" href="../img/23-elevation.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-elevation.svg" alt="Right spin each time: hitting down curves the ball toward the tip side, a level cue gives squirt only, hitting up curves it the other way (drawn exaggerated)." width="100000" height="77989" loading="lazy"></a><figcaption>Figure: Right spin each time: hitting down curves the ball toward the tip side, a level cue gives squirt only, hitting up curves it the other way (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-3-it-curves-only-while-sliding">Step 3. It curves only while sliding</h3>
+<h3 id="step-3">Step 3. It curves only while sliding</h3>
 <ul>
 <li>The curve happens only while the ball slides on the cloth.</li>
 <li>Once it rolls, it goes in a straight line, still with its sidespin → <a href="15-stun.html">15. Stun</a>.</li>
 <li>→ Swerve = a bend, then a straight line. Where the bend ends sets the final direction.</li>
 </ul>
-<h3 id="step-4-how-much-it-bends">Step 4. How much it bends</h3>
+<h3 id="step-4">Step 4. How much it bends</h3>
 <ul>
 <li>More cue elevation → more swerve.</li>
 <li>More sidespin → more swerve.</li>
 <li>Near-level cue at fast speed → almost no swerve, especially on slick cloth.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-how-much.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-how-much.svg" alt="More cue elevation or more sidespin → a bigger bend (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: More cue elevation or more sidespin → a bigger bend (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-how-much"><a class="zoom" href="../img/23-how-much.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-how-much.svg" alt="More cue elevation or more sidespin → a bigger bend (drawn exaggerated)." width="750" height="316" loading="lazy"></a><figcaption>Figure: More cue elevation or more sidespin → a bigger bend (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-5-when-it-bends-speed-and-cloth">Step 5. When it bends: speed and cloth</h3>
+<h3 id="step-5">Step 5. When it bends: speed and cloth</h3>
 <ul>
 <li>Faster shot → the ball slides longer → the swerve comes later, farther down the table.</li>
 <li>Slower shot → the swerve happens sooner, over a short distance.</li>
 <li>Sticky cloth → earlier. Slick cloth → later.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-when.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-when.svg" alt="Fast: the bend comes late, far down the table. Slow: it comes early (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Fast: the bend comes late, far down the table. Slow: it comes early (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-when"><a class="zoom" href="../img/23-when.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-when.svg" alt="Fast: the bend comes late, far down the table. Slow: it comes early (drawn exaggerated)." width="750" height="316" loading="lazy"></a><figcaption>Figure: Fast: the bend comes late, far down the table. Slow: it comes early (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-6-follow-versus-draw">Step 6. Follow versus draw</h3>
+<h3 id="step-6">Step 6. Follow versus draw</h3>
 <ul>
 <li>A raised cue drives the ball down into the table → some curve starts at once. This is <strong>immediate swerve</strong>.</li>
 <li>A hit above center adds to it → follow swerves sooner, then rolls straight.</li>
 <li>Draw slides longer → its swerve comes later, but its final swerve angle is a little larger.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-follow-draw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-follow-draw.svg" alt="Follow swerves at once, then rolls straight; draw swerves later and ends at a slightly wider angle (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Follow swerves at once, then rolls straight; draw swerves later and ends at a slightly wider angle (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-follow-draw"><a class="zoom" href="../img/23-follow-draw.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-follow-draw.svg" alt="Follow swerves at once, then rolls straight; draw swerves later and ends at a slightly wider angle (drawn exaggerated)." width="750" height="316" loading="lazy"></a><figcaption>Figure: Follow swerves at once, then rolls straight; draw swerves later and ends at a slightly wider angle (drawn exaggerated).</figcaption></figure>
 
-<h2 id="part-2-squirt-plus-swerve">Part 2. Squirt plus swerve <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-squerve-what-is-left-at-the-object-ball">Step 7. Squerve: what is left at the object ball</h3>
+<h2 id="part-2">Part 2. Squirt plus swerve <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. Squerve: what is left at the object ball</h3>
 <ul>
 <li><strong>Squerve</strong> (net cue ball deflection) = squirt and swerve together → <a href="22-squirt.html">22. Squirt</a>.</li>
 <li>Squirt pushes the cue ball one way at the start; swerve brings it back.</li>
 <li>For a given distance, spin and cue, some speed and elevation make them cancel: zero squerve.</li>
 <li>With a lot of elevation, swerve wins: the ball ends up on the other side of the aiming line.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-squerve-cases.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-squerve-cases.svg" alt="Squirt wins, the two cancel (zero squerve), or swerve wins (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Squirt wins, the two cancel (zero squerve), or swerve wins (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-squerve-cases"><a class="zoom" href="../img/23-squerve-cases.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-squerve-cases.svg" alt="Squirt wins, the two cancel (zero squerve), or swerve wins (drawn exaggerated)." width="750" height="311" loading="lazy"></a><figcaption>Figure: Squirt wins, the two cancel (zero squerve), or swerve wins (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-8-same-spin-four-results">Step 8. Same spin, four results</h3>
+<h3 id="step-8">Step 8. Same spin, four results</h3>
 <ul>
 <li>Short and fast, typical elevation → the swerve comes late → squirt wins. The ball ends on the squirt side.</li>
 <li>Long and slow → the swerve comes sooner. Follow still ends on the squirt side; draw can end just past the aiming line.</li>
 <li>Slightly more elevation: short and fast, squirt can still win. Long and slow, the ball can end well on the swerve side.</li>
 <li>→ Same spin, same aim, different results. That is why the aim depends on speed and distance.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-four-cases.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-four-cases.svg" alt="Same right spin, same aim: where the cue ball ends depends on distance, speed and elevation (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Same right spin, same aim: where the cue ball ends depends on distance, speed and elevation (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-four-cases"><a class="zoom" href="../img/23-four-cases.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-four-cases.svg" alt="Same right spin, same aim: where the cue ball ends depends on distance, speed and elevation (drawn exaggerated)." width="100000" height="134931" loading="lazy"></a><figcaption>Figure: Same right spin, same aim: where the cue ball ends depends on distance, speed and elevation (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-9-what-this-means-for-your-aim">Step 9. What this means for your aim</h3>
+<h3 id="step-9">Step 9. What this means for your aim</h3>
 <ul>
 <li>Faster → swerve comes later → more net deflection → correct more. Slower → correct less.</li>
 <li>Draw → more net deflection than follow. Slick cloth → more as well.</li>
 <li>These are the SAWS corrections: backspin or slick cloth → more BHE → <a href="22-squirt.html">22. Squirt</a>.</li>
 </ul>
-<h3 id="step-10-keep-the-cue-as-level-as-you-can">Step 10. Keep the cue as level as you can</h3>
+<h3 id="step-10">Step 10. Keep the cue as level as you can</h3>
 <ul>
 <li>A tiny unwanted tip offset plus a raised butt → swerve sends the ball well off line.</li>
 <li>In his demo, that combination missed the target ball entirely.</li>
 <li>A hit above center lets you lower the back of the cue → less swerve.</li>
 <li>Some swerve remains with any sidespin: even with a level cue, an above-center hit pushes the ball slightly down.</li>
 </ul>
-<h2 id="part-3-swerve-on-purpose">Part 3. Swerve on purpose <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-11-curve-around-a-blocker">Step 11. Curve around a blocker</h3>
+<h2 id="part-3">Part 3. Swerve on purpose <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-11">Step 11. Curve around a blocker</h3>
 <ul>
 <li>No direct path and no jump? Raise the cue, add sidespin, and curve the cue ball around the blocking ball.</li>
 <li>Left spin curves it to the left; right spin to the right.</li>
 <li>Much more elevation → a massé shot: a bigger curve, harder to control → <a href="36-masse.html">36. Massé</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-curve-around.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-curve-around.svg" alt="Right spin and a raised cue: the cue ball starts out left of the blocker and curves right into the object ball." loading="lazy"></a><figcaption>Figure: Right spin and a raised cue: the cue ball starts out left of the blocker and curves right into the object ball.</figcaption></figure>
+<figure id="fig-23-curve-around"><a class="zoom" href="../img/23-curve-around.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-curve-around.svg" alt="Right spin and a raised cue: the cue ball starts out left of the blocker and curves right into the object ball." width="816" height="562" loading="lazy"></a><figcaption>Figure: Right spin and a raised cue: the cue ball starts out left of the blocker and curves right into the object ball.</figcaption></figure>
 
-<h3 id="step-12-inside-spin-narrows-an-angle">Step 12. Inside spin narrows an angle</h3>
+<h3 id="step-12">Step 12. Inside spin narrows an angle</h3>
 <ul>
 <li>With inside spin, swerve bends the cue ball into the object ball → the cut becomes slightly straighter.</li>
 <li>Inside follow → a narrower follow angle. More elevation → a stronger effect.</li>
 <li>Inside spin with a raised cue can also narrow a draw angle. Hard to aim; easier when the balls are close.</li>
 <li>With a level cue, plain draw did best in his test → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/23-inside-narrows.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-inside-narrows.svg" alt="Inside spin with a raised cue: swerve bends the cue ball into the object ball, so the hit is fuller and the cut straighter (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Inside spin with a raised cue: swerve bends the cue ball into the object ball, so the hit is fuller and the cut straighter (drawn exaggerated).</figcaption></figure>
+<figure id="fig-23-inside-narrows"><a class="zoom" href="../img/23-inside-narrows.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/23-inside-narrows.svg" alt="Inside spin with a raised cue: swerve bends the cue ball into the object ball, so the hit is fuller and the cut straighter (drawn exaggerated)." width="526" height="588" loading="lazy"></a><figcaption>Figure: Inside spin with a raised cue: swerve bends the cue ball into the object ball, so the hit is fuller and the cut straighter (drawn exaggerated).</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Predicting the curve.</strong> His massé aiming method also predicts and pictures the swerve angle. → <a href="https://drdavepoolinfo.com/faq/masse/aiming/" target="_blank" rel="noopener">massé aiming</a></li>
 <li><strong>Cancelling squirt with elevation.</strong> Pick the elevation that makes swerve cancel squirt. Possible, but very hard to judge from shot to shot. → <a href="https://drdavepoolinfo.com/faq/sidespin/bhe-fhe/" target="_blank" rel="noopener">BHE and FHE</a></li>
@@ -128,13 +128,13 @@
 <li><strong>Ball turn.</strong> A ball rolling with sidespin goes straight in practice. Slow balls with a lot of spin can drift, from cloth, dirt or an unbalanced ball. → <a href="https://youtu.be/Jt5tIGFHts8" target="_blank" rel="noopener">ball turn video</a></li>
 <li><strong>Throw</strong> is a different effect: the object ball is pushed off line at the hit. → <a href="24-throw.html">24. Throw</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Level versus raised.</strong> Shoot at a target ball with the tip a hair off center. Once with a level cue, once with the back raised. (<a href="https://youtu.be/4EzRZ8wE12s" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Speed and distance.</strong> Same spin and aim at a target: fast and slow, short and long. Note where the cue ball arrives each time. (<a href="https://youtu.be/6WsX91w279M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Swerve around a blocker.</strong> Shot 21 of the sidespin examples. (<a href="https://drdavepoolinfo.com/resource_files/BU_Sidespin_Examples.pdf" target="_blank" rel="noopener">shot sheet</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Right spin, typical elevation, short distance, fast speed. Does the cue ball end left or right of the aiming line? Why?</li>
 <li>Why does a perfectly level cue give no swerve?</li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>23. Swerve · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,111 +15,111 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="21-sidespin.html">21. Sidespin</a> · <a href="22-squirt.html">22. Squirt</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Có sidespin (xoáy ngang) và đuôi cơ nâng lên, cue ball (bi cái) đi cong trong lúc trượt. Đó là swerve.</li>
 <li>Gần như mọi cú có sidespin đều bị swerve, vì cơ phải nâng lên cho qua băng.</li>
 <li>Swerve kéo ngược lại một phần squirt → vì thế cách ngắm khi có sidespin đổi theo tốc độ và khoảng cách.</li>
 </ul>
-<h2 id="phan-1-swerve-hoat-dong-the-nao">Phần 1. Swerve hoạt động thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-co-nang-sidespin-duong-cong">Bước 1. Cơ nâng + sidespin → đường cong</h3>
+<h2 id="part-1">Phần 1. Swerve hoạt động thế nào <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Cơ nâng + sidespin → đường cong</h3>
 <ul>
 <li><strong>Swerve</strong> = đường đi của cue ball bị cong trong lúc trượt, do sidespin khi đuôi cơ nâng lên.</li>
 <li>Nó cong ngược với squirt: xoáy phải → bi lệch sang trái, rồi cong trở lại bên phải.</li>
 <li>Swerve là một <strong>massé</strong> (cú cong mạnh với cơ dựng cao) thu nhỏ → <a href="36-masse.html">36. Massé</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-swerve-path.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-swerve-path.svg" alt="Right spin, nâng đuôi cơ: squirt sang trái, swerve sang phải khi còn trượt, lăn rồi thì đi thẳng (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Right spin, nâng đuôi cơ: squirt sang trái, swerve sang phải khi còn trượt, lăn rồi thì đi thẳng (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-swerve-path"><a class="zoom" href="../img/vi/23-swerve-path.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-swerve-path.svg" alt="Right spin, nâng đuôi cơ: squirt sang trái, swerve sang phải khi còn trượt, lăn rồi thì đi thẳng (vẽ phóng đại)." width="750" height="291" loading="lazy"></a><figcaption>Hình: Right spin, nâng đuôi cơ: squirt sang trái, swerve sang phải khi còn trượt, lăn rồi thì đi thẳng (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-2-vi-sao-phai-nang-co">Bước 2. Vì sao phải nâng cơ</h3>
+<h3 id="step-2">Bước 2. Vì sao phải nâng cơ</h3>
 <ul>
 <li>Đánh chúi xuống vào một bên cue ball làm nó cong về phía bên đó.</li>
 <li>Đánh hất lên vào bi, ví dụ bi kê trên cục lơ đặt trên băng, làm nó cong về phía ngược lại.</li>
 <li>→ Cơ nằm ngang tuyệt đối thì không cong.</li>
 <li>Nhưng băng buộc cơ phải nâng một chút → gần như mọi cú có sidespin đều swerve.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-elevation.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-elevation.svg" alt="Cả ba đều right spin: đánh chúi xuống thì bi cong về phía tip, cơ nằm ngang thì chỉ có squirt, đánh hất lên thì bi cong ngược lại (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Cả ba đều right spin: đánh chúi xuống thì bi cong về phía tip, cơ nằm ngang thì chỉ có squirt, đánh hất lên thì bi cong ngược lại (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-elevation"><a class="zoom" href="../img/vi/23-elevation.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-elevation.svg" alt="Cả ba đều right spin: đánh chúi xuống thì bi cong về phía tip, cơ nằm ngang thì chỉ có squirt, đánh hất lên thì bi cong ngược lại (vẽ phóng đại)." width="100000" height="77989" loading="lazy"></a><figcaption>Hình: Cả ba đều right spin: đánh chúi xuống thì bi cong về phía tip, cơ nằm ngang thì chỉ có squirt, đánh hất lên thì bi cong ngược lại (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-3-chi-cong-khi-dang-truot">Bước 3. Chỉ cong khi đang trượt</h3>
+<h3 id="step-3">Bước 3. Chỉ cong khi đang trượt</h3>
 <ul>
 <li>Bi chỉ cong trong lúc nó trượt trên nỉ.</li>
 <li>Khi đã lăn, bi đi thẳng, vẫn còn sidespin → <a href="15-stun.html">15. Stun</a>.</li>
 <li>→ Swerve = một đoạn cong, rồi một đường thẳng. Chỗ hết cong quyết định hướng cuối cùng.</li>
 </ul>
-<h3 id="buoc-4-cong-bao-nhieu">Bước 4. Cong bao nhiêu</h3>
+<h3 id="step-4">Bước 4. Cong bao nhiêu</h3>
 <ul>
 <li>Nâng cơ cao hơn → swerve nhiều hơn.</li>
 <li>Xoáy ngang nhiều hơn → swerve nhiều hơn.</li>
 <li>Cơ gần nằm ngang, đánh nhanh → gần như không swerve, nhất là trên nỉ trơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-how-much.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-how-much.svg" alt="Nâng đuôi cơ nhiều hơn hoặc sidespin nhiều hơn → đường cong lớn hơn (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Nâng đuôi cơ nhiều hơn hoặc sidespin nhiều hơn → đường cong lớn hơn (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-how-much"><a class="zoom" href="../img/vi/23-how-much.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-how-much.svg" alt="Nâng đuôi cơ nhiều hơn hoặc sidespin nhiều hơn → đường cong lớn hơn (vẽ phóng đại)." width="750" height="316" loading="lazy"></a><figcaption>Hình: Nâng đuôi cơ nhiều hơn hoặc sidespin nhiều hơn → đường cong lớn hơn (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-5-cong-luc-nao-toc-do-va-ni">Bước 5. Cong lúc nào: tốc độ và nỉ</h3>
+<h3 id="step-5">Bước 5. Cong lúc nào: tốc độ và nỉ</h3>
 <ul>
 <li>Đánh nhanh hơn → bi trượt lâu hơn → swerve tới muộn hơn, xa hơn trên bàn.</li>
 <li>Đánh chậm hơn → swerve tới sớm hơn, trong một đoạn ngắn.</li>
 <li>Nỉ rít → sớm hơn. Nỉ trơn → muộn hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-when.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-when.svg" alt="Đánh nhanh: bi cong muộn, xa về cuối bàn. Đánh chậm: cong sớm (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Đánh nhanh: bi cong muộn, xa về cuối bàn. Đánh chậm: cong sớm (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-when"><a class="zoom" href="../img/vi/23-when.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-when.svg" alt="Đánh nhanh: bi cong muộn, xa về cuối bàn. Đánh chậm: cong sớm (vẽ phóng đại)." width="750" height="316" loading="lazy"></a><figcaption>Hình: Đánh nhanh: bi cong muộn, xa về cuối bàn. Đánh chậm: cong sớm (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-6-follow-so-voi-draw">Bước 6. Follow so với draw</h3>
+<h3 id="step-6">Bước 6. Follow so với draw</h3>
 <ul>
 <li>Cơ nâng lên ấn bi xuống mặt bàn → một phần đường cong bắt đầu ngay. Đó là <strong>immediate swerve</strong> (swerve tức thì).</li>
 <li>Đánh trên tâm làm điều này mạnh hơn → follow cong sớm hơn, rồi lăn thẳng.</li>
 <li>Draw trượt lâu hơn → swerve tới muộn hơn, nhưng góc cong cuối cùng lớn hơn một chút.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-follow-draw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-follow-draw.svg" alt="Follow cong ngay rồi lăn thẳng; draw cong muộn hơn và kết thúc ở góc lớn hơn một chút (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Follow cong ngay rồi lăn thẳng; draw cong muộn hơn và kết thúc ở góc lớn hơn một chút (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-follow-draw"><a class="zoom" href="../img/vi/23-follow-draw.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-follow-draw.svg" alt="Follow cong ngay rồi lăn thẳng; draw cong muộn hơn và kết thúc ở góc lớn hơn một chút (vẽ phóng đại)." width="750" height="316" loading="lazy"></a><figcaption>Hình: Follow cong ngay rồi lăn thẳng; draw cong muộn hơn và kết thúc ở góc lớn hơn một chút (vẽ phóng đại).</figcaption></figure>
 
-<h2 id="phan-2-squirt-cong-swerve">Phần 2. Squirt cộng swerve <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-squerve-phan-con-lai-khi-toi-object-ball">Bước 7. Squerve: phần còn lại khi tới object ball</h3>
+<h2 id="part-2">Phần 2. Squirt cộng swerve <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Squerve: phần còn lại khi tới object ball</h3>
 <ul>
 <li><strong>Squerve</strong> (tổng độ lệch của squirt và swerve) = squirt và swerve gộp lại → <a href="22-squirt.html">22. Squirt</a>.</li>
 <li>Squirt đẩy cue ball lệch một phía lúc đầu; swerve kéo nó về.</li>
 <li>Với một khoảng cách, lượng xoáy và cây cơ cho trước, có tốc độ và độ nâng cơ làm hai cái triệt tiêu nhau: squerve bằng 0.</li>
 <li>Nâng cơ nhiều thì swerve thắng: bi kết thúc ở phía bên kia đường ngắm.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-squerve-cases.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-squerve-cases.svg" alt="Squirt thắng, hai bên triệt tiêu (squerve bằng 0), hoặc swerve thắng (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Squirt thắng, hai bên triệt tiêu (squerve bằng 0), hoặc swerve thắng (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-squerve-cases"><a class="zoom" href="../img/vi/23-squerve-cases.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-squerve-cases.svg" alt="Squirt thắng, hai bên triệt tiêu (squerve bằng 0), hoặc swerve thắng (vẽ phóng đại)." width="750" height="311" loading="lazy"></a><figcaption>Hình: Squirt thắng, hai bên triệt tiêu (squerve bằng 0), hoặc swerve thắng (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-8-cung-xoay-bon-ket-qua">Bước 8. Cùng xoáy, bốn kết quả</h3>
+<h3 id="step-8">Bước 8. Cùng xoáy, bốn kết quả</h3>
 <ul>
 <li>Ngắn và nhanh, nâng cơ bình thường → swerve tới muộn → squirt thắng. Bi kết thúc ở phía squirt.</li>
 <li>Xa và chậm → swerve tới sớm hơn. Follow vẫn ở phía squirt; draw có thể vượt qua đường ngắm một chút.</li>
 <li>Nâng cơ thêm một chút: ngắn và nhanh, squirt vẫn có thể thắng. Xa và chậm, bi có thể lệch hẳn về phía swerve.</li>
 <li>→ Cùng xoáy, cùng cách ngắm, kết quả khác nhau. Vì thế cách ngắm tùy tốc độ và khoảng cách.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-four-cases.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-four-cases.svg" alt="Cùng right spin, cùng điểm ngắm: cue ball tới đâu tùy khoảng cách, tốc độ và độ nâng cơ (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Cùng right spin, cùng điểm ngắm: cue ball tới đâu tùy khoảng cách, tốc độ và độ nâng cơ (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-four-cases"><a class="zoom" href="../img/vi/23-four-cases.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-four-cases.svg" alt="Cùng right spin, cùng điểm ngắm: cue ball tới đâu tùy khoảng cách, tốc độ và độ nâng cơ (vẽ phóng đại)." width="100000" height="134931" loading="lazy"></a><figcaption>Hình: Cùng right spin, cùng điểm ngắm: cue ball tới đâu tùy khoảng cách, tốc độ và độ nâng cơ (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-9-dieu-do-co-nghia-gi-cho-cach-ngam">Bước 9. Điều đó có nghĩa gì cho cách ngắm</h3>
+<h3 id="step-9">Bước 9. Điều đó có nghĩa gì cho cách ngắm</h3>
 <ul>
 <li>Nhanh hơn → swerve tới muộn hơn → lệch thực nhiều hơn → bù nhiều hơn. Chậm hơn → bù ít hơn.</li>
 <li>Draw → lệch thực nhiều hơn follow. Nỉ trơn → cũng nhiều hơn.</li>
 <li>Đó chính là các điều chỉnh của SAWS: backspin hoặc nỉ trơn → thêm BHE → <a href="22-squirt.html">22. Squirt</a>.</li>
 </ul>
-<h3 id="buoc-10-giu-co-cang-ngang-cang-tot">Bước 10. Giữ cơ càng ngang càng tốt</h3>
+<h3 id="step-10">Bước 10. Giữ cơ càng ngang càng tốt</h3>
 <ul>
 <li>Tip lệch tâm một chút ngoài ý muốn, cộng với đuôi cơ nâng → swerve đưa bi lệch xa.</li>
 <li>Trong video của ông, kết hợp đó làm cue ball hụt hẳn bi mục tiêu.</li>
 <li>Đánh trên tâm cho phép hạ đuôi cơ → ít swerve hơn.</li>
 <li>Có sidespin thì vẫn còn chút swerve: ngay cả cơ nằm ngang, cú đánh trên tâm vẫn ấn bi xuống nhẹ.</li>
 </ul>
-<h2 id="phan-3-dung-swerve-co-chu-y">Phần 3. Dùng swerve có chủ ý <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-di-cong-quanh-bi-chan">Bước 11. Đi cong quanh bi chắn</h3>
+<h2 id="part-3">Phần 3. Dùng swerve có chủ ý <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Đi cong quanh bi chắn</h3>
 <ul>
 <li>Không có đường thẳng, cũng không nhảy được? Nâng cơ, thêm sidespin, cho cue ball cong quanh bi chắn.</li>
 <li>Xoáy trái thì cong sang trái; xoáy phải thì sang phải.</li>
 <li>Nâng cơ cao hơn nhiều → thành cú massé: cong nhiều hơn, khó kiểm soát hơn → <a href="36-masse.html">36. Massé</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-curve-around.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-curve-around.svg" alt="Right spin và nâng đuôi cơ: cue ball đi vòng bên trái bi chắn rồi cong sang phải vào object ball." loading="lazy"></a><figcaption>Hình: Right spin và nâng đuôi cơ: cue ball đi vòng bên trái bi chắn rồi cong sang phải vào object ball.</figcaption></figure>
+<figure id="fig-23-curve-around"><a class="zoom" href="../img/vi/23-curve-around.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-curve-around.svg" alt="Right spin và nâng đuôi cơ: cue ball đi vòng bên trái bi chắn rồi cong sang phải vào object ball." width="816" height="562" loading="lazy"></a><figcaption>Hình: Right spin và nâng đuôi cơ: cue ball đi vòng bên trái bi chắn rồi cong sang phải vào object ball.</figcaption></figure>
 
-<h3 id="buoc-12-inside-spin-lam-goc-hep-lai">Bước 12. Inside spin làm góc hẹp lại</h3>
+<h3 id="step-12">Bước 12. Inside spin làm góc hẹp lại</h3>
 <ul>
 <li>Với inside spin, swerve uốn cue ball vào phía object ball → cú cắt thẳng hơn một chút.</li>
 <li>Inside follow → góc follow hẹp hơn. Nâng cơ cao hơn → tác dụng mạnh hơn.</li>
 <li>Inside spin với cơ nâng cũng thu hẹp được góc draw. Khó ngắm; dễ hơn khi hai bi gần nhau.</li>
 <li>Với cơ nằm ngang, draw thuần (không sidespin) cho kết quả tốt nhất trong thử nghiệm của ông → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/23-inside-narrows.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-inside-narrows.svg" alt="Inside spin với đuôi cơ nâng: swerve bẻ cue ball vào object ball, nên chạm dày hơn và cú cắt thẳng hơn (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Inside spin với đuôi cơ nâng: swerve bẻ cue ball vào object ball, nên chạm dày hơn và cú cắt thẳng hơn (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-23-inside-narrows"><a class="zoom" href="../img/vi/23-inside-narrows.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/23-inside-narrows.svg" alt="Inside spin với đuôi cơ nâng: swerve bẻ cue ball vào object ball, nên chạm dày hơn và cú cắt thẳng hơn (vẽ phóng đại)." width="526" height="588" loading="lazy"></a><figcaption>Hình: Inside spin với đuôi cơ nâng: swerve bẻ cue ball vào object ball, nên chạm dày hơn và cú cắt thẳng hơn (vẽ phóng đại).</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Đoán trước đường cong.</strong> Cách ngắm massé của ông cũng đoán và hình dung được góc swerve. → <a href="https://drdavepoolinfo.com/faq/masse/aiming/" target="_blank" rel="noopener">massé aiming</a></li>
 <li><strong>Dùng độ nâng cơ để triệt tiêu squirt.</strong> Chọn độ nâng sao cho swerve triệt tiêu squirt. Làm được, nhưng rất khó ước lượng từ cú này sang cú khác. → <a href="https://drdavepoolinfo.com/faq/sidespin/bhe-fhe/" target="_blank" rel="noopener">BHE and FHE</a></li>
@@ -128,13 +128,13 @@
 <li><strong>Ball turn.</strong> Bi lăn có sidespin thực tế đi thẳng. Bi chậm với nhiều xoáy có thể trôi lệch, do nỉ, bụi bẩn hoặc bi lệch tâm. → <a href="https://youtu.be/Jt5tIGFHts8" target="_blank" rel="noopener">ball turn video</a></li>
 <li><strong>Throw</strong> là hiệu ứng khác: object ball bị đẩy lệch ngay lúc chạm. → <a href="24-throw.html">24. Throw</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Ngang so với nâng.</strong> Đánh vào một bi mục tiêu với tip lệch tâm một chút xíu. Một lần cơ nằm ngang, một lần nâng đuôi cơ. (<a href="https://youtu.be/4EzRZ8wE12s" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Tốc độ và khoảng cách.</strong> Cùng xoáy, cùng cách ngắm vào một đích: nhanh và chậm, gần và xa. Ghi lại chỗ cue ball tới mỗi lần. (<a href="https://youtu.be/6WsX91w279M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cong quanh bi chắn.</strong> Cú số 21 trong tờ các cú sidespin. (<a href="https://drdavepoolinfo.com/resource_files/BU_Sidespin_Examples.pdf" target="_blank" rel="noopener">tờ các cú</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Xoáy phải, nâng cơ bình thường, khoảng cách ngắn, đánh nhanh. Cue ball kết thúc bên trái hay bên phải đường ngắm? Vì sao?</li>
 <li>Vì sao cơ nằm ngang tuyệt đối thì không có swerve?</li>
@@ -147,7 +147,7 @@
 <li>Muộn hơn. Lệch thực lớn hơn, nên bù nhiều hơn (Bước 5 và 9).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/swerve/" target="_blank" rel="noopener">swerve</a>, <a href="https://drdavepoolinfo.com/faq/swerve/factors/" target="_blank" rel="noopener">swerve factors</a>, <a href="https://drdavepoolinfo.com/faq/squirt/cue-elevation/" target="_blank" rel="noopener">cue elevation effects</a>, <a href="https://drdavepoolinfo.com/faq/squirt/tip-height/" target="_blank" rel="noopener">tip height effects</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/effects/" target="_blank" rel="noopener">effects list</a>, <a href="https://drdavepoolinfo.com/bd_articles/2008/march08.pdf" target="_blank" rel="noopener">Squirt – Part VIII: squerve effects</a>, <a href="https://youtu.be/EG29YjLC7aM" target="_blank" rel="noopener">&quot;Got English?&quot;</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/swerve/squerve/" target="_blank" rel="noopener">squerve</a>, <a href="https://drdavepoolinfo.com/bd_articles/2007/aug07.pdf" target="_blank" rel="noopener">Squirt – Part I</a>, <a href="https://drdavepoolinfo.com/bd_articles/2008/march08.pdf" target="_blank" rel="noopener">Squirt – Part VIII</a>, <a href="https://drdavepoolinfo.com/faq/swerve/reducing/" target="_blank" rel="noopener">reducing swerve</a>, <a href="https://drdavepoolinfo.com/faq/squirt/speed-effects/" target="_blank" rel="noopener">speed effects</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/saws/" target="_blank" rel="noopener">SAWS</a>, <a href="https://youtu.be/4EzRZ8wE12s" target="_blank" rel="noopener">Bridge length effects</a></li>

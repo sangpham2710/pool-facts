@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>22. Squirt and cue ball deflection · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,94 +15,94 @@
 <li>Mức: <strong>học tiếp</strong></li>
 <li>Cần biết trước: <a href="08-bridge.html">08. Bridge</a> · <a href="10-stroke.html">10. Stroke</a> · <a href="21-sidespin.html">21. Sidespin</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Đánh lệch tâm cue ball (bi cái) thì nó không đi đúng hướng cơ chỉ.</li>
 <li>Không chỉnh → bi chạm object ball (bi mục tiêu) quá dày hoặc quá mỏng → không vào. Mọi cú có sidespin đều cần chỉnh lại cách ngắm.</li>
 <li>Tờ này: squirt là gì, nó phụ thuộc vào gì, và cách chỉnh ngắm cho nó.</li>
 </ul>
-<h2 id="phan-1-squirt-la-gi">Phần 1. Squirt là gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-cue-ball-roi-khoi-duong-cua-co">Bước 1. Cue ball rời khỏi đường của cơ</h3>
+<h2 id="part-1">Phần 1. Squirt là gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Cue ball rời khỏi đường của cơ</h3>
 <ul>
 <li><strong>Squirt</strong> (còn gọi <strong>cue ball deflection</strong>, cue ball bị lệch hướng khi đánh có sidespin) = góc giữa hướng cơ và hướng đi ban đầu của cue ball khi đánh lệch tâm.</li>
 <li>Đánh bên phải (xoáy phải) → cue ball lệch sang trái. Đánh bên trái → lệch sang phải.</li>
 <li>Đánh giữa tâm → bi đi thẳng.</li>
 <li>Trong một video của ông, ở tốc độ nhanh, squirt làm cue ball lệch khoảng nguyên một viên bi so với đích.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-squirt-angle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-squirt-angle.svg" alt="Tip lệch phải tâm → cue ball đi lệch sang trái đường của cơ: squirt angle (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Tip lệch phải tâm → cue ball đi lệch sang trái đường của cơ: squirt angle (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-squirt-angle"><a class="zoom" href="../img/vi/22-squirt-angle.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-squirt-angle.svg" alt="Tip lệch phải tâm → cue ball đi lệch sang trái đường của cơ: squirt angle (vẽ phóng đại)." width="730" height="260" loading="lazy"></a><figcaption>Hình: Tip lệch phải tâm → cue ball đi lệch sang trái đường của cơ: squirt angle (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-2-vi-sao-dau-ngon-co-co-khoi-luong">Bước 2. Vì sao: đầu ngọn cơ có khối lượng</h3>
+<h3 id="step-2">Bước 2. Vì sao: đầu ngọn cơ có khối lượng</h3>
 <ul>
 <li><strong>Tip</strong> (đầu cơ) chạm bi chưa tới 1/1000 giây.</li>
 <li>Trong lúc đó bi bắt đầu xoay → nó đẩy tip sang ngang.</li>
 <li>Đầu <strong>shaft</strong> (phần ngọn cơ) có khối lượng nên chống lại → nó đẩy ngược vào bi, bằng và ngược chiều → bi đi lệch.</li>
 <li>Không phải do tip trượt. Tip trượt là <strong>miscue</strong> (tip trượt khỏi bi).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-why.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-why.svg" alt="Tip lệch phải tâm: bi bắt đầu xoay và đẩy đầu ngọn cơ sang bên; đầu ngọn cơ đẩy ngược lại nên bi đi sang trái." loading="lazy"></a><figcaption>Hình: Tip lệch phải tâm: bi bắt đầu xoay và đẩy đầu ngọn cơ sang bên; đầu ngọn cơ đẩy ngược lại nên bi đi sang trái.</figcaption></figure>
+<figure id="fig-22-why"><a class="zoom" href="../img/vi/22-why.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-why.svg" alt="Tip lệch phải tâm: bi bắt đầu xoay và đẩy đầu ngọn cơ sang bên; đầu ngọn cơ đẩy ngược lại nên bi đi sang trái." width="650" height="305" loading="lazy"></a><figcaption>Hình: Tip lệch phải tâm: bi bắt đầu xoay và đẩy đầu ngọn cơ sang bên; đầu ngọn cơ đẩy ngược lại nên bi đi sang trái.</figcaption></figure>
 
-<h3 id="buoc-3-squirt-phu-thuoc-vao-gi-va-khong-phu-thuoc-vao-gi">Bước 3. Squirt phụ thuộc vào gì, và không phụ thuộc vào gì</h3>
+<h3 id="step-3">Bước 3. Squirt phụ thuộc vào gì, và không phụ thuộc vào gì</h3>
 <ul>
 <li>Xoáy ngang nhiều hơn (tip xa tâm hơn) → squirt nhiều hơn.</li>
 <li><strong>Endmass</strong> (khối lượng của 5–8 inch cuối shaft, gần tip) lớn hơn → squirt nhiều hơn.</li>
 <li>Không phụ thuộc tốc độ: góc squirt như nhau ở mọi tốc độ.</li>
 <li>Không do đuôi cơ, khớp nối hay <strong>grip</strong> (tay cầm cơ). Cũng không do bridge dài hay chặt: không tác dụng khi dài hơn khoảng 6–8 inch.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-offset.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-offset.svg" alt="Tip càng xa tâm → squirt angle càng lớn (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Tip càng xa tâm → squirt angle càng lớn (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-offset"><a class="zoom" href="../img/vi/22-offset.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-offset.svg" alt="Tip càng xa tâm → squirt angle càng lớn (vẽ phóng đại)." width="100000" height="69075" loading="lazy"></a><figcaption>Hình: Tip càng xa tâm → squirt angle càng lớn (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-4-roi-toi-swerve-do-lech-thuc-cua-cue-ball">Bước 4. Rồi tới swerve: độ lệch thực của cue ball</h3>
+<h3 id="step-4">Bước 4. Rồi tới swerve: độ lệch thực của cue ball</h3>
 <ul>
 <li>Đuôi cơ gần như luôn phải nâng lên một chút để qua băng → cue ball còn cong trở lại trong lúc trượt. Đó là <strong>swerve</strong> (cue ball đi cong) → <a href="23-swerve.html">23. Swerve</a>.</li>
 <li><strong>Squerve</strong> (tổng độ lệch của squirt và swerve, còn gọi net cue ball deflection) = cue ball lệch khỏi đường ngắm bao xa khi tới object ball.</li>
 <li>Riêng squirt chỉ quan trọng khi cơ gần nằm ngang, đánh nhanh hoặc khoảng cách ngắn.</li>
 <li>→ Squerve mới là thứ phải ngắm bù. Nó đổi theo tốc độ, khoảng cách, độ nâng cơ, loại xoáy và nỉ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-squerve.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-squerve.svg" alt="Squirt, rồi swerve kéo về: khoảng lệch còn lại ở object ball là squerve (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Squirt, rồi swerve kéo về: khoảng lệch còn lại ở object ball là squerve (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-squerve"><a class="zoom" href="../img/vi/22-squerve.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-squerve.svg" alt="Squirt, rồi swerve kéo về: khoảng lệch còn lại ở object ball là squerve (vẽ phóng đại)." width="740" height="296" loading="lazy"></a><figcaption>Hình: Squirt, rồi swerve kéo về: khoảng lệch còn lại ở object ball là squerve (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-5-chinh-ve-phia-nao">Bước 5. Chỉnh về phía nào</h3>
+<h3 id="step-5">Bước 5. Chỉnh về phía nào</h3>
 <ul>
 <li>Outside spin, ngắm như thể cue ball đi đúng hướng cơ → squirt làm chạm quá dày.</li>
 <li>Inside spin, ngắm cùng cách đó → chạm quá mỏng.</li>
 <li>→ Outside spin thì ngắm mỏng hơn. Inside spin thì ngắm dày hơn.</li>
 <li>Phần khó: chỉnh bao nhiêu, cho từng khoảng cách, tốc độ và lượng xoáy.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-thick-thin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-thick-thin.svg" alt="Ngắm như không có squirt: inside spin chạm quá mỏng, outside spin chạm quá dày (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Ngắm như không có squirt: inside spin chạm quá mỏng, outside spin chạm quá dày (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-thick-thin"><a class="zoom" href="../img/vi/22-thick-thin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-thick-thin.svg" alt="Ngắm như không có squirt: inside spin chạm quá mỏng, outside spin chạm quá dày (vẽ phóng đại)." width="205000" height="188902" loading="lazy"></a><figcaption>Hình: Ngắm như không có squirt: inside spin chạm quá mỏng, outside spin chạm quá dày (vẽ phóng đại).</figcaption></figure>
 
-<h2 id="phan-2-cac-cach-xoay-co">Phần 2. Các cách xoay cơ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-6-back-hand-english-bhe">Bước 6. Back-hand english (BHE)</h3>
+<h2 id="part-2">Phần 2. Các cách xoay cơ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-6">Bước 6. Back-hand english (BHE)</h3>
 <ul>
 <li>Ngắm như đánh giữa tâm, cơ chỉ đúng hướng bạn muốn cue ball đi.</li>
 <li>Rồi dời tay sau (tay cầm) sang ngang; <strong>bridge</strong> (tay đỡ cơ phía trước) đứng yên → tip ra khỏi tâm.</li>
 <li>Cơ giờ chỉ lệch một chút về phía kia → bù được squirt, nếu <strong>bridge length</strong> (đoạn cơ từ tay đỡ tới cue ball) đúng.</li>
 <li>Xoay đầu và người theo cơ, để cơ và người giữ nguyên tư thế với nhau.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-bhe-fhe.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-bhe-fhe.svg" alt="BHE xoay quanh bridge (tay đỡ cơ); FHE xoay quanh grip (tay cầm cơ) (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: BHE xoay quanh bridge (tay đỡ cơ); FHE xoay quanh grip (tay cầm cơ) (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-bhe-fhe"><a class="zoom" href="../img/vi/22-bhe-fhe.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-bhe-fhe.svg" alt="BHE xoay quanh bridge (tay đỡ cơ); FHE xoay quanh grip (tay cầm cơ) (vẽ phóng đại)." width="100000" height="71525" loading="lazy"></a><figcaption>Hình: BHE xoay quanh bridge (tay đỡ cơ); FHE xoay quanh grip (tay cầm cơ) (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-7-natural-pivot-length">Bước 7. Natural pivot length</h3>
+<h3 id="step-7">Bước 7. Natural pivot length</h3>
 <ul>
 <li><strong>Natural pivot length</strong> = bridge length mà ở đó BHE thuần bù đúng squirt cho cú nhanh và ngắn.</li>
 <li>Bridge ngắn hơn → BHE bù quá tay. Dài hơn → bù chưa đủ.</li>
 <li>Squirt càng ít → natural pivot length càng dài.</li>
 <li>Ông đo được 9¾ inch với shaft gỗ maple đặc 13 mm, và gần 20 inch với shaft carbon ít squirt.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-natural-pivot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-natural-pivot.svg" alt="BHE: bridge ngắn hơn natural pivot length thì sửa quá tay; đúng bằng thì bi đi thẳng; dài hơn thì sửa chưa đủ (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: BHE: bridge ngắn hơn natural pivot length thì sửa quá tay; đúng bằng thì bi đi thẳng; dài hơn thì sửa chưa đủ (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-natural-pivot"><a class="zoom" href="../img/vi/22-natural-pivot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-natural-pivot.svg" alt="BHE: bridge ngắn hơn natural pivot length thì sửa quá tay; đúng bằng thì bi đi thẳng; dài hơn thì sửa chưa đủ (vẽ phóng đại)." width="100000" height="99678" loading="lazy"></a><figcaption>Hình: BHE: bridge ngắn hơn natural pivot length thì sửa quá tay; đúng bằng thì bi đi thẳng; dài hơn thì sửa chưa đủ (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-8-vi-sao-chi-bhe-la-chua-du">Bước 8. Vì sao chỉ BHE là chưa đủ</h3>
+<h3 id="step-8">Bước 8. Vì sao chỉ BHE là chưa đủ</h3>
 <ul>
 <li>Cú chậm hơn hoặc xa hơn → swerve có thời gian kéo bi cong lại → BHE bù quá tay.</li>
 <li>Backspin làm swerve tới muộn → lệch thực nhiều hơn. Topspin làm swerve tới sớm → lệch ít hơn.</li>
 <li>Cơ nâng lên một chút → swerve nhiều hơn → BHE cũng hụt.</li>
 <li>→ Mỗi tốc độ và khoảng cách có một <strong>effective pivot length</strong> riêng: dài hơn cho cú chậm hơn và xa hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-bhe-speed.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-bhe-speed.svg" alt="BHE ở natural pivot length: cú nhanh, gần đi thẳng vào; cú chậm hoặc xa bị swerve kéo tiếp sang phải và hụt (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: BHE ở natural pivot length: cú nhanh, gần đi thẳng vào; cú chậm hoặc xa bị swerve kéo tiếp sang phải và hụt (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-bhe-speed"><a class="zoom" href="../img/vi/22-bhe-speed.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-bhe-speed.svg" alt="BHE ở natural pivot length: cú nhanh, gần đi thẳng vào; cú chậm hoặc xa bị swerve kéo tiếp sang phải và hụt (vẽ phóng đại)." width="740" height="291" loading="lazy"></a><figcaption>Hình: BHE ở natural pivot length: cú nhanh, gần đi thẳng vào; cú chậm hoặc xa bị swerve kéo tiếp sang phải và hụt (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-9-front-hand-english-fhe">Bước 9. Front-hand english (FHE)</h3>
+<h3 id="step-9">Bước 9. Front-hand english (FHE)</h3>
 <ul>
 <li>Ngắm giữa tâm. Rồi dời tay đỡ sang ngang; tay cầm đứng yên.</li>
 <li>Giờ điểm xoay nằm xa phía sau, ở tay cầm → ngắm bù ít hơn BHE nhiều.</li>
 <li>FHE thuần hợp nhất với cú xa, chậm, cơ gần nằm ngang.</li>
 <li>Giữ đầu và người đứng yên để tay cầm không bị xê dịch.</li>
 </ul>
-<h3 id="buoc-10-tron-hai-cach-saws">Bước 10. Trộn hai cách: SAWS</h3>
+<h3 id="step-10">Bước 10. Trộn hai cách: SAWS</h3>
 <ul>
 <li><strong>SAWS</strong> (System for Aiming With Sidespin) = một phần trăm BHE cố định, phần còn lại là FHE, chọn theo khoảng cách và tốc độ.</li>
 <li>Bạn điền một bảng gồm 3 khoảng cách (1, 3 và 6 feet) × 3 tốc độ (chậm, vừa, nhanh).</li>
@@ -110,38 +110,38 @@
 <li>Chỉnh thêm: backspin hoặc nỉ trơn → thêm 10% BHE. Topspin hoặc nỉ rít → thêm 10% FHE.</li>
 <li>Chỉnh cho throw trước, ngay lúc ngắm giữa tâm; rồi mới xoay cơ.</li>
 </ul>
-<h2 id="phan-3-ngoai-cac-cach-xoay-co">Phần 3. Ngoài các cách xoay cơ <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-hieu-chinh-saws">Bước 11. Hiệu chỉnh SAWS</h3>
+<h2 id="part-3">Phần 3. Ngoài các cách xoay cơ <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Hiệu chỉnh SAWS</h3>
 <ul>
 <li>Tip trên đường ngang qua tâm, cơ nằm ngang hết mức, xoáy gần tối đa, bridge length quen dùng.</li>
 <li>Tốc độ: chậm = ¼ stroke (1 băng), vừa = ½ stroke (2 băng), nhanh = ¾ stroke (3 băng), ở điều kiện bàn thường.</li>
 <li>Với xoáy phải: cue ball đi lệch trái → tăng BHE. Đi lệch phải → giảm BHE.</li>
 <li>Chỉnh tới khi cue ball vào đúng đích ở lỗ một cách ổn định. <strong>Open bridge</strong> (cơ đặt trên rãnh chữ V của bàn tay) giúp xoay cơ chính xác hơn.</li>
 </ul>
-<h3 id="buoc-12-ngam-bang-cam-giac">Bước 12. Ngắm bằng cảm giác</h3>
+<h3 id="step-12">Bước 12. Ngắm bằng cảm giác</h3>
 <ul>
 <li>Đơn giản nhất: xoáy phải thì ngắm lệch phải một chút. Đánh nhanh hơn thì bù nhiều hơn, xa hơn thì bù ít hơn.</li>
 <li>Người chơi giỏi cúi xuống với cơ đã nằm sẵn trên đường đã bù, nhờ nhiều năm tập.</li>
 <li><strong>Parallel english</strong> = dời cơ sang ngang, song song với đường ngắm giữa tâm → không bù gì cả. Chỉ đúng khi swerve triệt tiêu squirt.</li>
 <li>Dùng SAWS và để ý cơ chỉ về đâu sẽ dần tạo ra cảm giác giống vậy.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/22-parallel.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-parallel.svg" alt="Parallel english: dời cơ sang ngang mà không xoay; chỉ trúng khi swerve kéo bi về lại (vẽ phóng đại)." loading="lazy"></a><figcaption>Hình: Parallel english: dời cơ sang ngang mà không xoay; chỉ trúng khi swerve kéo bi về lại (vẽ phóng đại).</figcaption></figure>
+<figure id="fig-22-parallel"><a class="zoom" href="../img/vi/22-parallel.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/22-parallel.svg" alt="Parallel english: dời cơ sang ngang mà không xoay; chỉ trúng khi swerve kéo bi về lại (vẽ phóng đại)." width="740" height="291" loading="lazy"></a><figcaption>Hình: Parallel english: dời cơ sang ngang mà không xoay; chỉ trúng khi swerve kéo bi về lại (vẽ phóng đại).</figcaption></figure>
 
-<h3 id="buoc-13-shaft-it-squirt">Bước 13. Shaft ít squirt</h3>
+<h3 id="step-13">Bước 13. Shaft ít squirt</h3>
 <ul>
 <li>Shaft <strong>low-squirt</strong> (low-deflection, LD) có endmass nhỏ hơn → squirt ít hơn.</li>
 <li>Cách giảm endmass: đầu shaft mảnh hơn, lõi rỗng, tip nhẹ hơn, khoen ngắn hoặc không có khoen.</li>
 <li>Bạn vẫn phải chỉnh ngắm, và các shaft LD khác nhau.</li>
 <li>Cái lợi: xoay cơ ít hơn → ít chỗ cho sai sót hơn.</li>
 </ul>
-<h3 id="buoc-14-dat-bridge-o-natural-pivot-length-chi-cho-cu-pha">Bước 14. Đặt bridge ở natural pivot length: chỉ cho cú phá</h3>
+<h3 id="step-14">Bước 14. Đặt bridge ở natural pivot length: chỉ cho cú phá</h3>
 <ul>
 <li>Ở natural pivot length, lỗi đẩy cơ lệch sang ngang được squirt bù lại → cú nhanh vẫn đi thẳng.</li>
 <li>Có ích cho <strong>break</strong> (cú phá bi) mạnh, nơi giữ stroke thẳng ở tốc độ tối đa rất khó.</li>
 <li>Với cơ đánh thường, ông không khuyên chọn shaft cho khớp với bridge length của mình.</li>
 <li>→ Stroke thẳng và chỉnh ngắm tốt quan trọng hơn cây shaft.</li>
 </ul>
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Số đo squirt của nhiều shaft.</strong> Bảng natural pivot length và kết quả thử bằng máy. → <a href="https://drdavepoolinfo.com/faq/squirt/published-data/" target="_blank" rel="noopener">published data</a>, <a href="https://drdavepoolinfo.com/faq/squirt/robot-test-results/" target="_blank" rel="noopener">robot test results</a></li>
 <li><strong>Endmass và độ cứng.</strong> Squirt do endmass, không do shaft uốn cong. Đầu carbon cứng có thể &quot;nặng&quot; hơn thực tế. → <a href="https://drdavepoolinfo.com/faq/squirt/endmass/" target="_blank" rel="noopener">endmass and stiffness</a></li>
@@ -152,13 +152,13 @@
 <li><strong>Follow so với draw.</strong> Draw thường lệch thực nhiều hơn follow. → <a href="23-swerve.html">23. Swerve</a>, <a href="https://drdavepoolinfo.com/faq/squirt/tip-height/" target="_blank" rel="noopener">tip height effects</a></li>
 <li><strong>BHE với bridge length thay đổi.</strong> Một công thức chọn bridge length cho từng tốc độ và khoảng cách. → <a href="https://drdavepoolinfo.com/faq/sidespin/bhe-fhe/" target="_blank" rel="noopener">BHE and FHE</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Thử độ lệch.</strong> Cú thẳng vào một bi nằm ở băng cuối. Dời cơ song song để có xoáy gần tối đa. Thử nhanh và chậm, gần và xa. (<a href="https://youtu.be/6WsX91w279M" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Tìm natural pivot length của bạn.</strong> Cú nhanh, ngắn vào một lỗ được thu hẹp bằng hai bi chắn. BHE thuần, xoáy gần tối đa. Đổi bridge length tới khi cue ball đi giữa khe. (<a href="https://youtu.be/8rWXGedluO4" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Hiệu chỉnh SAWS.</strong> Điền bảng 3 × 3 cho cơ và bridge của bạn. (<a href="https://drdavepoolinfo.com/resource_files/SAWS_calibration.pdf" target="_blank" rel="noopener">tờ hiệu chỉnh</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Một cú cắt với outside spin. Bạn ngắm như thể cue ball đi đúng hướng cơ. Chạm quá dày hay quá mỏng?</li>
 <li>BHE của bạn đúng với cú nhanh và ngắn. Bạn dùng cùng cách xoay cho cú chậm, xa 6 feet. Bù quá tay hay chưa đủ? Vì sao?</li>
@@ -171,7 +171,7 @@
 <li>Shaft 20 inch: squirt càng ít thì natural pivot length càng dài (Bước 7).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/faq/squirt/confusion/" target="_blank" rel="noopener">squirt, swerve and throw confusion</a>, <a href="https://drdavepoolinfo.com/faq/squirt/cause/" target="_blank" rel="noopener">causes of squirt</a>, <a href="https://drdavepoolinfo.com/faq/squirt/speed-effects/" target="_blank" rel="noopener">speed effects</a>, <a href="https://drdavepoolinfo.com/faq/squirt/bridge-length/" target="_blank" rel="noopener">bridge length effects</a>, <a href="https://drdavepoolinfo.com/faq/squirt/cue-elevation/" target="_blank" rel="noopener">cue elevation effects</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/effects/" target="_blank" rel="noopener">effects list</a>, <a href="https://drdavepoolinfo.com/bd_articles/2007/aug07.pdf" target="_blank" rel="noopener">Squirt – Part I</a>, <a href="https://youtu.be/EG29YjLC7aM" target="_blank" rel="noopener">&quot;Got English?&quot;</a></li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/faq/sidespin/bhe-fhe/" target="_blank" rel="noopener">BHE and FHE</a>, <a href="https://drdavepoolinfo.com/faq/sidespin/aim/saws/" target="_blank" rel="noopener">SAWS</a>, <a href="https://drdavepoolinfo.com/resource_files/SAWS_calibration.pdf" target="_blank" rel="noopener">tờ hiệu chỉnh SAWS</a>, <a href="https://drdavepoolinfo.com/resource_files/aiming_with_english.pdf" target="_blank" rel="noopener">aiming with sidespin handout</a>, <a href="https://youtu.be/4EzRZ8wE12s" target="_blank" rel="noopener">Bridge length effects</a>, <a href="https://youtu.be/8rWXGedluO4" target="_blank" rel="noopener">Bridging at the effective pivot length</a>, <a href="https://drdavepoolinfo.com/faq/cue/natural-pivot-length/" target="_blank" rel="noopener">natural pivot length</a></li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>47. Pool and billiards physics · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,24 +15,24 @@
 <li>Mức: <strong>để sau</strong></li>
 <li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="16-follow.html">16. Follow</a> · <a href="19-30-90-rules.html">19. 30° and 90° rules</a> · <a href="24-throw.html">24. Throw</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Mỗi bài trước dạy một hiệu ứng. Bài này cho thấy vài ý vật lý nằm bên dưới tất cả chúng.</li>
 <li>Bốn kiểu tiếp xúc giải thích gần như mọi thứ: bi với nỉ, bi với bi, đầu cơ với bi, bi với băng.</li>
 <li>Pool dễ mô hình hóa lạ thường: mặt bàn phẳng, bi tròn và nặng bằng nhau, va chạm giữa hai bi gần như đàn hồi hoàn toàn và gần như không ma sát.</li>
 <li>Không có luật mới ở đây. Mỗi bước chỉ tới các bài dùng ý đó.</li>
 </ul>
-<h2 id="phan-1-bi-va-ni">Phần 1. Bi và nỉ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-hai-chuyen-dong-di-toi-va-quay">Bước 1. Hai chuyển động: đi tới và quay</h3>
+<h2 id="part-1">Phần 1. Bi và nỉ <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Hai chuyển động: đi tới và quay</h3>
 <ul>
 <li>Một viên bi làm hai việc cùng lúc: tâm của nó di chuyển, và nó quay.</li>
 <li><strong>Rolling</strong> (lăn tự nhiên) = vòng quay khớp đúng với chuyển động → đáy bi không trượt trên <strong>cloth</strong> (nỉ).</li>
 <li>Mọi kiểu khác (<strong>stun</strong>, backspin, topspin quá nhiều hoặc quá ít) → đáy bi trượt.</li>
 <li>→ Trượt hay không trượt: chỉ câu hỏi đó quyết định nỉ làm gì. → <a href="01-terminology.html">01. Terminology</a>, <a href="15-stun.html">15. Stun</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Cùng tốc độ tiến, ba kiểu xoáy: chỉ khi rolling thì đáy bi không trượt trên cloth." loading="lazy"></a><figcaption>Hình: Cùng tốc độ tiến, ba kiểu xoáy: chỉ khi rolling thì đáy bi không trượt trên cloth.</figcaption></figure>
+<figure id="fig-15-motion"><a class="zoom" href="../img/vi/15-motion.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/15-motion.svg" alt="Cùng tốc độ tiến, ba kiểu xoáy: chỉ khi rolling thì đáy bi không trượt trên cloth." width="680" height="412" loading="lazy"></a><figcaption>Hình: Cùng tốc độ tiến, ba kiểu xoáy: chỉ khi rolling thì đáy bi không trượt trên cloth.</figcaption></figure>
 
-<h3 id="buoc-2-ma-sat-truot-day-moi-vien-bi-ve-rolling">Bước 2. Ma sát trượt đẩy mọi viên bi về rolling</h3>
+<h3 id="step-2">Bước 2. Ma sát trượt đẩy mọi viên bi về rolling</h3>
 <ul>
 <li>Khi bi trượt, ma sát của nỉ tác động ở đáy bi. Nó đổi cả tốc độ lẫn vòng quay.</li>
 <li>Backspin (xoáy lùi) → stun → topspin (xoáy tới) → rolling. Trên đường đó bi chậm dần.</li>
@@ -40,25 +40,25 @@
 <li>Khi đã lăn, ma sát trượt dừng. Chỉ còn lực cản lăn, yếu hơn nhiều.</li>
 <li>→ Rolling là điểm cuối của mọi viên bi. → <a href="15-stun.html">15. Stun</a>, <a href="16-follow.html">16. Follow</a>, <a href="17-draw.html">17. Draw</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-toward-rolling.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-toward-rolling.svg" alt="Ma sát trượt với nỉ đưa mọi kiểu xoáy về rolling." loading="lazy"></a><figcaption>Hình: Ma sát trượt với nỉ đưa mọi kiểu xoáy về rolling.</figcaption></figure>
+<figure id="fig-47-toward-rolling"><a class="zoom" href="../img/vi/47-toward-rolling.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-toward-rolling.svg" alt="Ma sát trượt với nỉ đưa mọi kiểu xoáy về rolling." width="745" height="746" loading="lazy"></a><figcaption>Hình: Ma sát trượt với nỉ đưa mọi kiểu xoáy về rolling.</figcaption></figure>
 
-<h3 id="buoc-3-hai-co-ma-sat">Bước 3. Hai cỡ ma sát</h3>
+<h3 id="step-3">Bước 3. Hai cỡ ma sát</h3>
 <ul>
 <li>Ma sát trượt giữa bi và nỉ: hệ số khoảng 0.15–0.4, thường là 0.2.</li>
 <li>Lực cản lăn: khoảng 0.005–0.015, nhỏ hơn ít nhất 10 lần.</li>
 <li>→ Trượt làm đổi chuyển động của bi trong một đoạn ngắn. Lăn thì kéo dài rất xa.</li>
 <li>→ Vì thế kiểm soát tốc độ dễ nhất với bi đang lăn. → <a href="18-speed.html">18. Speed</a></li>
 </ul>
-<h3 id="buoc-4-diem-ngot-bi-lan-ngay-tu-dau">Bước 4. Điểm ngọt: bi lăn ngay từ đầu</h3>
+<h3 id="step-4">Bước 4. Điểm ngọt: bi lăn ngay từ đầu</h3>
 <ul>
 <li>Đánh với cơ nằm ngang ở 70% chiều cao bi (0.4 R trên tâm) → bi lăn ngay từ đầu.</li>
 <li>Nhà vật lý gọi độ cao này là <strong>center of percussion</strong> (tâm va chạm).</li>
 <li>Muốn overspin phải đánh cao hơn nữa, sát <strong>miscue limit</strong> (điểm xa tâm nhất còn đánh được mà không miscue, khoảng 0.5 R) → rủi ro.</li>
 <li>→ Lấy rolling từ đầu cơ thì dễ; nhiều hơn rolling thì không. → <a href="16-follow.html">16. Follow</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-sweet-spot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-sweet-spot.svg" alt="Đánh ở 70% chiều cao bi thì bi lăn ngay." loading="lazy"></a><figcaption>Hình: Đánh ở 70% chiều cao bi thì bi lăn ngay.</figcaption></figure>
+<figure id="fig-47-sweet-spot"><a class="zoom" href="../img/vi/47-sweet-spot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-sweet-spot.svg" alt="Đánh ở 70% chiều cao bi thì bi lăn ngay." width="735" height="410" loading="lazy"></a><figcaption>Hình: Đánh ở 70% chiều cao bi thì bi lăn ngay.</figcaption></figure>
 
-<h3 id="buoc-5-ma-sat-ngang-be-cong-duong-di">Bước 5. Ma sát ngang bẻ cong đường đi</h3>
+<h3 id="step-5">Bước 5. Ma sát ngang bẻ cong đường đi</h3>
 <ul>
 <li>Nếu vòng quay không khớp với hướng đi, ma sát có một phần đẩy ngang.</li>
 <li>Lực đó giữ nguyên độ lớn và hướng suốt lúc bi trượt → đường đi là một <strong>parabola</strong> (đường parabol).</li>
@@ -66,19 +66,19 @@
 <li>Gặp ở cue ball sau khi chạm bi với topspin hoặc backspin, và ở <strong>swerve</strong> (cue ball đi cong) và <strong>massé</strong> (cú cong mạnh với cơ dựng cao). → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>, <a href="23-swerve.html">23. Swerve</a>, <a href="36-masse.html">36. Massé</a></li>
 <li>Camera hồng ngoại cho thấy vệt nóng trên nỉ: đó là các &quot;vết cháy&quot; trắng mà những cú như vậy để lại.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-parabola.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-parabola.svg" alt="Cue ball rolling sau cú cắt: đi theo tangent line, cong theo parabola, rồi đi thẳng; đánh nhanh thì cong muộn hơn." loading="lazy"></a><figcaption>Hình: Cue ball rolling sau cú cắt: đi theo tangent line, cong theo parabola, rồi đi thẳng; đánh nhanh thì cong muộn hơn.</figcaption></figure>
+<figure id="fig-47-parabola"><a class="zoom" href="../img/vi/47-parabola.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-parabola.svg" alt="Cue ball rolling sau cú cắt: đi theo tangent line, cong theo parabola, rồi đi thẳng; đánh nhanh thì cong muộn hơn." width="586" height="612" loading="lazy"></a><figcaption>Hình: Cue ball rolling sau cú cắt: đi theo tangent line, cong theo parabola, rồi đi thẳng; đánh nhanh thì cong muộn hơn.</figcaption></figure>
 
-<h3 id="buoc-6-vong-quay-quanh-truc-dung-duoc-de-yen">Bước 6. Vòng quay quanh trục đứng được để yên</h3>
+<h3 id="step-6">Bước 6. Vòng quay quanh trục đứng được để yên</h3>
 <ul>
 <li><strong>Sidespin</strong> (xoáy ngang) làm bi quay quanh trục thẳng đứng. Nỉ chỉ lấy đi xoáy này rất chậm.</li>
 <li>→ Nó kéo dài, và không đổi đường đi chút nào cho tới khi bi chạm băng.</li>
 <li>Cơ nâng đuôi còn thêm một vòng quay nghiêng (<strong>massé spin</strong>) → vòng quay đó thì bẻ cong đường đi (Bước 5).</li>
 <li>→ Giữ cơ nằm ngang hết mức, trừ khi bạn muốn bi cong. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="23-swerve.html">23. Swerve</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-spin-axes.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-spin-axes.svg" alt="Cơ ngang: trục spin đứng, đường thẳng. Cơ nâng (elevated): trục nghiêng, đường cong." loading="lazy"></a><figcaption>Hình: Cơ ngang: trục spin đứng, đường thẳng. Cơ nâng (elevated): trục nghiêng, đường cong.</figcaption></figure>
+<figure id="fig-47-spin-axes"><a class="zoom" href="../img/vi/47-spin-axes.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-spin-axes.svg" alt="Cơ ngang: trục spin đứng, đường thẳng. Cơ nâng (elevated): trục nghiêng, đường cong." width="765" height="362" loading="lazy"></a><figcaption>Hình: Cơ ngang: trục spin đứng, đường thẳng. Cơ nâng (elevated): trục nghiêng, đường cong.</figcaption></figure>
 
-<h2 id="phan-2-bi-va-bi">Phần 2. Bi và bi <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-7-mot-cu-nay-nhanh-gan-nhu-hoan-hao">Bước 7. Một cú nảy nhanh, gần như hoàn hảo</h3>
+<h2 id="part-2">Phần 2. Bi và bi <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-7">Bước 7. Một cú nảy nhanh, gần như hoàn hảo</h3>
 <ul>
 <li>Hai bi nặng bằng nhau, nảy gần như không mất mát: hệ số đàn hồi 0.92–0.98.</li>
 <li>Lực đẩy giữa hai bi đi theo <strong>line of centers</strong> (đường nối hai tâm lúc chạm).</li>
@@ -86,9 +86,9 @@
 <li>→ Lúc chạm không có xoáy: hai bi rời nhau theo góc 90°. → <a href="15-stun.html">15. Stun</a></li>
 <li>Bi thật mất một ít năng lượng (hệ số đàn hồi khoảng 0.93) → gần với &quot;luật 85°&quot; hơn.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-line-of-centers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-line-of-centers.svg" alt="Lúc chạm, phần v dọc line of centers truyền sang object ball; phần còn lại ở lại: tách nhau 90°." loading="lazy"></a><figcaption>Hình: Lúc chạm, phần v dọc line of centers truyền sang object ball; phần còn lại ở lại: tách nhau 90°.</figcaption></figure>
+<figure id="fig-47-line-of-centers"><a class="zoom" href="../img/vi/47-line-of-centers.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-line-of-centers.svg" alt="Lúc chạm, phần v dọc line of centers truyền sang object ball; phần còn lại ở lại: tách nhau 90°." width="660" height="481" loading="lazy"></a><figcaption>Hình: Lúc chạm, phần v dọc line of centers truyền sang object ball; phần còn lại ở lại: tách nhau 90°.</figcaption></figure>
 
-<h3 id="buoc-8-luc-cham-toc-do-di-mat-nhung-xoay-o-lai">Bước 8. Lúc chạm, tốc độ đi mất nhưng xoáy ở lại</h3>
+<h3 id="step-8">Bước 8. Lúc chạm, tốc độ đi mất nhưng xoáy ở lại</h3>
 <ul>
 <li>Ma sát giữa hai bi nhỏ (0.03–0.08) → gần như không đổi xoáy của cue ball.</li>
 <li>Nên sau khi chạm, cue ball vẫn giữ topspin hoặc backspin, nhưng tốc độ và hướng đã khác.</li>
@@ -96,9 +96,9 @@
 <li>Rolling → lệch khoảng 30° khỏi đường ngắm, quanh half-ball hit. Lớn nhất: khoảng 33.7°. → <a href="19-30-90-rules.html">19. 30° and 90° rules</a></li>
 <li>Backspin tốt, cut angle dưới khoảng 40° → khoảng 3 lần cut angle. Cú thẳng, bi rolling → bi follow tiếp với khoảng 2/7 tốc độ. → <a href="16-follow.html">16. Follow</a>, <a href="17-draw.html">17. Draw</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-spin-stays.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-spin-stays.svg" alt="Lúc chạm, tốc độ sang object ball; topspin ở lại và thành follow." loading="lazy"></a><figcaption>Hình: Lúc chạm, tốc độ sang object ball; topspin ở lại và thành follow.</figcaption></figure>
+<figure id="fig-47-spin-stays"><a class="zoom" href="../img/vi/47-spin-stays.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-spin-stays.svg" alt="Lúc chạm, tốc độ sang object ball; topspin ở lại và thành follow." width="960" height="689" loading="lazy"></a><figcaption>Hình: Lúc chạm, tốc độ sang object ball; topspin ở lại và thành follow.</figcaption></figure>
 
-<h3 id="buoc-9-ma-sat-nho-van-co-tac-dung-throw">Bước 9. Ma sát nhỏ vẫn có tác dụng: throw</h3>
+<h3 id="step-9">Bước 9. Ma sát nhỏ vẫn có tác dụng: throw</h3>
 <ul>
 <li>Lúc chạm, hai mặt bi có thể cọ ngang qua nhau: do cú cắt, hoặc do sidespin.</li>
 <li>Cọ → ma sát đẩy object ball lệch khỏi line of centers → <strong>throw</strong> (object ball bị đẩy lệch hướng do ma sát).</li>
@@ -106,26 +106,26 @@
 <li>Ma sát giữa hai bi nhỏ hơn khi hai mặt cọ nhanh hơn → cú chậm throw nhiều hơn.</li>
 <li>→ <a href="24-throw.html">24. Throw</a>, <a href="26-combination.html">26. Combination</a>, <a href="27-frozen.html">27. Frozen balls</a>, <a href="25-rail-cut.html">25. Rail cut</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/24-cit-sit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/24-cit-sit.svg" alt="Throw, góc vẽ phóng đại. (a) CIT: chỗ cọ đẩy object ball về hướng cue ball đang đi. (b) SIT: xoáy trái đẩy bi sang phải." loading="lazy"></a><figcaption>Hình: Throw, góc vẽ phóng đại. (a) CIT: chỗ cọ đẩy object ball về hướng cue ball đang đi. (b) SIT: xoáy trái đẩy bi sang phải.</figcaption></figure>
+<figure id="fig-24-cit-sit"><a class="zoom" href="../img/vi/24-cit-sit.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/24-cit-sit.svg" alt="Throw, góc vẽ phóng đại. (a) CIT: chỗ cọ đẩy object ball về hướng cue ball đang đi. (b) SIT: xoáy trái đẩy bi sang phải." width="204000" height="136429" loading="lazy"></a><figcaption>Hình: Throw, góc vẽ phóng đại. (a) CIT: chỗ cọ đẩy object ball về hướng cue ball đang đi. (b) SIT: xoáy trái đẩy bi sang phải.</figcaption></figure>
 
-<h2 id="phan-3-dau-co-bang-va-mat-da">Phần 3. Đầu cơ, băng và mặt đá <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-10-dau-co-cham-bi-chung-mot-phan-nghin-giay">Bước 10. Đầu cơ chạm bi chừng một phần nghìn giây</h3>
+<h2 id="part-3">Phần 3. Đầu cơ, băng và mặt đá <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-10">Bước 10. Đầu cơ chạm bi chừng một phần nghìn giây</h3>
 <ul>
 <li>Đầu cơ chỉ chạm bi khoảng 1–2 phần nghìn giây. Tốc độ và độ cứng đầu cơ làm nó đổi một chút.</li>
 <li>→ Viên bi chỉ &quot;biết&quot; hai điều: tip chạm ở đâu và cơ đi nhanh cỡ nào.</li>
 <li>Kiểu stroke, tay cầm, follow-through: chỉ có tác dụng qua hai điều đó.</li>
 <li>Ma sát giữa tip và bi khoảng 0.6 → vì thế tip cần <strong>chalk</strong> (lơ), và vì thế có miscue limit. → <a href="10-stroke.html">10. Stroke</a>, <a href="44-chalk.html">44. Chalk</a></li>
 </ul>
-<h3 id="buoc-11-squirt-bi-day-co-co-day-lai">Bước 11. Squirt: bi đẩy cơ, cơ đẩy lại</h3>
+<h3 id="step-11">Bước 11. Squirt: bi đẩy cơ, cơ đẩy lại</h3>
 <ul>
 <li>Đánh lệch tâm → bi bắt đầu quay dưới tip → nó đẩy đầu ngọn cơ sang ngang.</li>
 <li>Đầu ngọn cơ có khối lượng → nó đẩy ngược lại vào bi → cue ball <strong>squirt</strong> (bị lệch hướng) sang phía kia.</li>
 <li>Chỉ 6–8 in cuối của shaft (phần ngọn cơ) là có tính (gọi là <strong>endmass</strong>) → đầu cơ nhẹ hơn, squirt ít hơn.</li>
 <li>Squirt tăng gần như tỉ lệ thuận với độ lệch tâm của tip. → <a href="22-squirt.html">22. Squirt</a>, <a href="42-cue.html">42. Cue</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-squirt-push.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-squirt-push.svg" alt="Đầu cơ bị đẩy sang ngang và đẩy lại: bi squirt." loading="lazy"></a><figcaption>Hình: Đầu cơ bị đẩy sang ngang và đẩy lại: bi squirt.</figcaption></figure>
+<figure id="fig-47-squirt-push"><a class="zoom" href="../img/vi/47-squirt-push.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-squirt-push.svg" alt="Đầu cơ bị đẩy sang ngang và đẩy lại: bi squirt." width="540" height="518" loading="lazy"></a><figcaption>Hình: Đầu cơ bị đẩy sang ngang và đẩy lại: bi squirt.</figcaption></figure>
 
-<h3 id="buoc-12-bang-bi-nen-va-bam-bi">Bước 12. Băng bị nén và bám bi</h3>
+<h3 id="step-12">Bước 12. Băng bị nén và bám bi</h3>
 <ul>
 <li><strong>Cushion</strong> (băng) cao su bị nén nhiều hơn bạn tưởng. Nó trả lại chỉ một phần cú nảy.</li>
 <li>Lúc bị nén, nó bám vào bi → nó đổi xoáy của bi.</li>
@@ -133,18 +133,18 @@
 <li>Xoáy còn lại sau khi nảy trượt trên nỉ → đường đi cong (Bước 5). Đường dội của bi đang lăn cong về phía trước → dài ra. → <a href="34-bank-kick.html">34. Bank and kick</a>, <a href="18-speed.html">18. Speed</a></li>
 <li>Băng còn có thể cho bi sidespin: bi nhanh chạm băng gần của lỗ góc sẽ lắc ra ngoài. → <a href="14-pocket.html">14. Pocket</a></li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-cushion-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-cushion-spin.svg" alt="Nhìn chấm đỏ: cushion làm mất spin lăn, hoặc tạo spin lăn sau cú stun." loading="lazy"></a><figcaption>Hình: Nhìn chấm đỏ: cushion làm mất spin lăn, hoặc tạo spin lăn sau cú stun.</figcaption></figure>
+<figure id="fig-47-cushion-spin"><a class="zoom" href="../img/vi/47-cushion-spin.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-cushion-spin.svg" alt="Nhìn chấm đỏ: cushion làm mất spin lăn, hoặc tạo spin lăn sau cú stun." width="855" height="503" loading="lazy"></a><figcaption>Hình: Nhìn chấm đỏ: cushion làm mất spin lăn, hoặc tạo spin lăn sau cú stun.</figcaption></figure>
 
-<h3 id="buoc-13-mat-da-danh-chui-xuong-bi-nay-len">Bước 13. Mặt đá: đánh chúi xuống, bi nảy lên</h3>
+<h3 id="step-13">Bước 13. Mặt đá: đánh chúi xuống, bi nảy lên</h3>
 <ul>
 <li>Cơ đánh chúi xuống ép bi vào bàn → bi nảy lên → một cú <strong>jump</strong> (nhảy bi).</li>
 <li>Mọi cú mạnh đều làm bi nảy nhẹ, kể cả khi cơ nằm ngang. → <a href="35-jump.html">35. Jump</a></li>
 <li>Cue ball còn đang bay khi tới object ball → nó bật lên khỏi bi đó. Với cú cắt, bi bị cắt quá tay. → <a href="30-break.html">30. Break</a></li>
 <li>Bi chạm băng cũng bị ép xuống nỉ → nỉ mòn → thành <strong>rail groove</strong> (vệt trên nỉ nơi bi nằm khi chạm băng).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/47-slate-bounce.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-slate-bounce.svg" alt="Đánh chúc xuống: cue ép bi xuống slate, slate đẩy bi bật ngược lên và bi nảy lên." loading="lazy"></a><figcaption>Hình: Đánh chúc xuống: cue ép bi xuống slate, slate đẩy bi bật ngược lên và bi nảy lên.</figcaption></figure>
+<figure id="fig-47-slate-bounce"><a class="zoom" href="../img/vi/47-slate-bounce.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/47-slate-bounce.svg" alt="Đánh chúc xuống: cue ép bi xuống slate, slate đẩy bi bật ngược lên và bi nảy lên." width="810" height="395" loading="lazy"></a><figcaption>Hình: Đánh chúc xuống: cue ép bi xuống slate, slate đẩy bi bật ngược lên và bi nảy lên.</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Các giá trị vật lý.</strong> Bi 2.25 in, 6 oz; hệ số đàn hồi của băng 0.6–0.9; của tip da khoảng 0.71–0.75. → <a href="https://drdavepoolinfo.com/faq/physics/physical-properties/" target="_blank" rel="noopener">physical properties</a></li>
 <li><strong>Coriolis.</strong> Nhà toán học đã tìm ra đường parabol, giới hạn tip ở nửa bán kính và cách ngắm massé, năm 1835. → <a href="https://drdavepoolinfo.com/faq/physics/coriolis/" target="_blank" rel="noopener">Coriolis</a>, <a href="https://drdavepoolinfo.com/physics_articles/Alciatore_pool_physics_article.pdf" target="_blank" rel="noopener">bài báo về các nguyên lý vật lý</a></li>
@@ -153,12 +153,12 @@
 <li><strong>Cơ rung và tip bị nén.</strong> Thấy rõ khi quay siêu chậm; không có luật nào cần học từ đó. → <a href="https://youtu.be/NWkX9JCWCK0" target="_blank" rel="noopener">video siêu chậm</a></li>
 <li><strong>Phần mềm mô phỏng và tài liệu đọc thêm.</strong> Phần mềm tốt khớp với bàn thật khá sát, nhưng không hoàn toàn. → <a href="https://drdavepoolinfo.com/faq/physics/simulator/" target="_blank" rel="noopener">simulators</a>, <a href="https://drdavepoolinfo.com/physics/" target="_blank" rel="noopener">physics resources</a>, <a href="https://drdavepoolinfo.com/faq/physics/learning-resources/" target="_blank" rel="noopener">tài liệu dạy học</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>Bài kiểm tra vật lý.</strong> 50 câu trắc nghiệm về mọi thứ ở trên. Làm bài, rồi đối chiếu với các video đáp án của ông. (<a href="https://drdavepoolinfo.com/resource_files/pool_physics_quiz.pdf" target="_blank" rel="noopener">bài kiểm tra</a>, <a href="https://youtu.be/sVzS5zsNbs8" target="_blank" rel="noopener">đáp án 1–10</a>, <a href="https://youtu.be/IPi1NuZSYqg" target="_blank" rel="noopener">đáp án 11–30</a>)</li>
 <li><strong>Xem thật chậm.</strong> Mười hiệu ứng quay siêu chậm: xoáy, bi lắc ở miệng lỗ, đường cong, squirt, băng bị nén, nhảy bi. (<a href="https://youtu.be/NWkX9JCWCK0" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>Cue ball được đánh với topspin rất mạnh, cao hơn hẳn mức 70%. Trước khi lăn, nó nhanh lên hay chậm đi? Vì sao?</li>
 <li>Vì sao cue ball stun đi thẳng theo tangent line, còn cue ball đang lăn thì cong về phía trước?</li>
@@ -171,7 +171,7 @@
 <li>Nó rời băng ở trạng thái trượt, mất độ lăn (Bước 12). Sau đó nỉ biến nó thành rolling trở lại (Bước 2).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://drdavepoolinfo.com/physics_articles/Alciatore_pool_physics_article.pdf" target="_blank" rel="noopener">bài báo về các nguyên lý vật lý</a> (đổi xoáy, center of percussion, đường parabol, sidespin và massé spin), <a href="https://drdavepoolinfo.com/faq/physics/physical-properties/" target="_blank" rel="noopener">physical properties</a>, <a href="https://youtu.be/NWkX9JCWCK0" target="_blank" rel="noopener">video siêu chậm</a> (vết cháy)</li>
 <li>Phần 2: <a href="https://drdavepoolinfo.com/physics_articles/Alciatore_pool_physics_article.pdf" target="_blank" rel="noopener">bài báo về các nguyên lý vật lý</a> (90° và 30° rules, throw), <a href="https://drdavepoolinfo.com/faq/physics/physical-properties/" target="_blank" rel="noopener">physical properties</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-4.pdf" target="_blank" rel="noopener">TP A.4</a> (2/7 tốc độ sau cú thẳng), <a href="https://drdavepoolinfo.com/faq/draw/trisect/" target="_blank" rel="noopener">trisect system</a> (3 lần cut angle)</li>

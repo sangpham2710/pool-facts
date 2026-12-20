@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>34. Bank and kick shots · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>Every such shot asks one question: which point on the rail do you aim at?</li>
 <li>The answer is a mirror point plus a correction whose direction you can predict. Dr. Dave lists over 20 systems; this sheet teaches the few he recommends and only names the rest.</li>
 </ul>
-<h2 id="part-1-the-mirror-model">Part 1. The mirror model <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-bank-or-kick-which-ball-goes-to-the-rail">Step 1. Bank or kick: which ball goes to the rail</h3>
+<h2 id="part-1">Part 1. The mirror model <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Bank or kick: which ball goes to the rail</h3>
 <ul>
 <li><strong>Kick shot</strong> = the <strong>cue ball</strong> (the white ball) hits a rail first, then the <strong>object ball</strong> (the ball you want to pocket).</li>
 <li><strong>Bank shot</strong> = the object ball hits a rail first, then goes into a <strong>pocket</strong>.</li>
@@ -30,9 +30,9 @@
 <li>Kick: your <strong>tip</strong> sets the spin of the ball that meets the rail. Bank: the object ball gets spin only from the hit.</li>
 <li>Both are low-percentage shots → use one only when you have no better option.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-bank-vs-kick.svg" alt="Kick: the cue ball goes to the rail first. Bank: the object ball does." loading="lazy"></a><figcaption>Figure: Kick: the cue ball goes to the rail first. Bank: the object ball does.</figcaption></figure>
+<figure id="fig-34-bank-vs-kick"><a class="zoom" href="../img/34-bank-vs-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-bank-vs-kick.svg" alt="Kick: the cue ball goes to the rail first. Bank: the object ball does." width="912" height="568" loading="lazy"></a><figcaption>Figure: Kick: the cue ball goes to the rail first. Bank: the object ball does.</figcaption></figure>
 
-<h3 id="step-2-two-numbers-on-the-rails-a-and-b">Step 2. Two numbers on the rails: a and b</h3>
+<h3 id="step-2">Step 2. Two numbers on the rails: a and b</h3>
 <ul>
 <li><strong>Diamonds</strong> = the evenly spaced marks on the rails. Use them as a ruler.</li>
 <li>The target is 0. Count diamonds along the rail, away from it.</li>
@@ -40,7 +40,7 @@
 <li>Any target works the same way: a <strong>corner pocket</strong>, a <strong>side pocket</strong>, or a ball near a rail. Long rail or short rail.</li>
 <li>Built from zero, with a picture: <a href="../en/sliding-bank-4-10.html">sliding bank 4-10</a>, Steps 1 to 3.</li>
 </ul>
-<h3 id="step-3-the-mirror-rule-b-a-2">Step 3. The mirror rule: b = a / 2</h3>
+<h3 id="step-3">Step 3. The mirror rule: b = a / 2</h3>
 <ul>
 <li>A mirror: angle in = angle out.</li>
 <li>→ The ball moves sideways as far coming back as going out → a − b = b.</li>
@@ -48,28 +48,28 @@
 <li>Lines to memorise: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5.</li>
 <li>Most systems below are this rule plus a correction.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror.svg" alt="Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1)." loading="lazy"></a><figcaption>Figure: Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1).</figcaption></figure>
+<figure id="fig-34-mirror"><a class="zoom" href="../img/34-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror.svg" alt="Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1)." width="512" height="544" loading="lazy"></a><figcaption>Figure: Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1).</figcaption></figure>
 
-<h3 id="step-4-short-and-long-the-two-ways-to-miss">Step 4. Short and long: the two ways to miss</h3>
+<h3 id="step-4">Step 4. Short and long: the two ways to miss</h3>
 <ul>
 <li><strong>Short</strong> = the ball comes off the rail straighter than planned → it does not reach the target.</li>
 <li><strong>Long</strong> = it comes off at a wider angle → it goes past the target.</li>
 <li>Went short → make the ball hit the rail closer to the target (smaller b).</li>
 <li>Went long → make it hit the rail farther from the target (larger b).</li>
 </ul>
-<figure><a class="zoom" href="../img/34-short.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-short.svg" alt="Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green)." loading="lazy"></a><figcaption>Figure: Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green).</figcaption></figure>
+<figure id="fig-34-short"><a class="zoom" href="../img/34-short.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-short.svg" alt="Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green)." width="512" height="633" loading="lazy"></a><figcaption>Figure: Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green).</figcaption></figure>
 
-<h2 id="part-2-why-a-real-ball-is-not-a-mirror">Part 2. Why a real ball is not a mirror <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-5-rolling-or-sliding-at-the-rail">Step 5. Rolling or sliding at the rail</h3>
+<h2 id="part-2">Part 2. Why a real ball is not a mirror <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-5">Step 5. Rolling or sliding at the rail</h3>
 <ul>
 <li><strong>Sliding</strong> = no topspin and no backspin at the rail (stun). <strong>Rolling</strong> = natural topspin.</li>
 <li>Sliding → the ball comes off short of the mirror rule, curving only slightly → <strong>b &lt; a / 2</strong>.</li>
 <li>Rolling → topspin curves the path forward after the bounce → longer → about b = a / 2 again.</li>
 <li>Backspin, on a kick → the path curves back after the bounce → shorter still.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-rebound-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-rebound-spin.svg" alt="Same path into the rail: rolling curves forward, stun comes off short, backspin curves back. Below, side view: the cushion adds roll." loading="lazy"></a><figcaption>Figure: Same path into the rail: rolling curves forward, stun comes off short, backspin curves back. Below, side view: the cushion adds roll.</figcaption></figure>
+<figure id="fig-34-rebound-spin"><a class="zoom" href="../img/34-rebound-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-rebound-spin.svg" alt="Same path into the rail: rolling curves forward, stun comes off short, backspin curves back. Below, side view: the cushion adds roll." width="100000" height="216061" loading="lazy"></a><figcaption>Figure: Same path into the rail: rolling curves forward, stun comes off short, backspin curves back. Below, side view: the cushion adds roll.</figcaption></figure>
 
-<h3 id="step-6-speed-and-distance-decide-which-one">Step 6. Speed and distance decide which one</h3>
+<h3 id="step-6">Step 6. Speed and distance decide which one</h3>
 <ul>
 <li>On a bank, the object ball picks up roll as it drags across the cloth.</li>
 <li><strong>Frozen</strong> to the rail (touching it) or very close → still sliding at any speed.</li>
@@ -77,9 +77,9 @@
 <li>Medium speed → partial roll → the angle depends too much on speed. Good bankers rarely use it.</li>
 <li>Fast also varies less from table to table. The cost: a pocket accepts a fast ball less easily.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-roll-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-roll-distance.svg" alt="Side view, equal time steps: far and slow, the object ball reaches the rail rolling (longer); fast, or close to the rail, it is still sliding (shorter)." loading="lazy"></a><figcaption>Figure: Side view, equal time steps: far and slow, the object ball reaches the rail rolling (longer); fast, or close to the rail, it is still sliding (shorter).</figcaption></figure>
+<figure id="fig-34-roll-distance"><a class="zoom" href="../img/34-roll-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-roll-distance.svg" alt="Side view, equal time steps: far and slow, the object ball reaches the rail rolling (longer); fast, or close to the rail, it is still sliding (shorter)." width="809" height="490" loading="lazy"></a><figcaption>Figure: Side view, equal time steps: far and slow, the object ball reaches the rail rolling (longer); fast, or close to the rail, it is still sliding (shorter).</figcaption></figure>
 
-<h3 id="step-7-sidespin-none-unless-you-mean-it">Step 7. Sidespin: none, unless you mean it</h3>
+<h3 id="step-7">Step 7. Sidespin: none, unless you mean it</h3>
 <ul>
 <li><strong>Running spin</strong> = sidespin that makes a ball leave the rail longer and faster. <strong>Reverse spin</strong> = shorter and slower.</li>
 <li>Kick straight into a rail, typical conditions: 1/3, 2/3, 3/3 of maximum spin → about 1, 2, 3 diamonds of shift across the table.</li>
@@ -87,9 +87,9 @@
 <li>→ A system that assumes no sidespin needs the tip exactly on the vertical centre line. Even a hair of sidespin misses.</li>
 <li>On a bank, a cut or cue-ball sidespin puts sidespin on the object ball → same effect (Step 14).</li>
 </ul>
-<figure><a class="zoom" href="../img/34-sidespin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-sidespin.svg" alt="Straight across the table: 1/3, 2/3, max sidespin → about 1, 2, 3 diamonds of shift." loading="lazy"></a><figcaption>Figure: Straight across the table: 1/3, 2/3, max sidespin → about 1, 2, 3 diamonds of shift.</figcaption></figure>
+<figure id="fig-34-sidespin"><a class="zoom" href="../img/34-sidespin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-sidespin.svg" alt="Straight across the table: 1/3, 2/3, max sidespin → about 1, 2, 3 diamonds of shift." width="512" height="574" loading="lazy"></a><figcaption>Figure: Straight across the table: 1/3, 2/3, max sidespin → about 1, 2, 3 diamonds of shift.</figcaption></figure>
 
-<h3 id="step-8-the-table">Step 8. The table</h3>
+<h3 id="step-8">Step 8. The table</h3>
 <ul>
 <li>A system gives a reference line only. Every table kicks and banks a little differently.</li>
 <li>New, clean, slick cloth and dry air → longer.</li>
@@ -97,17 +97,17 @@
 <li>Diamond brand tables play much shorter than other brands → aim to send the ball longer.</li>
 <li>→ Test a table before you trust a system on it (see &quot;Try it at the table&quot;).</li>
 </ul>
-<h2 id="part-3-the-two-systems-to-learn-first">Part 3. The two systems to learn first <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-9-two-rulers-the-diamonds-or-the-rail-groove">Step 9. Two rulers: the diamonds or the rail groove</h3>
+<h2 id="part-3">Part 3. The two systems to learn first <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-9">Step 9. Two rulers: the diamonds or the rail groove</h3>
 <ul>
 <li>So far a and b were counted &quot;through the diamonds&quot;: the line passes over the diamond marks on the rail tops.</li>
 <li><strong>Rail groove</strong> = the line where a ball sits when it touches the cushion. Its points are numbered across from the diamonds.</li>
 <li>The same line reads differently on each ruler: 4.4 → 2 in the rail groove is about 4.6 → 1.8 through the diamonds.</li>
 <li>→ Every system names its ruler. Keep to it.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-two-rulers.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rulers.svg" alt="One line, two rulers: 4.4 → 2 in the rail groove ≈ 4.6 → 1.8 through the diamonds." loading="lazy"></a><figcaption>Figure: One line, two rulers: 4.4 → 2 in the rail groove ≈ 4.6 → 1.8 through the diamonds.</figcaption></figure>
+<figure id="fig-34-two-rulers"><a class="zoom" href="../img/34-two-rulers.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rulers.svg" alt="One line, two rulers: 4.4 → 2 in the rail groove ≈ 4.6 → 1.8 through the diamonds." width="586" height="548" loading="lazy"></a><figcaption>Figure: One line, two rulers: 4.4 → 2 in the rail groove ≈ 4.6 → 1.8 through the diamonds.</figcaption></figure>
 
-<h3 id="step-10-rolling-ball-2-to-1-through-the-diamonds">Step 10. Rolling ball: 2-to-1 through the diamonds</h3>
+<h3 id="step-10">Step 10. Rolling ball: 2-to-1 through the diamonds</h3>
 <ul>
 <li>Dr. Dave calls it the most basic and important system.</li>
 <li>Condition: slow speed, ball rolling, no sidespin. For kicks, and for slow banks that reach full roll.</li>
@@ -115,9 +115,9 @@
 <li>Why this ruler: a rolling ball rebounds wider than it came in, and reading through the diamonds allows for that.</li>
 <li>Good up to about 5 → 2.5. Above that it goes long: on most tables, from a = 8 aim about one ball-width farther from the target than b = 4.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-two-to-one.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-to-one.svg" alt="2-to-1 through the diamonds: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, all into the corner." loading="lazy"></a><figcaption>Figure: 2-to-1 through the diamonds: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, all into the corner.</figcaption></figure>
+<figure id="fig-34-two-to-one"><a class="zoom" href="../img/34-two-to-one.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-to-one.svg" alt="2-to-1 through the diamonds: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, all into the corner." width="616" height="550" loading="lazy"></a><figcaption>Figure: 2-to-1 through the diamonds: 2 → 1, 3 → 1.5, 4 → 2, 5 → 2.5, all into the corner.</figcaption></figure>
 
-<h3 id="step-11-sliding-bank-twice-plus-tenths">Step 11. Sliding bank: twice-plus-tenths</h3>
+<h3 id="step-11">Step 11. Sliding bank: twice-plus-tenths</h3>
 <ul>
 <li>Dr. Dave calls it the most accurate system for sliding banks. It replaced his older 1/3-more-than-twice.</li>
 <li>Condition: object ball sliding (fast, or close to the rail at any speed), straight hit, no sidespin.</li>
@@ -125,10 +125,10 @@
 <li>Lines: 1.1 → 0.5, 2.2 → 1, 3.3 → 1.5, 4.4 → 2, and on up to 7.7 → 3.5.</li>
 <li>Through the diamonds these lines come close to b = 0.4 × a (Step 9: 1.8 ≈ 0.4 × 4.6). That is the <a href="../en/sliding-bank-4-10.html">4-10 system</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-twice-plus-tenths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-twice-plus-tenths.svg" alt="Twice-plus-tenths, read in the rail groove: a = 2.2 × b." loading="lazy"></a><figcaption>Figure: Twice-plus-tenths, read in the rail groove: a = 2.2 × b.</figcaption></figure>
+<figure id="fig-34-twice-plus-tenths"><a class="zoom" href="../img/34-twice-plus-tenths.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-twice-plus-tenths.svg" alt="Twice-plus-tenths, read in the rail groove: a = 2.2 × b." width="912" height="568" loading="lazy"></a><figcaption>Figure: Twice-plus-tenths, read in the rail groove: a = 2.2 × b.</figcaption></figure>
 
-<h2 id="part-4-using-and-adjusting-the-two-systems">Part 4. Using and adjusting the two systems <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-a-ball-between-two-lines">Step 12. A ball between two lines</h3>
+<h2 id="part-4">Part 4. Using and adjusting the two systems <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. A ball between two lines</h3>
 <ul>
 <li>Most shots are not on a memorised line. There are two ways to find the line through your ball.</li>
 <li>Numbers: lay the cue through the ball, read a and b, and turn the cue until they fit the rule.</li>
@@ -136,9 +136,9 @@
 <li>Pivot: start on the nearest line. Turn the cue so its back end moves twice as far as the tip.</li>
 <li>Do not slide the cue parallel off a system line: between two lines that misses badly.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-between-lines.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-between-lines.svg" alt="Pivot from the nearest line (back end moves twice as far as the tip) → in. Slide it parallel → miss." loading="lazy"></a><figcaption>Figure: Pivot from the nearest line (back end moves twice as far as the tip) → in. Slide it parallel → miss.</figcaption></figure>
+<figure id="fig-34-between-lines"><a class="zoom" href="../img/34-between-lines.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-between-lines.svg" alt="Pivot from the nearest line (back end moves twice as far as the tip) → in. Slide it parallel → miss." width="401" height="735" loading="lazy"></a><figcaption>Figure: Pivot from the nearest line (back end moves twice as far as the tip) → in. Slide it parallel → miss.</figcaption></figure>
 
-<h3 id="step-13-a-faster-rolling-kick-same-rule-new-ruler">Step 13. A faster rolling kick: same rule, new ruler</h3>
+<h3 id="step-13">Step 13. A faster rolling kick: same rule, new ruler</h3>
 <ul>
 <li>More speed → the forward curve comes later → the kick comes up shorter.</li>
 <li>Fix: keep b = a / 2, but move the ruler in from the diamonds toward the rail groove.</li>
@@ -146,9 +146,9 @@
 <li>Medium, or target 1–2 diamonds from the rail → the centre of the cushion (tip under the cushion).</li>
 <li>Fast, or target less than 1 diamond from the rail → the rail groove.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-speed-rulers.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-speed-rulers.svg" alt="Faster kick → move the ruler from the diamonds toward the rail groove." loading="lazy"></a><figcaption>Figure: Faster kick → move the ruler from the diamonds toward the rail groove.</figcaption></figure>
+<figure id="fig-34-speed-rulers"><a class="zoom" href="../img/34-speed-rulers.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-speed-rulers.svg" alt="Faster kick → move the ruler from the diamonds toward the rail groove." width="370" height="205" loading="lazy"></a><figcaption>Figure: Faster kick → move the ruler from the diamonds toward the rail groove.</figcaption></figure>
 
-<h3 id="step-14-a-bank-with-a-cut-the-hit-spins-the-object-ball">Step 14. A bank with a cut: the hit spins the object ball</h3>
+<h3 id="step-14">Step 14. A bank with a cut: the hit spins the object ball</h3>
 <ul>
 <li>Friction at the hit gives the object ball sidespin: <strong>cut-induced spin</strong> from a cut, <strong>spin transfer</strong> from cue-ball sidespin.</li>
 <li><strong>Outside cut</strong> = the cue ball hits the object ball on the side away from the bank direction → reverse spin → short.</li>
@@ -156,9 +156,9 @@
 <li>Cue-ball sidespin passes on the opposite spin: left on the cue ball → right on the object ball.</li>
 <li>Two fixes: over-cut slightly, or use <strong>gearing outside spin</strong> (the balls mesh like gears, so neither effect occurs) → <a href="21-sidespin.html">21. Sidespin</a>, <a href="24-throw.html">24. Throw</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-cut-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-cut-spin.svg" alt="Same object-ball path: inside cut → long, outside cut → short (drawn exaggerated)." loading="lazy"></a><figcaption>Figure: Same object-ball path: inside cut → long, outside cut → short (drawn exaggerated).</figcaption></figure>
+<figure id="fig-34-cut-spin"><a class="zoom" href="../img/34-cut-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-cut-spin.svg" alt="Same object-ball path: inside cut → long, outside cut → short (drawn exaggerated)." width="620" height="550" loading="lazy"></a><figcaption>Figure: Same object-ball path: inside cut → long, outside cut → short (drawn exaggerated).</figcaption></figure>
 
-<h3 id="step-15-changing-the-angle-on-purpose">Step 15. Changing the angle on purpose</h3>
+<h3 id="step-15">Step 15. Changing the angle on purpose</h3>
 <ul>
 <li>Shorter kick: backspin curves the cue ball back after the bounce. Adding reverse spin shortens it more.</li>
 <li>Shorter rolling kick with no spin: more speed delays the forward curve.</li>
@@ -166,7 +166,7 @@
 <li>Bank: more speed shortens it. Transferred spin shortens or lengthens it (&quot;twisting&quot; the bank).</li>
 <li>Curving a bank&#39;s path short after the bounce: possible, but far less than many people think.</li>
 </ul>
-<h3 id="step-16-the-double-kiss">Step 16. The double kiss</h3>
+<h3 id="step-16">Step 16. The double kiss</h3>
 <ul>
 <li><strong>Double kiss</strong> = on a bank, the returning object ball hits the cue ball again. Hard to avoid when the object ball is near the rail.</li>
 <li>Check for a <strong>cross-corner bank</strong> (off a long rail into a corner pocket): extend the line through both ball centres.</li>
@@ -174,8 +174,8 @@
 <li>Through the pocket&#39;s centre → very low risk. The exact critical line varies a little from table to table.</li>
 <li>Ways out: a fuller hit with more speed. Or backspin with outside spin to clear in front; topspin with inside spin to clear behind.</li>
 </ul>
-<h2 id="part-5-other-cases-one-system-each">Part 5. Other cases, one system each <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-17-no-numbers-equal-distance-and-mirror">Step 17. No numbers: equal-distance and mirror</h3>
+<h2 id="part-5">Part 5. Other cases, one system each <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-17">Step 17. No numbers: equal-distance and mirror</h3>
 <ul>
 <li>Both find the same rail point as 2-to-1, by eye, with the balls anywhere on the table.</li>
 <li><strong>Equal-distance</strong>: cue over the cue ball, tip on the rail. Slide the tip until it is halfway between the cue&#39;s line and the target.</li>
@@ -183,9 +183,9 @@
 <li>&quot;The rail&quot; here is the ruler of Step 13, chosen by speed. On a bank, measure from the object ball to the pocket.</li>
 <li>Dr. Dave calls mirror the simplest, and uses equal-distance for balls in random positions.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-mirror-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror-kick.svg" alt="Mirror: copy the target's distance from the ruler to the other side, and aim at that image." loading="lazy"></a><figcaption>Figure: Mirror: copy the target&#39;s distance from the ruler to the other side, and aim at that image.</figcaption></figure>
+<figure id="fig-34-mirror-kick"><a class="zoom" href="../img/34-mirror-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror-kick.svg" alt="Mirror: copy the target's distance from the ruler to the other side, and aim at that image." width="560" height="489" loading="lazy"></a><figcaption>Figure: Mirror: copy the target&#39;s distance from the ruler to the other side, and aim at that image.</figcaption></figure>
 
-<h3 id="step-18-shallow-kick-at-a-ball-near-the-rail-contact-point-mirror">Step 18. Shallow kick at a ball near the rail: contact-point mirror</h3>
+<h3 id="step-18">Step 18. Shallow kick at a ball near the rail: contact-point mirror</h3>
 <ul>
 <li>Condition: object ball about one ball-width off the cushion, shallow angle, cue ball rolling at slow to medium speed.</li>
 <li>Find the <strong>contact point</strong> you need on the object ball. Measure from it to the <strong>nose</strong> (front edge) of the cushion.</li>
@@ -193,9 +193,9 @@
 <li>Too slow → the hit is too full. Too fast → too thin.</li>
 <li>Ball closer than one ball-width → aim nearer the ball. Farther → aim farther from it.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-contact-point-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-contact-point-mirror.svg" alt="Contact-point mirror: copy d (contact point to cushion nose) beyond the nose and aim the cue ball's center there." loading="lazy"></a><figcaption>Figure: Contact-point mirror: copy d (contact point to cushion nose) beyond the nose and aim the cue ball&#39;s center there.</figcaption></figure>
+<figure id="fig-34-contact-point-mirror"><a class="zoom" href="../img/34-contact-point-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-contact-point-mirror.svg" alt="Contact-point mirror: copy d (contact point to cushion nose) beyond the nose and aim the cue ball's center there." width="520" height="249" loading="lazy"></a><figcaption>Figure: Contact-point mirror: copy d (contact point to cushion nose) beyond the nose and aim the cue ball&#39;s center there.</figcaption></figure>
 
-<h3 id="step-19-two-rails-midpoint-parallel-shift">Step 19. Two rails: midpoint-parallel-shift</h3>
+<h3 id="step-19">Step 19. Two rails: midpoint-parallel-shift</h3>
 <ul>
 <li>For a kick off two rails around a corner. Dr. Dave calls it the most common and useful system for these.</li>
 <li>Find the midpoint between the cue ball and the target. Point the cue through it at the corner pocket.</li>
@@ -203,9 +203,9 @@
 <li>Hit a rolling cue ball with running spin. Benchmark amount: tip at 10:30 or 1:30 on a clock face.</li>
 <li>Sidespin deflects the cue ball (<strong>squirt</strong>) → correct your aim for it → <a href="22-squirt.html">22. Squirt</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-two-rail-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rail-kick.svg" alt="1 = midpoint → corner pocket. 2 = the same direction, moved over to the cue ball." loading="lazy"></a><figcaption>Figure: 1 = midpoint → corner pocket. 2 = the same direction, moved over to the cue ball.</figcaption></figure>
+<figure id="fig-34-two-rail-kick"><a class="zoom" href="../img/34-two-rail-kick.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rail-kick.svg" alt="1 = midpoint → corner pocket. 2 = the same direction, moved over to the cue ball." width="596" height="613" loading="lazy"></a><figcaption>Figure: 1 = midpoint → corner pocket. 2 = the same direction, moved over to the cue ball.</figcaption></figure>
 
-<h3 id="step-20-correcting-the-two-rail-kick">Step 20. Correcting the two-rail kick</h3>
+<h3 id="step-20">Step 20. Correcting the two-rail kick</h3>
 <ul>
 <li>No correction needed: midpoint line on the 45° diagonal through side and corner pocket, target a medium distance from the second rail.</li>
 <li>Target close to the second rail → short → aim farther from the corner pocket. Target far → long → aim closer.</li>
@@ -213,9 +213,9 @@
 <li>Too little spin → long. Too much spin → short.</li>
 <li>Speed: with the benchmark spin and a corrected aim, it changes almost nothing.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-two-rail-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rail-distance.svg" alt="Off the second rail the cue ball comes off short, then bends forward: a target close to that rail is passed short (aim farther from the pocket), a far one long (aim closer)." loading="lazy"></a><figcaption>Figure: Off the second rail the cue ball comes off short, then bends forward: a target close to that rail is passed short (aim farther from the pocket), a far one long (aim closer).</figcaption></figure>
+<figure id="fig-34-two-rail-distance"><a class="zoom" href="../img/34-two-rail-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-two-rail-distance.svg" alt="Off the second rail the cue ball comes off short, then bends forward: a target close to that rail is passed short (aim farther from the pocket), a far one long (aim closer)." width="496" height="662" loading="lazy"></a><figcaption>Figure: Off the second rail the cue ball comes off short, then bends forward: a target close to that rail is passed short (aim farther from the pocket), a far one long (aim closer).</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Plus System</strong> (he uses it). Two- and three-rail kicks that hit a short rail first, rolling with running spin. End-rail diamonds count 3, 5, 7; the number you aim at is how many diamonds the cue ball shifts up the long rail. His choice when the balls are too far apart for Step 19. → <a href="https://drdavepoolinfo.com/faq/bank-kick/plus/" target="_blank" rel="noopener">Plus System</a>, <a href="https://drdavepoolinfo.com/resource_files/Plus_System.pdf" target="_blank" rel="noopener">handout</a></li>
 <li><strong>Corner-5 System</strong> (he uses it; he calls it one of the most complicated). Kicks off two or more rails that hit a long rail first. Third-rail number = cue-ball number − first-rail number. The one line to know: from the corner, aim near 2.5 on the long rail → three rails to the opposite corner. → <a href="https://drdavepoolinfo.com/faq/bank-kick/corner-5/" target="_blank" rel="noopener">Corner-5</a>, <a href="https://drdavepoolinfo.com/resource_files/Corner-5_System.pdf" target="_blank" rel="noopener">handout</a></li>
@@ -242,13 +242,13 @@
 <li><strong>Jump or massé instead of a kick.</strong> Other ways around a blocking ball. → <a href="35-jump.html">35. Jump</a>, <a href="36-masse.html">36. Massé</a></li>
 <li><strong>More drills.</strong> → <a href="https://drdavepoolinfo.com/faq/drill/bank/" target="_blank" rel="noopener">bank drills</a>, <a href="https://drdavepoolinfo.com/faq/drill/kick/" target="_blank" rel="noopener">kick drills</a>, <a href="38-drill.html">38. Drills</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Four test shots for any table.</strong> Two slow rolling kicks through the diamonds: 2 → 1 and 4 → 2. Two sliding banks in the rail groove: 2.2 → 1 and 4.4 → 2, object ball close to the rail, hit as a stop shot. Note short or long for each. (<a href="https://drdavepoolinfo.com/resource_files/kick_and_bank_test_shots.pdf" target="_blank" rel="noopener">diagrams</a>, <a href="https://youtu.be/3n6wmlThak8" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cut-angle bank drill.</strong> Object ball one diamond off the rail, one diamond below the side pocket; bank it across to the other side pocket. Mark the cue ball with a coin. Move it one ball-width at a time and learn how much each cut changes your aim. (<a href="https://youtu.be/s_8Mu0lIyFg" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Two-rail kick drill.</strong> Put the cue ball and an object ball in random places and mark both with coins. Kick off two rails with Step 19 and Step 20. Miss → replay from the coins. Count good hits in a row. (<a href="https://youtu.be/RQSc5fdJWqg" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>A sliding bank: the object ball will hit the cushion at b = 1.5, read in the rail groove. Where must its line cross the near rail? Why is the answer more than 3?</li>
 <li>Your slow rolling kick on the 4 → 2 line, read through the diamonds, hits the target. You shoot it again at fast speed. Which way does it miss, and what do you change?</li>

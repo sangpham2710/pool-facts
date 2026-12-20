@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>33. Lag shot · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,8 +21,8 @@
 <li>Winning it is a real advantage, above all when the winner of each game breaks the next one.</li>
 <li>It is a pure distance shot. You choose two things: how high to hit the <strong>cue ball</strong> (the white ball), and what speed to plan for.</li>
 </ul>
-<h2 id="part-1-the-lag-shot">Part 1. The lag shot <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-what-the-lag-is">Step 1. What the lag is</h3>
+<h2 id="part-1">Part 1. The lag shot <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. What the lag is</h3>
 <ul>
 <li><strong>Head rail</strong> = the short <strong>rail</strong> (cushion) at the end you break from. <strong>Foot rail</strong> = the short rail at the other end, where balls are racked.</li>
 <li><strong>Head string</strong> = the imaginary line near the head rail. You break from behind it.</li>
@@ -30,24 +30,24 @@
 <li>The ball that ends closest to the head rail wins: that player breaks first.</li>
 <li>Lags are used often in tournaments, and not typically in league play.</li>
 </ul>
-<figure><a class="zoom" href="../img/33-lag-path.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-lag-path.svg" alt="The lag: to the foot rail and back; the ball closest to the head rail wins." loading="lazy"></a><figcaption>Figure: The lag: to the foot rail and back; the ball closest to the head rail wins.</figcaption></figure>
+<figure id="fig-33-lag-path"><a class="zoom" href="../img/33-lag-path.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-lag-path.svg" alt="The lag: to the foot rail and back; the ball closest to the head rail wins." width="912" height="602" loading="lazy"></a><figcaption>Figure: The lag: to the foot rail and back; the ball closest to the head rail wins.</figcaption></figure>
 
-<h3 id="step-2-tip-height-0-2-r-above-center">Step 2. Tip height: 0.2 R above center</h3>
+<h3 id="step-2">Step 2. Tip height: 0.2 R above center</h3>
 <ul>
 <li>From <a href="18-speed.html">18. Speed control</a>, Step 6: for the steadiest distance, aim the <strong>tip</strong> (the end of the cue) 0.2 R above center. R = ball radius.</li>
 <li>That is about 60% of the ball&#39;s total height.</li>
 <li>&quot;On a lag shot, the best place to hit is dead center&quot; is on his list of myths.</li>
 </ul>
-<h3 id="step-3-same-cue-speed-three-tip-heights">Step 3. Same cue speed, three tip heights</h3>
+<h3 id="step-3">Step 3. Same cue speed, three tip heights</h3>
 <ul>
 <li>Center: the fastest start, but the ball slides and the <strong>cloth</strong> drags speed away until it rolls → about 9.5 feet.</li>
 <li><strong>Miscue limit</strong> (0.5 R, the highest hit where the tip does not slip): no drag needed, but much less forward speed → about 7 feet.</li>
 <li>0.2 R: slightly less speed than a center hit, but some topspin from the start → less is lost → about 11 feet.</li>
 <li>→ 0.2 R is the top of the distance curve.</li>
 </ul>
-<figure><a class="zoom" href="../img/33-three-heights.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-three-heights.svg" alt="Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft)." loading="lazy"></a><figcaption>Figure: Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft).</figcaption></figure>
+<figure id="fig-33-three-heights"><a class="zoom" href="../img/33-three-heights.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-three-heights.svg" alt="Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft)." width="905" height="421" loading="lazy"></a><figcaption>Figure: Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft).</figcaption></figure>
 
-<h3 id="step-4-at-the-top-of-the-curve-errors-cost-least">Step 4. At the top of the curve, errors cost least</h3>
+<h3 id="step-4">Step 4. At the top of the curve, errors cost least</h3>
 <ul>
 <li>Your tip never lands exactly where you aim.</li>
 <li>Aimed at 0.2 R: a small height error changes the distance very little.</li>
@@ -55,9 +55,9 @@
 <li>At or below center, the drag loss also changes with the cloth and the balls → harder to judge.</li>
 <li>→ The reason in one line: the top of a curve is flat.</li>
 </ul>
-<figure><a class="zoom" href="../img/33-tip-height.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-tip-height.svg" alt="Same cue speed: the same tip-height error changes the distance very little at 0.2R, about a foot at center or 0.5R." loading="lazy"></a><figcaption>Figure: Same cue speed: the same tip-height error changes the distance very little at 0.2R, about a foot at center or 0.5R.</figcaption></figure>
+<figure id="fig-33-tip-height"><a class="zoom" href="../img/33-tip-height.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-tip-height.svg" alt="Same cue speed: the same tip-height error changes the distance very little at 0.2R, about a foot at center or 0.5R." width="645" height="450" loading="lazy"></a><figcaption>Figure: Same cue speed: the same tip-height error changes the distance very little at 0.2R, about a foot at center or 0.5R.</figcaption></figure>
 
-<h3 id="step-5-plan-to-bounce-off-the-head-rail">Step 5. Plan to bounce off the head rail</h3>
+<h3 id="step-5">Step 5. Plan to bounce off the head rail</h3>
 <ul>
 <li>A ball rolling straight into a rail keeps only about half its speed → about a quarter of the distance (sheet 18, Step 10).</li>
 <li>→ Too fast: the ball comes back out much less far than an equally slow lag stops short.</li>
@@ -65,21 +65,21 @@
 <li>Plan to just reach the rail → the long misses shrink.</li>
 <li>Plan to rebound a little → the shortest and the longest lag both end closer. This is his advice.</li>
 </ul>
-<figure><a class="zoom" href="../img/33-rebound.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-rebound.svg" alt="Aim short of the cushion, just to it, or to rebound a little: the spread gets narrower each time." loading="lazy"></a><figcaption>Figure: Aim short of the cushion, just to it, or to rebound a little: the spread gets narrower each time.</figcaption></figure>
+<figure id="fig-33-rebound"><a class="zoom" href="../img/33-rebound.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-rebound.svg" alt="Aim short of the cushion, just to it, or to rebound a little: the spread gets narrower each time." width="100000" height="155416" loading="lazy"></a><figcaption>Figure: Aim short of the cushion, just to it, or to rebound a little: the spread gets narrower each time.</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Direction.</strong> Hitting above center can also make the cue ball&#39;s direction more accurate. → <a href="https://drdavepoolinfo.com/faq/follow/accuracy/" target="_blank" rel="noopener">follow accuracy</a></li>
 <li><strong>The rebound, measured.</strong> Rolling ball, typical conditions: 72% of the speed is left right after the bounce, 52% once the ball rolls again. Slick conditions give other numbers. → <a href="https://youtu.be/AgKN0a0OUkQ" target="_blank" rel="noopener">video</a></li>
 <li><strong>The graph and the math.</strong> The article has the graph of distance against tip height; the proof has the physics. → <a href="https://drdavepoolinfo.com/bd_articles/2011/oct11.pdf" target="_blank" rel="noopener">The Lag Shot</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-12.pdf" target="_blank" rel="noopener">proof</a></li>
 <li><strong>Tip height for other shots.</strong> 0.2 R is the height for distance control; other situations call for other heights. → <a href="https://drdavepoolinfo.com/faq/speed/optimal-tip-height/" target="_blank" rel="noopener">optimal tip height</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Lag his way.</strong> Shoot a series of lags with the tip at 0.2 R and enough speed to rebound off the head rail. He suggests trying it to see whether your results improve. (<a href="https://drdavepoolinfo.com/bd_articles/2011/oct11.pdf" target="_blank" rel="noopener">article</a>)</li>
 <li><strong>Up-and-down speed drill.</strong> Cue ball on the head string, above-center hit. Six target positions, from very slow up to fast. Stop within 1 to 3 inches of each target; two in a row, then the next. (<a href="https://drdavepoolinfo.com/resource_files/speed_control_drill.pdf" target="_blank" rel="noopener">drill sheet</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Two players stroke with exactly the same cue speed. One hits center, the other 0.2 R above center. Whose ball goes farther, and why?</li>
 <li>Your speed is off by the same small amount on every lag, sometimes too slow, sometimes too fast. Why does planning to rebound off the head rail beat planning to stop just short of it?</li>

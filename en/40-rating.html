@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>40. Player Ratings · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,62 +21,62 @@
 <li>A rating does two jobs: it tells you where you stand, and it lets players of different levels play fair matches.</li>
 <li>There are two ways to get one: from your match results, or from a test you take alone at the table.</li>
 </ul>
-<h2 id="part-1-ratings-from-match-results">Part 1. Ratings from match results <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-rating-and-handicap">Step 1. Rating and handicap</h3>
+<h2 id="part-1">Part 1. Ratings from match results <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Rating and handicap</h3>
 <ul>
 <li><strong>Rating</strong> = a number or letter that stands for a player&#39;s ability.</li>
 <li><strong>Handicap</strong> = changed rules or scoring so that players of different skill can compete more equally.</li>
 <li>Most systems link the two: the bigger the rating difference, the bigger the handicap.</li>
 <li>Example of a handicap: the better player must win more games to win the match.</li>
 </ul>
-<h3 id="step-2-fargorate-ratings-from-wins-and-losses">Step 2. FargoRate: ratings from wins and losses</h3>
+<h3 id="step-2">Step 2. FargoRate: ratings from wins and losses</h3>
 <ul>
 <li><strong>FargoRate</strong> computes ratings from the win/loss results of all players in the system, with statistics.</li>
 <li>It works like the Elo system of chess.</li>
 <li>Good: it rests on real competition results, and the ratings compare across the world. He calls it the best and most widely used.</li>
 <li>Downside: no rating unless you played in a league or tournament that reports to it.</li>
 </ul>
-<h3 id="step-3-the-fargo-scale-100-points-2-to-1">Step 3. The Fargo scale: 100 points = 2 to 1</h3>
+<h3 id="step-3">Step 3. The Fargo scale: 100 points = 2 to 1</h3>
 <ul>
 <li>The scale is logarithmic, like the Richter scale for earthquakes.</li>
 <li>A gap of 100 points, at any level, predicts a 2-to-1 ratio of games won.</li>
 <li>→ The player 100 points higher is roughly twice as good.</li>
 <li>A website computes the chance that one rated player beats another in a given race. (<a href="https://drdavepoolinfo.com/faq/rating/fargorate/" target="_blank" rel="noopener">FargoRate page</a>)</li>
 </ul>
-<figure><a class="zoom" href="../img/40-win-ratio.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/40-win-ratio.svg" alt="Win chance against rating gap: +100 points wins 2 games of 3." loading="lazy"></a><figcaption>Figure: Win chance against rating gap: +100 points wins 2 games of 3.</figcaption></figure>
+<figure id="fig-40-win-ratio"><a class="zoom" href="../img/40-win-ratio.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/40-win-ratio.svg" alt="Win chance against rating gap: +100 points wins 2 games of 3." width="670" height="441" loading="lazy"></a><figcaption>Figure: Win chance against rating gap: +100 points wins 2 games of 3.</figcaption></figure>
 
-<h3 id="step-4-what-the-fargo-numbers-mean">Step 4. What the Fargo numbers mean</h3>
+<h3 id="step-4">Step 4. What the Fargo numbers mean</h3>
 <ul>
 <li>200: beginner, has probably never run a table. 300: common for non-competitive league players.</li>
 <li>400: runs out first time at the table infrequently. 500: good local league player, does it occasionally.</li>
 <li>600: has run three racks in a row multiple times. 700: top player to pro level. 800: top world-class pro.</li>
 <li>His rough bands: beginners below 350, intermediate league players 400–500, strong league players 550–650.</li>
 </ul>
-<figure><a class="zoom" href="../img/40-fargo-scale.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/40-fargo-scale.svg" alt="The Fargo scale with BU player levels beside it; every 100 points is a 2-to-1 game-win ratio." loading="lazy"></a><figcaption>Figure: The Fargo scale with BU player levels beside it; every 100 points is a 2-to-1 game-win ratio.</figcaption></figure>
+<figure id="fig-40-fargo-scale"><a class="zoom" href="../img/40-fargo-scale.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/40-fargo-scale.svg" alt="The Fargo scale with BU player levels beside it; every 100 points is a 2-to-1 game-win ratio." width="610" height="473" loading="lazy"></a><figcaption>Figure: The Fargo scale with BU player levels beside it; every 100 points is a 2-to-1 game-win ratio.</figcaption></figure>
 
-<h3 id="step-5-league-handicaps">Step 5. League handicaps</h3>
+<h3 id="step-5">Step 5. League handicaps</h3>
 <ul>
 <li>In a league (APA, VNEA, BCAPL and others) your handicap can serve as a rating among its players.</li>
 <li>That holds only if nobody is <strong>sandbagging</strong>: hiding their level, or missing on purpose, to keep a better handicap.</li>
 <li>Handicaps do not separate top players well.</li>
 <li>Their meaning varies a lot between leagues and regions, with the level of competition.</li>
 </ul>
-<h3 id="step-6-the-abcd-letters">Step 6. The ABCD letters</h3>
+<h3 id="step-6">Step 6. The ABCD letters</h3>
 <ul>
 <li>A: runs most racks and/or plays <strong>lock-up safeties</strong> (defensive shots that leave nothing). B: runs racks and plays effective safeties periodically.</li>
 <li>C: does not run racks very often, has little safety game. D: many mistakes, cannot run an easy rack, never considers a safety.</li>
 <li>Problem: people and regions read the letters differently, and some leagues use other labels.</li>
 <li>Some leagues use &quot;ego-boosting&quot; labels like Master, AA, A: flattering, and &quot;Master&quot; covers a wide range.</li>
 </ul>
-<h2 id="part-2-rating-yourself-with-a-test">Part 2. Rating yourself with a test <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-no-rating-take-a-playing-ability-test">Step 7. No rating? Take a playing-ability test</h3>
+<h2 id="part-2">Part 2. Rating yourself with a test <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. No rating? Take a playing-ability test</h3>
 <ul>
 <li>No FargoRate and no reliable letter → rate yourself with a test you do alone.</li>
 <li>His three: the Billiard University exams, a &quot;playing the ghost&quot; drill, the Runout Drill System.</li>
 <li>You get an impartial, approximate level, and good practice at the same time.</li>
 <li>Keep your scores → you see your improvement over time. (<a href="https://youtu.be/4ONk7jg5TwM" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h3 id="step-8-bu-score-the-most-complete-test">Step 8. BU score: the most complete test</h3>
+<h3 id="step-8">Step 8. BU score: the most complete test</h3>
 <ul>
 <li><strong>BU score</strong> = Exam I + Exam II, from 0 to 200. How the exams work → <a href="38-drill.html">38. Drills</a>, Steps 11 to 14.</li>
 <li>They test every important skill. The drill scores also show your strong and weak areas.</li>
@@ -84,14 +84,14 @@
 <li>Examples: 55–69 = lower intermediate (Fargo 350–399, C−). 125–139 = mid advanced (550–599, B). 185–200 = world-class pro.</li>
 <li>Downsides: some table setup, and mostly focus drills that some people do not like.</li>
 </ul>
-<h3 id="step-9-rds-a-level-from-playing-racks">Step 9. RDS: a level from playing racks</h3>
+<h3 id="step-9">Step 9. RDS: a level from playing racks</h3>
 <ul>
 <li><strong>RDS</strong> (Runout Drill System) = 16 break-and-run levels; you move up when you do well and down when you do poorly → <a href="38-drill.html">38. Drills</a>, Step 17.</li>
 <li>Your ending level after a session is a decent indicator of your playing level.</li>
 <li>No setup, endless variety, and you pocket lots of balls → little frustration.</li>
 <li>On the chart, RDS level 7 sits with BU 55–69, level 11 with BU 125–139, level 16 with world-class pro.</li>
 </ul>
-<h3 id="step-10-playing-the-ghost">Step 10. Playing the ghost</h3>
+<h3 id="step-10">Step 10. Playing the ghost</h3>
 <ul>
 <li><strong>Playing the ghost</strong> = you play alone against a &quot;ghost&quot; who never misses.</li>
 <li>Rack, break, take <strong>ball in hand</strong> (place the cue ball anywhere), try to run out.</li>
@@ -99,29 +99,29 @@
 <li>His 9-ball version, 10 racks: balls made per rack, +1 if the 9 goes. Total 47–54 → rating 5 (C); 89–100 → 10 (A).</li>
 <li>It tests offense only: shot making, position, clusters, the break. It does not test safeties.</li>
 </ul>
-<h3 id="step-11-one-session-is-not-a-rating">Step 11. One session is not a rating</h3>
+<h3 id="step-11">Step 11. One session is not a rating</h3>
 <ul>
 <li>Ghost scores vary a lot from session to session. Clusters and odd patterns bring luck, good and bad.</li>
 <li>10 racks of 10-ball is not enough. Better: 30 racks, drop the 10 highest and the 10 lowest.</li>
 <li>Over many sessions, drop the low and high scores: the median is a fairly accurate measure.</li>
 <li>Table size matters too: the systems assume a typical 9-foot table.</li>
 </ul>
-<h2 id="part-3-two-more-measures">Part 3. Two more measures <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-tpa-a-batting-average-for-a-match">Step 12. TPA: a batting average for a match</h3>
+<h2 id="part-3">Part 3. Two more measures <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. TPA: a batting average for a match</h3>
 <ul>
 <li><strong>TPA</strong> (Tournament Performance Average) = balls made ÷ (balls made + errors).</li>
 <li>Errors: a missed shot, getting out of position, a missed kick, a <strong>scratch</strong> (cue ball in a pocket) on the break, a failed safety.</li>
 <li>Example: 100 balls made, 25 errors → 100 ÷ 125 = 0.800, written as 800.</li>
 <li>Over a long match: above 850 is pro level, above 900 world class.</li>
 </ul>
-<h3 id="step-13-15-ball-rotation-count-your-ball-in-hands">Step 13. 15-ball rotation: count your ball-in-hands</h3>
+<h3 id="step-13">Step 13. 15-ball rotation: count your ball-in-hands</h3>
 <ul>
 <li>Rack 15 balls, break, play <strong>rotation</strong> (balls in number order). Take ball in hand whenever you like, until all balls are down. Play 10 racks.</li>
 <li>Score = penalty points: each ball in hand counts 1, each <strong>foul</strong> too (a foul and its ball in hand count once). Fewer is better.</li>
 <li>His scale: 0–20 pro, 21–35 A, 36–50 B, 51–65 C, 66–80 D, 81 and up &quot;banger&quot;.</li>
 <li>Hitting the wrong ball first costs 2 points. The full rules are on the page. (<a href="https://drdavepoolinfo.com/faq/rating/15-ball/" target="_blank" rel="noopener">15-ball page</a>)</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>The full comparison chart.</strong> Every BU band with its Fargo range, letters, RDS level, straight pool high run and league handicaps. → <a href="https://billiarduniversity.org/documents/BU_Rating_Comparisons.pdf" target="_blank" rel="noopener">BU Rating Comparisons</a></li>
 <li><strong>How far to trust the BU score.</strong> Accurate the first few times; after much practice the drills test execution more than overall ability. → <a href="https://drdavepoolinfo.com/faq/rating/bu-exams/" target="_blank" rel="noopener">BU rating system</a></li>
@@ -130,13 +130,13 @@
 <li><strong>More rating drills.</strong> 10-ball ghost (the one he recommends most among ghost drills), straight pool high runs, Hopkins Q Skill, PAT, Pool Quotient. → <a href="https://drdavepoolinfo.com/faq/rating/10-ball/" target="_blank" rel="noopener">10-ball ghost</a>, <a href="https://drdavepoolinfo.com/faq/rating/straight-pool/" target="_blank" rel="noopener">straight pool</a>, <a href="https://drdavepoolinfo.com/faq/rating/playing-the-ghost/" target="_blank" rel="noopener">ghost drills</a>, <a href="https://drdavepoolinfo.com/faq/rating/" target="_blank" rel="noopener">all rating pages</a></li>
 <li><strong>Table Difficulty Factor.</strong> A number from table size and pocket measurements, to compare scores from different tables. → <a href="https://drdavepoolinfo.com/faq/table/tdf/" target="_blank" rel="noopener">TDF page</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>9-ball ghost, 10 racks.</strong> Rules and the rating table are on his one-page sheet. Write the date and score. (<a href="https://drdavepoolinfo.com/resource_files/nine-ball_drill.pdf" target="_blank" rel="noopener">rating drill</a>, <a href="https://drdavepoolinfo.com/resource_files/playing_the_ghost_spreadsheet.xlsx" target="_blank" rel="noopener">record sheet</a>)</li>
 <li><strong>Repeat it.</strong> Do the same drill in several sessions. Take the median, not your best day (Step 11).</li>
 <li><strong>One RDS session.</strong> Note your ending level and look it up on the chart (Step 9). (<a href="https://billiarduniversity.org/documents/BU_Rating_Comparisons.pdf" target="_blank" rel="noopener">chart</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Player X is rated 600 and player Y 500. Roughly how do their game wins compare?</li>
 <li>Your best ghost session ever gave a score that means &quot;B&quot;. Is that your rating? Why not?</li>

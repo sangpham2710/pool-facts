@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>18. Speed control · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,15 +21,15 @@
 <li>Dr. Dave ranks it third: after pocketing the ball and controlling the cue ball&#39;s direction, speed control is the most important fundamental.</li>
 <li>Real feel comes only from practice. A few rules and ratios tell you what to practise and what to expect.</li>
 </ul>
-<h2 id="part-1-one-control-stroke-length">Part 1. One control: stroke length <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-three-things-set-how-far-the-cue-ball-goes">Step 1. Three things set how far the cue ball goes</h3>
+<h2 id="part-1">Part 1. One control: stroke length <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Three things set how far the cue ball goes</h3>
 <ul>
 <li><strong>Speed control</strong> = hitting the cue ball so that it stops close to the spot you want.</li>
 <li>After it hits the <strong>object ball</strong> (the ball you want to pocket), its travel depends on three things.</li>
 <li>They are: its speed, its spin (topspin, backspin or none), and the <strong>cut angle</strong> (how far the shot is from straight).</li>
 <li>→ Part 1: how to set the speed. Part 2: what spin and cut angle do with it.</li>
 </ul>
-<h3 id="step-2-stroke-length-is-the-control">Step 2. Stroke length is the control</h3>
+<h3 id="step-2">Step 2. Stroke length is the control</h3>
 <ul>
 <li>Speed the cue up the same smooth way on every <strong>stroke</strong> (the cue&#39;s forward delivery) → a longer stroke gives more speed.</li>
 <li>His picture: a car&#39;s accelerator. The longer you hold the pedal down, the faster the car goes.</li>
@@ -37,18 +37,18 @@
 <li>He calls this probably the most useful speed control advice.</li>
 <li>Keep one <strong>bridge length</strong> (cue length from front hand to cue ball) on every shot → only the stroke length changes.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-stroke-length.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-stroke-length.svg" alt="Same bridge: a short backstroke gives a soft shot, a long backstroke a fast one." loading="lazy"></a><figcaption>Figure: Same bridge: a short backstroke gives a soft shot, a long backstroke a fast one.</figcaption></figure>
+<figure id="fig-18-stroke-length"><a class="zoom" href="../img/18-stroke-length.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-stroke-length.svg" alt="Same bridge: a short backstroke gives a soft shot, a long backstroke a fast one." width="690" height="328" loading="lazy"></a><figcaption>Figure: Same bridge: a short backstroke gives a soft shot, a long backstroke a fast one.</figcaption></figure>
 
-<h3 id="step-3-finish-the-stroke">Step 3. Finish the stroke</h3>
+<h3 id="step-3">Step 3. Finish the stroke</h3>
 <ul>
 <li>If the cue slows down before it reaches the ball, the speed becomes very hard to control.</li>
 <li>→ Accelerate smoothly through the ball on every shot, soft ones too.</li>
 <li>Soft shot (a <strong>finesse</strong> shot): no long stroke pushed at a constant speed. A short stroke that still accelerates.</li>
 <li>A shorter bridge length helps keep that stroke short.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-accelerate.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-accelerate.svg" alt="A good stroke is still speeding up when the tip meets the ball; a bad one is already slowing down." loading="lazy"></a><figcaption>Figure: A good stroke is still speeding up when the tip meets the ball; a bad one is already slowing down.</figcaption></figure>
+<figure id="fig-18-accelerate"><a class="zoom" href="../img/18-accelerate.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-accelerate.svg" alt="A good stroke is still speeding up when the tip meets the ball; a bad one is already slowing down." width="650" height="420" loading="lazy"></a><figcaption>Figure: A good stroke is still speeding up when the tip meets the ball; a bad one is already slowing down.</figcaption></figure>
 
-<h3 id="step-4-four-stroke-lengths-four-speeds">Step 4. Four stroke lengths, four speeds</h3>
+<h3 id="step-4">Step 4. Four stroke lengths, four speeds</h3>
 <ul>
 <li>He splits his stroke into quarters: 1/4 = slow, 1/2 = medium, 3/4 = fast, full = power shot.</li>
 <li>Calibrate: shoot the cue ball alone straight up and down the table with each length.</li>
@@ -56,9 +56,9 @@
 <li>His table: 1/4 → back to the head string. 1/2 → two <strong>rails</strong> (cushions), back to the center.</li>
 <li>3/4 → three rails, to the foot string. Full stroke → three rails, back to the head string.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-four-laps.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-four-laps.svg" alt="His table, cue ball alone up and down: 1/4, 1/2, 3/4 and full stroke. Yours will differ." loading="lazy"></a><figcaption>Figure: His table, cue ball alone up and down: 1/4, 1/2, 3/4 and full stroke. Yours will differ.</figcaption></figure>
+<figure id="fig-18-four-laps"><a class="zoom" href="../img/18-four-laps.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-four-laps.svg" alt="His table, cue ball alone up and down: 1/4, 1/2, 3/4 and full stroke. Yours will differ." width="912" height="676" loading="lazy"></a><figcaption>Figure: His table, cue ball alone up and down: 1/4, 1/2, 3/4 and full stroke. Yours will differ.</figcaption></figure>
 
-<h3 id="step-5-the-1-8-rule-stroke-length-in-numbers">Step 5. The 1/8 rule: stroke length in numbers</h3>
+<h3 id="step-5">Step 5. The 1/8 rule: stroke length in numbers</h3>
 <ul>
 <li>Split your bridge length into 8 parts. In diamonds: d between the two balls, x for the cue ball to travel afterwards.</li>
 <li>Very low <strong>tip</strong> (the end of the cue), stop or stun shot (<a href="15-stun.html">15. Stun</a>) → pull back d parts.</li>
@@ -66,9 +66,9 @@
 <li>High tip, follow shot → pull back x parts. The distance d adds nothing.</li>
 <li>Nearly straight shots only; the numbers change with player and table. Details: <a href="16-follow.html">16. Follow</a>, Step 7; <a href="17-draw.html">17. Draw</a>, Step 10.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-eighth-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-eighth-rule.svg" alt="The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls." loading="lazy"></a><figcaption>Figure: The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls.</figcaption></figure>
+<figure id="fig-18-eighth-rule"><a class="zoom" href="../img/18-eighth-rule.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-eighth-rule.svg" alt="The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls." width="100000" height="88348" loading="lazy"></a><figcaption>Figure: The 1/8 rule: follow counts only the diamonds you want; stop and draw also count the diamonds between the balls.</figcaption></figure>
 
-<h3 id="step-6-the-tip-height-for-the-steadiest-distance">Step 6. The tip height for the steadiest distance</h3>
+<h3 id="step-6">Step 6. The tip height for the steadiest distance</h3>
 <ul>
 <li><strong>Lag shot</strong> = the shot that decides who breaks first. Only the cue ball&#39;s travel distance counts (<a href="33-lag.html">33. Lag Shot</a>).</li>
 <li>For any shot like that → hit 0.2 R above center, about 60% of the ball&#39;s height. R = ball radius.</li>
@@ -76,21 +76,21 @@
 <li>Hit at 0.4 R (rolling at once: <a href="16-follow.html">16. Follow</a>, Step 5) → no such loss, but less speed off the tip.</li>
 <li>→ 0.2 R is the middle: a small tip-height error changes the distance least. Close or fast follow shots still need 0.4 R.</li>
 </ul>
-<figure><a class="zoom" href="../img/33-three-heights.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-three-heights.svg" alt="Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft)." loading="lazy"></a><figcaption>Figure: Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft).</figcaption></figure>
+<figure id="fig-33-three-heights"><a class="zoom" href="../img/33-three-heights.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-three-heights.svg" alt="Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft)." width="905" height="421" loading="lazy"></a><figcaption>Figure: Side view, same cue speed: center slides first (9.5 ft), 0.2R has some topspin (11 ft), 0.5R has topspin but less speed (7 ft).</figcaption></figure>
 
-<figure><a class="zoom" href="../img/33-tip-height.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-tip-height.svg" alt="Same cue speed: the cue ball goes farthest at 0.2R, and a small tip-height error costs least there." loading="lazy"></a><figcaption>Figure: Same cue speed: the cue ball goes farthest at 0.2R, and a small tip-height error costs least there.</figcaption></figure>
+<figure id="fig-33-tip-height"><a class="zoom" href="../img/33-tip-height.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/33-tip-height.svg" alt="Same cue speed: the cue ball goes farthest at 0.2R, and a small tip-height error costs least there." width="645" height="450" loading="lazy"></a><figcaption>Figure: Same cue speed: the cue ball goes farthest at 0.2R, and a small tip-height error costs least there.</figcaption></figure>
 
-<h2 id="part-2-how-the-hit-shares-the-speed">Part 2. How the hit shares the speed <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-7-stun-the-cue-ball-loses-the-ball-hit-fraction">Step 7. Stun: the cue ball loses the ball-hit fraction</h3>
+<h2 id="part-2">Part 2. How the hit shares the speed <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-7">Step 7. Stun: the cue ball loses the ball-hit fraction</h3>
 <ul>
 <li><strong>Ball-hit fraction</strong> = the share of the object ball the cue ball covers at the hit. Full hit = 1, <strong>half-ball hit</strong> = 1/2.</li>
 <li>Stun shot (no topspin and no backspin at the hit) → the cue ball loses that same fraction of its speed.</li>
 <li>1/4-ball hit → it loses 1/4. 1/2-ball → 1/2. 3/4-ball → 3/4. Full hit → all of it: the stop shot.</li>
 <li>→ Thin cut: a little stroke speed sends the cue ball far. Full hit: moving the cue ball takes much more.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-stun-fraction.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-stun-fraction.svg" alt="Stun shot: the cue ball loses the ball-hit fraction of its speed." loading="lazy"></a><figcaption>Figure: Stun shot: the cue ball loses the ball-hit fraction of its speed.</figcaption></figure>
+<figure id="fig-18-stun-fraction"><a class="zoom" href="../img/18-stun-fraction.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-stun-fraction.svg" alt="Stun shot: the cue ball loses the ball-hit fraction of its speed." width="470" height="716" loading="lazy"></a><figcaption>Figure: Stun shot: the cue ball loses the ball-hit fraction of its speed.</figcaption></figure>
 
-<h3 id="step-8-stun-at-a-45-cut-equal-shares">Step 8. Stun at a 45° cut: equal shares</h3>
+<h3 id="step-8">Step 8. Stun at a 45° cut: equal shares</h3>
 <ul>
 <li>Stun shot, cut angle 45° → both balls leave at the same angle, at the same speed, and travel the same distance.</li>
 <li>Each speed is about 70% of the speed the cue ball came in with.</li>
@@ -98,9 +98,9 @@
 <li>70% + 70% &gt; 100%: speeds do not add up. Energy does, and it goes with speed squared: 0.7² + 0.7² ≈ 1.</li>
 <li>Distance also goes with speed squared: 0.7² ≈ 0.5. That is the 50%.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-45-split.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-45-split.svg" alt="Stun at a 45° cut: both balls leave at 45°, each with about 70% of the speed and half the distance." loading="lazy"></a><figcaption>Figure: Stun at a 45° cut: both balls leave at 45°, each with about 70% of the speed and half the distance.</figcaption></figure>
+<figure id="fig-18-45-split"><a class="zoom" href="../img/18-45-split.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-45-split.svg" alt="Stun at a 45° cut: both balls leave at 45°, each with about 70% of the speed and half the distance." width="520" height="442" loading="lazy"></a><figcaption>Figure: Stun at a 45° cut: both balls leave at 45°, each with about 70% of the speed and half the distance.</figcaption></figure>
 
-<h3 id="step-9-rolling-cue-ball-who-goes-farther">Step 9. Rolling cue ball: who goes farther</h3>
+<h3 id="step-9">Step 9. Rolling cue ball: who goes farther</h3>
 <ul>
 <li>Rolling cue ball (it arrives with natural roll: <a href="16-follow.html">16. Follow</a>), full hit → the object ball goes about 7.5 × as far as the cue ball.</li>
 <li>That factor runs from about 6.5 to 8 with the condition of the balls → test it (sheet 16, Step 10).</li>
@@ -108,10 +108,10 @@
 <li>Equal distances and equal speeds (each about 58% of the incoming speed): a hair thinner than half-ball, a cut of about 33.5°.</li>
 <li>Thinner still → the cue ball goes farther. At a 1/4-ball hit the ratio is about 0.37.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-roll-shares.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-roll-shares.svg" alt="Rolling cue ball: how the distance is shared, from a full hit (the object ball goes 7.5 × as far) to a 1/4-ball hit (the cue ball goes farther)." loading="lazy"></a><figcaption>Figure: Rolling cue ball: how the distance is shared, from a full hit (the object ball goes 7.5 × as far) to a 1/4-ball hit (the cue ball goes farther).</figcaption></figure>
+<figure id="fig-18-roll-shares"><a class="zoom" href="../img/18-roll-shares.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-roll-shares.svg" alt="Rolling cue ball: how the distance is shared, from a full hit (the object ball goes 7.5 × as far) to a 1/4-ball hit (the cue ball goes farther)." width="760" height="460" loading="lazy"></a><figcaption>Figure: Rolling cue ball: how the distance is shared, from a full hit (the object ball goes 7.5 × as far) to a 1/4-ball hit (the cue ball goes farther).</figcaption></figure>
 
-<h2 id="part-3-rails-and-the-table">Part 3. Rails and the table <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-10-what-a-cushion-takes">Step 10. What a cushion takes</h3>
+<h2 id="part-3">Part 3. Rails and the table <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-10">Step 10. What a cushion takes</h3>
 <ul>
 <li>A ball going nearly straight into a rail keeps about half its speed (sheet 16, Step 11).</li>
 <li>Measured for a rolling ball, typical conditions: 72% left right after the bounce, 52% once it is rolling again.</li>
@@ -119,32 +119,32 @@
 <li>Half the speed → a quarter of the distance (Step 8: distance goes with speed squared).</li>
 <li>Shallow angle, ball almost parallel to the rail → very little speed is lost.</li>
 </ul>
-<h3 id="step-11-use-the-cushion-as-a-brake">Step 11. Use the cushion as a brake</h3>
+<h3 id="step-11">Step 11. Use the cushion as a brake</h3>
 <ul>
 <li>Target short of a rail: do not try to roll softly up to it. Stopping short or running long is too easy.</li>
 <li>Play into the rail and back off it → the cushion takes about half the speed.</li>
 <li>→ Twice the margin for error in shot speed.</li>
 <li>Lag shot, same idea: plan to touch the last cushion. A little too fast still ends close; equally too slow ends much farther away.</li>
 </ul>
-<figure><a class="zoom" href="../img/18-cushion-brake.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-cushion-brake.svg" alt="Into the rail and back out: about twice the range of speeds still stops in the target." loading="lazy"></a><figcaption>Figure: Into the rail and back out: about twice the range of speeds still stops in the target.</figcaption></figure>
+<figure id="fig-18-cushion-brake"><a class="zoom" href="../img/18-cushion-brake.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/18-cushion-brake.svg" alt="Into the rail and back out: about twice the range of speeds still stops in the target." width="100000" height="123599" loading="lazy"></a><figcaption>Figure: Into the rail and back out: about twice the range of speeds still stops in the target.</figcaption></figure>
 
-<h3 id="step-12-every-table-has-its-own-numbers">Step 12. Every table has its own numbers</h3>
+<h3 id="step-12">Step 12. Every table has its own numbers</h3>
 <ul>
 <li>A fast cloth resists rolling very little → the balls roll much farther before they stop.</li>
 <li>Bouncy cushions give more speed back. Most Diamond brand tables have them and play much faster than his table.</li>
 <li>Planning to come off cushions → add much more speed than the distance suggests: the cushions absorb energy.</li>
 <li>→ On a new table, shoot the four laps of Step 4 first and see where they end.</li>
 </ul>
-<h3 id="step-13-plan-so-that-speed-matters-less">Step 13. Plan so that speed matters less</h3>
+<h3 id="step-13">Step 13. Plan so that speed matters less</h3>
 <ul>
 <li>His list of speed tips includes planning: choose shots that forgive a speed error.</li>
 <li>Move the cue ball as little as you can: a short path is easy to predict, a long one off cushions is not.</li>
 <li>Send the cue ball along the line of the next shot, not across it → a wide range of speeds still works.</li>
 <li>How to plan this → <a href="20-cue-ball-control.html">20. Cue Ball Control</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/20-come-into-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-come-into-line.svg" alt="Into the line, a long piece of the path is in the shape zone, so the speed matters less." loading="lazy"></a><figcaption>Figure: Into the line, a long piece of the path is in the shape zone, so the speed matters less.</figcaption></figure>
+<figure id="fig-20-come-into-line"><a class="zoom" href="../img/20-come-into-line.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/20-come-into-line.svg" alt="Into the line, a long piece of the path is in the shape zone, so the speed matters less." width="616" height="550" loading="lazy"></a><figcaption>Figure: Into the line, a long piece of the path is in the shape zone, so the speed matters less.</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Typical speeds in numbers.</strong> Slow 0.45–0.89 m/s, medium 0.89–1.9, fast 1.9–3.2, power shot 3.2–4.5, a powerful break 11–13 m/s. → <a href="https://drdavepoolinfo.com/faq/speed/typical/" target="_blank" rel="noopener">typical speeds</a></li>
 <li><strong>Sidespin off a rail.</strong> Spin in the running direction adds speed off a cushion; reverse spin takes speed away. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="https://drdavepoolinfo.com/resource_files/english_clock_system.pdf" target="_blank" rel="noopener">clock system sheet</a></li>
@@ -156,13 +156,13 @@
 <li><strong>The lag shot.</strong> → <a href="33-lag.html">33. Lag Shot</a>, <a href="https://drdavepoolinfo.com/bd_articles/2011/oct11.pdf" target="_blank" rel="noopener">The Lag Shot</a></li>
 <li><strong>Graphs and proofs.</strong> Speeds and distances at every cut angle, for stun and for roll; why 0.2 R is best. → <a href="https://drdavepoolinfo.com/faq/speed/ball-travel-distance/" target="_blank" rel="noopener">ball speeds and travel distances</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-2.pdf" target="_blank" rel="noopener">stun shot proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_A-16.pdf" target="_blank" rel="noopener">roll shot proof</a>, <a href="https://drdavepoolinfo.com/technical_proofs/new/TP_B-6.pdf" target="_blank" rel="noopener">table lengths of travel</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Distance ladder.</strong> Cue ball alone, straight down the table to a distance you choose. Change only the stroke length; tip 0.2 R above center. Good = within a diamond either side of the target. He notes it trains only this up-and-down judgment. (<a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/resource_files/speed_control_drill.pdf" target="_blank" rel="noopener">drill sheet</a>)</li>
 <li><strong>Finesse drill.</strong> Ten balls across the head string. Hit each one straight up the table with the cue, only far enough to pass the one before. Count the balls you hit before one reaches the end cushion. He got 12. (<a href="https://youtu.be/5yR2OpCCchc" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Speed with a ball to pocket.</strong> Billiard University Exam I: the stop, follow, draw and stun drills and the target drill. The first four get harder each time you succeed. All are scored. (<a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">exam sheet</a>, <a href="https://drdavepoolinfo.com/faq/speed/drills/" target="_blank" rel="noopener">more drills</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Stun shot, same stroke twice: once a half-ball hit, once a 3/4-ball hit. How do the cue ball&#39;s speeds after the hit compare? And the distances?</li>
 <li>The balls are 3 diamonds apart, nearly straight. By the 1/8 rule, how far do you pull back for a stop shot, for 2 diamonds of follow, and for 2 diamonds of draw?</li>

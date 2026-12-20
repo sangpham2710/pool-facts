@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>28. Strategy · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="vi">
 <header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -15,30 +15,30 @@
 <li>Mức: <strong>học ngay</strong></li>
 <li>Cần biết trước: <a href="03-rules.html">03. Pool rules</a> · <a href="04-game.html">04. Games</a> · <a href="20-cue-ball-control.html">20. Cue ball control</a></li>
 </ul>
-<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<h2 id="big-picture">Bức tranh lớn</h2>
 <ul>
 <li>Mỗi lượt đánh bắt đầu bằng một lựa chọn, chưa phải cú ra cơ: bi nào, theo thứ tự nào, hay không đánh vào lỗ.</li>
 <li>Câu của ông: &quot;Pool can be easy if you make good choices.&quot; Đánh khôn là thứ &quot;separates the hacks from the masters&quot; (phân biệt tay mơ với cao thủ).</li>
 <li>Sheet này nói về chọn gì. Cách đưa <strong>cue ball</strong> (bi cái) tới đó → <a href="20-cue-ball-control.html">20. Cue ball control</a>.</li>
 </ul>
-<h2 id="phan-1-moi-luot-danh-hay-khong">Phần 1. Mỗi lượt: đánh hay không <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-1-play-the-percentages">Bước 1. Play the percentages</h3>
+<h2 id="part-1">Phần 1. Mỗi lượt: đánh hay không <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-1">Bước 1. Play the percentages</h3>
 <ul>
 <li><strong>Play the percentages</strong> (chơi theo xác suất) = chọn phương án có khả năng thành công thực tế cao nhất, với đúng trình độ của bạn.</li>
 <li>Con số cần nâng lên là khả năng thắng ván, không phải khả năng đưa viên bi kế tiếp vào lỗ.</li>
 <li><strong>Sell out</strong> = một cú đánh dở dâng cho đối thủ một ván thắng dễ. Cú khó mà hụt thường thành như vậy.</li>
 <li>Phương án tốt nhất tùy trình độ của bạn. Ông nói cách duy nhất để biết là tập thử các phương án.</li>
 </ul>
-<h3 id="buoc-2-truoc-khi-quyet-dinh-tim-cac-van-de">Bước 2. Trước khi quyết định: tìm các vấn đề</h3>
+<h3 id="step-2">Bước 2. Trước khi quyết định: tìm các vấn đề</h3>
 <ul>
 <li>Đi một vòng quanh bàn trước khi chọn.</li>
 <li><strong>Problem ball</strong> (bi khó) = bi khó hoặc không thể vào lỗ, hoặc khó lấy position (thế bi cho cú sau), nếu chưa dời một bi nào đó.</li>
 <li>Các loại thường gặp: bi nằm trong <strong>cluster</strong> (cụm bi nằm sát nhau), bi bị chặn <strong>pocket</strong> (lỗ), bi rất khó tới.</li>
 <li>Mỗi vấn đề cần có kế hoạch trước khi bạn bắt đầu dọn bi.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-problem-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-problem-balls.svg" alt="Ba problem ball: một bi trong cluster, một bi bị chặn pocket, một bi rất khó tới." loading="lazy"></a><figcaption>Hình: Ba problem ball: một bi trong cluster, một bi bị chặn pocket, một bi rất khó tới.</figcaption></figure>
+<figure id="fig-28-problem-balls"><a class="zoom" href="../img/vi/28-problem-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-problem-balls.svg" alt="Ba problem ball: một bi trong cluster, một bi bị chặn pocket, một bi rất khó tới." width="512" height="544" loading="lazy"></a><figcaption>Hình: Ba problem ball: một bi trong cluster, một bi bị chặn pocket, một bi rất khó tới.</figcaption></figure>
 
-<h3 id="buoc-3-cau-hoi-dau-tien-tu-day-minh-run-out-duoc-khong">Bước 3. Câu hỏi đầu tiên: từ đây mình run out được không?</h3>
+<h3 id="step-3">Bước 3. Câu hỏi đầu tiên: từ đây mình run out được không?</h3>
 <ul>
 <li><strong>Run out</strong> = dọn hết các bi còn lại trong một lượt và thắng.</li>
 <li>Nhiều khả năng được → tấn công, và lên kế hoạch cả lượt trước (Phần 2).</li>
@@ -46,17 +46,17 @@
 <li><strong>Safety</strong> (cú phòng thủ) = cú đánh để đối thủ rơi vào thế khó, thay vì đưa bi vào lỗ → <a href="29-safety.html">29. Safety play</a>.</li>
 <li>Một safety tốt còn gỡ luôn một vấn đề của bạn, hoặc tạo một vấn đề cho đối thủ.</li>
 </ul>
-<h3 id="buoc-4-danh-vao-lo-safety-hay-ca-hai-trong-mot-cu">Bước 4. Đánh vào lỗ, safety, hay cả hai trong một cú</h3>
+<h3 id="step-4">Bước 4. Đánh vào lỗ, safety, hay cả hai trong một cú</h3>
 <ul>
 <li>Cú khó, safety dễ → chọn safety, nếu nó làm tăng khả năng thắng ván.</li>
 <li>Cú đánh và safety đều khó → thường nên đánh. Bạn có thể vào, và nếu hụt thì đối thủ vẫn có thể gặp thế xấu.</li>
 <li><strong>Two-way shot</strong> = cú vừa cố đưa bi vào lỗ, vừa để lại một safety phòng khi hụt.</li>
 <li>→ Trước mỗi cú có thể hụt, hãy hỏi: nếu hụt thì các bi dừng ở đâu?</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-two-way.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-two-way.svg" alt="Two-way shot: cut mỏng vào lỗ giữa; nếu bi 1 không vào, nó nằm lại cạnh lỗ, còn cue ball ở end rail phía xa." loading="lazy"></a><figcaption>Hình: Two-way shot: cut mỏng vào lỗ giữa; nếu bi 1 không vào, nó nằm lại cạnh lỗ, còn cue ball ở end rail phía xa.</figcaption></figure>
+<figure id="fig-28-two-way"><a class="zoom" href="../img/vi/28-two-way.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-two-way.svg" alt="Two-way shot: cut mỏng vào lỗ giữa; nếu bi 1 không vào, nó nằm lại cạnh lỗ, còn cue ball ở end rail phía xa." width="912" height="568" loading="lazy"></a><figcaption>Hình: Two-way shot: cut mỏng vào lỗ giữa; nếu bi 1 không vào, nó nằm lại cạnh lỗ, còn cue ball ở end rail phía xa.</figcaption></figure>
 
-<h2 id="phan-2-len-ke-hoach-run-out">Phần 2. Lên kế hoạch run out <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
-<h3 id="buoc-5-len-ke-hoach-nguoc-tu-bi-cuoi">Bước 5. Lên kế hoạch ngược từ bi cuối</h3>
+<h2 id="part-2">Phần 2. Lên kế hoạch run out <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="step-5">Bước 5. Lên kế hoạch ngược từ bi cuối</h3>
 <ul>
 <li><strong>Game ball</strong> = bi thắng ván: bi 8 trong 8-ball, bi 9 trong 9-ball.</li>
 <li><strong>Key ball</strong> = bi ngay trước game ball, dùng để lấy position cho game ball.</li>
@@ -64,9 +64,9 @@
 <li>→ Lên kế hoạch ngược từ game ball: trước hết là key ball, rồi tới bi dẫn tới key ball, cứ thế lùi dần.</li>
 <li>Đích ở cuối: một cú ngắn và thẳng vào game ball.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-key-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-key-balls.svg" alt="Lên kế hoạch ngược từ bi 8, đánh xuôi: B, rồi key ball A bằng stop shot, rồi bi 8 ngắn và thẳng." loading="lazy"></a><figcaption>Hình: Lên kế hoạch ngược từ bi 8, đánh xuôi: B, rồi key ball A bằng stop shot, rồi bi 8 ngắn và thẳng.</figcaption></figure>
+<figure id="fig-28-key-balls"><a class="zoom" href="../img/vi/28-key-balls.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-key-balls.svg" alt="Lên kế hoạch ngược từ bi 8, đánh xuôi: B, rồi key ball A bằng stop shot, rồi bi 8 ngắn và thẳng." width="556" height="615" loading="lazy"></a><figcaption>Hình: Lên kế hoạch ngược từ bi 8, đánh xuôi: B, rồi key ball A bằng stop shot, rồi bi 8 ngắn và thẳng.</figcaption></figure>
 
-<h3 id="buoc-6-nghi-truoc-ba-bi">Bước 6. Nghĩ trước ba bi</h3>
+<h3 id="step-6">Bước 6. Nghĩ trước ba bi</h3>
 <ul>
 <li>Ông gọi đây có lẽ là nguyên tắc pattern play (chọn thứ tự dọn bi) quan trọng nhất: luôn nghĩ trước ít nhất ba bi.</li>
 <li>Bi 3 quyết định góc bạn cần ở bi 2. Điều đó quyết định cue ball phải dừng ở đâu sau bi 1.</li>
@@ -74,16 +74,16 @@
 <li>→ Trước khi đánh một bi dễ, hãy hỏi về sau còn cần nó làm gì.</li>
 <li>Góc nào, và ở bên nào của bi → <a href="20-cue-ball-control.html">20. Cue ball control</a>.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-three-ahead.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-three-ahead.svg" alt="Nghĩ trước ba bi: bi 3 quyết định góc cần ở bi 2, và góc đó quyết định cue ball phải dừng ở đâu sau bi 1." loading="lazy"></a><figcaption>Hình: Nghĩ trước ba bi: bi 3 quyết định góc cần ở bi 2, và góc đó quyết định cue ball phải dừng ở đâu sau bi 1.</figcaption></figure>
+<figure id="fig-28-three-ahead"><a class="zoom" href="../img/vi/28-three-ahead.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-three-ahead.svg" alt="Nghĩ trước ba bi: bi 3 quyết định góc cần ở bi 2, và góc đó quyết định cue ball phải dừng ở đâu sau bi 1." width="512" height="544" loading="lazy"></a><figcaption>Hình: Nghĩ trước ba bi: bi 3 quyết định góc cần ở bi 2, và góc đó quyết định cue ball phải dừng ở đâu sau bi 1.</figcaption></figure>
 
-<h3 id="buoc-7-go-van-de-som">Bước 7. Gỡ vấn đề sớm</h3>
+<h3 id="step-7">Bước 7. Gỡ vấn đề sớm</h3>
 <ul>
 <li>Xử lý mỗi problem ball sớm nhất có thể trong lượt, &quot;while you still have options&quot; (khi bạn còn lựa chọn).</li>
 <li>Đừng đưa vào lỗ viên bi bạn cần để gỡ vấn đề, kể cả khi nó là cú dễ nhất trên bàn.</li>
 <li><strong>Insurance ball</strong> = một bi dễ bạn để yên cho tới lúc cần, ví dụ ngay sau khi phá cluster.</li>
 <li>Phá cluster khi insurance ball vẫn còn đó. Cách chạm vào cluster: <a href="20-cue-ball-control.html">20. Cue ball control</a>, Bước 15 và 16.</li>
 </ul>
-<h3 id="buoc-8-chon-thu-tu-lam-cue-ball-di-it-nhat">Bước 8. Chọn thứ tự làm cue ball đi ít nhất</h3>
+<h3 id="step-8">Bước 8. Chọn thứ tự làm cue ball đi ít nhất</h3>
 <ul>
 <li>Đường đi ngắn của cue ball là dễ đoán nhất (sheet 20, Bước 3). → Dùng luôn điều đó để chọn thứ tự.</li>
 <li>Lời của ông: pattern tốt nhất thường là pattern hạn chế quãng đường cue ball đi giữa các cú.</li>
@@ -91,15 +91,15 @@
 <li>Đừng đưa <strong>bank shot</strong> (object ball chạm băng rồi mới vào lỗ) vào kế hoạch: cú này dễ hụt.</li>
 <li>Dọn bi theo nhóm: dọn các bi nằm gần nhau, rồi mới sang nhóm kế.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-short-moves.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-short-moves.svg" alt="Thứ tự đơn giản: cú nào cũng gần như stop shot, nên cue ball chỉ đi một chút giữa các cú." loading="lazy"></a><figcaption>Hình: Thứ tự đơn giản: cú nào cũng gần như stop shot, nên cue ball chỉ đi một chút giữa các cú.</figcaption></figure>
+<figure id="fig-28-short-moves"><a class="zoom" href="../img/vi/28-short-moves.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-short-moves.svg" alt="Thứ tự đơn giản: cú nào cũng gần như stop shot, nên cue ball chỉ đi một chút giữa các cú." width="512" height="544" loading="lazy"></a><figcaption>Hình: Thứ tự đơn giản: cú nào cũng gần như stop shot, nên cue ball chỉ đi một chút giữa các cú.</figcaption></figure>
 
-<h3 id="buoc-9-giu-cho-ban-de-doan">Bước 9. Giữ cho bàn dễ đoán</h3>
+<h3 id="step-9">Bước 9. Giữ cho bàn dễ đoán</h3>
 <ul>
 <li>Đừng chạm vào một bi khi không có lý do (sheet 20, Bước 14): một cú chạm nhẹ có thể làm kẹt một bi hoặc chặn một pocket.</li>
 <li>Dọn sớm các bi ở giữa bàn: chúng chắn các đường đi quen thuộc của cue ball.</li>
 <li>Đưa vào lỗ sớm, hoặc dời đi, bi nào đang cản đường các bi khác.</li>
 </ul>
-<h3 id="buoc-10-xem-lai-ke-hoach-sau-moi-cu">Bước 10. Xem lại kế hoạch sau mỗi cú</h3>
+<h3 id="step-10">Bước 10. Xem lại kế hoạch sau mỗi cú</h3>
 <ul>
 <li>Đánh giá lại kế hoạch sau mỗi cú, nhất là khi cue ball lệch khỏi chỗ đã định.</li>
 <li><strong>Hooked</strong> (còn gọi snookered) = cue ball nằm sau một bi khác, không còn đường thẳng tới bi bạn cần đánh.</li>
@@ -107,17 +107,17 @@
 <li>&quot;Don&#39;t try to manufacture a perfect shape when decent shape is available&quot;: đã có position tạm ổn thì đừng cố chế ra position hoàn hảo.</li>
 <li>Một khi đã quyết định run out, đừng coi nhẹ các cú dễ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-hooked.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-hooked.svg" alt="Hooked: một bi khác chặn đường thẳng tới bi bạn phải chạm." loading="lazy"></a><figcaption>Hình: Hooked: một bi khác chặn đường thẳng tới bi bạn phải chạm.</figcaption></figure>
+<figure id="fig-28-hooked"><a class="zoom" href="../img/vi/28-hooked.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-hooked.svg" alt="Hooked: một bi khác chặn đường thẳng tới bi bạn phải chạm." width="600" height="391" loading="lazy"></a><figcaption>Hình: Hooked: một bi khác chặn đường thẳng tới bi bạn phải chạm.</figcaption></figure>
 
-<h2 id="phan-3-ball-in-hand-va-cu-cuoi">Phần 3. Ball in hand và cú cuối <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-11-ball-in-hand-dung-no-cho-van-de-lon-nhat">Bước 11. Ball in hand: dùng nó cho vấn đề lớn nhất</h3>
+<h2 id="part-3">Phần 3. Ball in hand và cú cuối <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-11">Bước 11. Ball in hand: dùng nó cho vấn đề lớn nhất</h3>
 <ul>
 <li><strong>Ball in hand</strong> = sau một <strong>foul</strong> (lỗi) của đối thủ, bạn được đặt cue ball ở bất cứ đâu trên bàn.</li>
 <li>Nói chung đừng chọn một trong những bi dễ nhất. Đưa nó vào lỗ thì không khó, nhưng phải nghĩ xa hơn thế.</li>
 <li>Dùng nó để phá một cluster, hoặc để đánh một problem ball mà về sau bạn không lấy được position.</li>
 <li>Quá nhiều vấn đề cho một lượt → gỡ một vấn đề rồi đánh safety, dù đang có ball in hand.</li>
 </ul>
-<h3 id="buoc-12-ball-in-hand-dat-cue-ball-cho-cu-sau">Bước 12. Ball in hand: đặt cue ball cho cú sau</h3>
+<h3 id="step-12">Bước 12. Ball in hand: đặt cue ball cho cú sau</h3>
 <ul>
 <li>Nghĩ quá viên bi đầu: đặt cue ball theo nơi nó phải tới sau đó.</li>
 <li>Đừng đặt cho cú đánh thẳng (sheet 20, Bước 4): không có góc thì cue ball chỉ đứng lại, lăn thẳng tới hoặc lùi thẳng về.</li>
@@ -125,19 +125,19 @@
 <li>Cách tìm chỗ đó: 30° rule và peace sign → <a href="19-30-90-rules.html">19. 30° and 90° rules</a>.</li>
 <li>Cũng đừng tạo góc quá lớn: cú đầu phải vẫn dễ.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-bih-place.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-bih-place.svg" alt="Đặt thẳng thì cue ball chỉ có một đường; một chút góc cho phép cú lăn tự nhiên đưa nó tới bi kế tiếp." loading="lazy"></a><figcaption>Hình: Đặt thẳng thì cue ball chỉ có một đường; một chút góc cho phép cú lăn tự nhiên đưa nó tới bi kế tiếp.</figcaption></figure>
+<figure id="fig-28-bih-place"><a class="zoom" href="../img/vi/28-bih-place.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-bih-place.svg" alt="Đặt thẳng thì cue ball chỉ có một đường; một chút góc cho phép cú lăn tự nhiên đưa nó tới bi kế tiếp." width="616" height="550" loading="lazy"></a><figcaption>Hình: Đặt thẳng thì cue ball chỉ có một đường; một chút góc cho phép cú lăn tự nhiên đưa nó tới bi kế tiếp.</figcaption></figure>
 
-<h3 id="buoc-13-cu-cuoi-cung-can-ke-hoach">Bước 13. Cú cuối cũng cần kế hoạch</h3>
+<h3 id="step-13">Bước 13. Cú cuối cũng cần kế hoạch</h3>
 <ul>
 <li>Đừng lăn thật chậm game ball. Với đa số người, đánh chắc tay hơn thì tốt hơn: bi không trôi theo mặt bàn, stroke tự tin hơn.</li>
 <li>Phải chắc chắn tuyệt đối là cue ball không <strong>scratch</strong> (cue ball rơi lỗ).</li>
 <li>Tính chỗ dừng của cue ball sao cho nếu hụt, đối thủ gặp một cú xa và khó, ví dụ gần giữa một rail ngắn ở đầu bàn.</li>
 <li>Game ball nằm ở thế xấu → safety là một phương án đáng cân nhắc (Bước 4).</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-last-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-last-shot.svg" alt="Bi cuối: lăn tự nhiên, chắc tay, qua hai rail; nếu bi 9 không vào, cue ball nằm gần giữa end rail phía xa, đối thủ phải đánh cú dài và khó." loading="lazy"></a><figcaption>Hình: Bi cuối: lăn tự nhiên, chắc tay, qua hai rail; nếu bi 9 không vào, cue ball nằm gần giữa end rail phía xa, đối thủ phải đánh cú dài và khó.</figcaption></figure>
+<figure id="fig-28-last-shot"><a class="zoom" href="../img/vi/28-last-shot.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-last-shot.svg" alt="Bi cuối: lăn tự nhiên, chắc tay, qua hai rail; nếu bi 9 không vào, cue ball nằm gần giữa end rail phía xa, đối thủ phải đánh cú dài và khó." width="912" height="568" loading="lazy"></a><figcaption>Hình: Bi cuối: lăn tự nhiên, chắc tay, qua hai rail; nếu bi 9 không vào, cue ball nằm gần giữa end rail phía xa, đối thủ phải đánh cú dài và khó.</figcaption></figure>
 
-<h2 id="phan-4-8-ball">Phần 4. 8-ball <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-14-solids-hay-stripes-lua-chon-dau-tien">Bước 14. Solids hay stripes: lựa chọn đầu tiên</h3>
+<h2 id="part-4">Phần 4. 8-ball <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-14">Bước 14. Solids hay stripes: lựa chọn đầu tiên</h3>
 <ul>
 <li>Ông gọi đây là quyết định quan trọng nhất trong 8-ball. Bạn chọn sau cú <strong>break</strong> (cú phá bi), khi bàn còn open (chưa ai được gán nhóm bi).</li>
 <li>So hai nhóm bi, solids (bi trơn) và stripes (bi sọc), theo vấn đề của chúng: cluster, pocket bị chặn, bi không có pocket nào để vào.</li>
@@ -145,14 +145,14 @@
 <li>Một cluster ít đáng ngại hơn khi có một bi cùng nhóm nằm đủ gần để phá nó.</li>
 <li>Bàn còn open thì chạm bi nào trước cũng được (luật chính thức: trừ bi 8) → có thể nhận nhóm bằng một <strong>combination</strong> (<a href="26-combination.html">26. Combinations</a>).</li>
 </ul>
-<h3 id="buoc-15-chon-key-ball-roi-toi-key-ball-cua-no">Bước 15. Chọn key ball, rồi tới key ball của nó</h3>
+<h3 id="step-15">Bước 15. Chọn key ball, rồi tới key ball của nó</h3>
 <ul>
 <li>Key ball tốt cho một cú dễ vào bi 8 từ nhiều vị trí và nhiều góc của cue ball.</li>
 <li>Bi gần bi 8 nhất không phải lúc nào cũng là key ball tốt nhất. Một bi ở xa có thể là key ball rất tốt.</li>
 <li>Tránh key ball đòi position thật chính xác: quá dễ đi thiếu hoặc đi lố.</li>
 <li>Rồi hỏi lại đúng câu đó, lùi một bi: bi nào dẫn dễ dàng tới key ball?</li>
 </ul>
-<h3 id="buoc-16-con-it-bi-hon-chua-phai-la-dan-truoc">Bước 16. Còn ít bi hơn chưa phải là dẫn trước</h3>
+<h3 id="step-16">Bước 16. Còn ít bi hơn chưa phải là dẫn trước</h3>
 <ul>
 <li>Lời cảnh báo của ông: tránh &quot;one-ball hell&quot;, khi bạn chỉ còn một bi mà đối thủ còn nhiều. Từ thế đó rất khó thắng.</li>
 <li>Lý do, theo các bài diễn đàn ông trích: bi còn lại của bạn cản đường đối thủ và cho bạn chỗ để giấu cue ball.</li>
@@ -160,8 +160,8 @@
 <li>Trường hợp ngược: đối thủ còn nhiều bi hơn bạn hẳn → đánh vào lỗ, dù xác suất thấp, thường tốt hơn safety.</li>
 <li>Ngoại lệ của điều đó: một safety cực kỳ hiệu quả.</li>
 </ul>
-<h2 id="phan-5-9-ball">Phần 5. 9-ball <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
-<h3 id="buoc-17-thu-tu-da-dinh-san-nen-lua-chon-nam-o-cho-khac">Bước 17. Thứ tự đã định sẵn, nên lựa chọn nằm ở chỗ khác</h3>
+<h2 id="part-5">Phần 5. 9-ball <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="step-17">Bước 17. Thứ tự đã định sẵn, nên lựa chọn nằm ở chỗ khác</h3>
 <ul>
 <li>9-ball: phải chạm bi số nhỏ nhất trước. Bi 9 vào lỗ ở bất kỳ cú hợp lệ nào là thắng (<a href="04-game.html">04. Games</a>).</li>
 <li>→ Thứ tự dọn bi đã được định sẵn. Bạn vẫn chọn: position (sheet 20), đánh hay safety, và lúc nào phá cluster.</li>
@@ -169,14 +169,14 @@
 <li>Phòng thủ cũng quan trọng như vậy: safety ở đây là để đối thủ không có cú nào vào bi số nhỏ nhất → <a href="29-safety.html">29. Safety play</a>.</li>
 <li>Ông nói chiến thuật 10-ball nhìn chung rất giống.</li>
 </ul>
-<h3 id="buoc-18-cluster-chon-thoi-diem">Bước 18. Cluster: chọn thời điểm</h3>
+<h3 id="step-18">Bước 18. Cluster: chọn thời điểm</h3>
 <ul>
 <li>Sau câu &quot;safety hay không&quot;, ông nêu đây là quyết định hay gặp kế tiếp trong 9-ball: khi nào phá cluster.</li>
 <li>Phá nó từ một cú để lại bi kế tiếp thông thoáng, không phải từ cú có thể làm bạn bị hooked ở bi đó.</li>
 <li>Run out quá khó → tìm một safety, và phá cluster bằng chính cú safety đó nếu được.</li>
 <li>Hoặc đánh một safety đưa <strong>object ball</strong> (bi mục tiêu) tới chỗ mà nếu có ball in hand, bạn phá được cluster.</li>
 </ul>
-<h3 id="buoc-19-tim-co-hoi-thang-som">Bước 19. Tìm cơ hội thắng sớm</h3>
+<h3 id="step-19">Bước 19. Tìm cơ hội thắng sớm</h3>
 <ul>
 <li>Bi 9 vào lỗ ở cú hợp lệ nào cũng thắng. Hãy tìm cơ hội đó khi nó nằm gần pocket, hoặc khi có ball in hand.</li>
 <li>Hai đường tới nó: combination (một bi đẩy bi khác vào lỗ), hoặc <strong>carom</strong> (cue ball bật qua một bi rồi chạm bi khác).</li>
@@ -184,9 +184,9 @@
 <li>Không có đường trực tiếp → một safety để lại combination dễ vào bi 9 cho lượt sau của bạn.</li>
 <li><strong>Three-foul rule</strong>: đối thủ foul ba cú liên tiếp → bạn thắng. Safety tốt có thể ép ra điều này.</li>
 </ul>
-<figure><a class="zoom" href="../img/vi/28-early-nine.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-early-nine.svg" alt="Thắng sớm: bi 1 vào bi 9 (combination), hoặc cue ball dội từ bi 1 vào bi 9 (carom)." loading="lazy"></a><figcaption>Hình: Thắng sớm: bi 1 vào bi 9 (combination), hoặc cue ball dội từ bi 1 vào bi 9 (carom).</figcaption></figure>
+<figure id="fig-28-early-nine"><a class="zoom" href="../img/vi/28-early-nine.svg" target="_blank" rel="noopener" title="Mở hình để phóng to"><img src="../img/vi/28-early-nine.svg" alt="Thắng sớm: bi 1 vào bi 9 (combination), hoặc cue ball dội từ bi 1 vào bi 9 (carom)." width="100000" height="161444" loading="lazy"></a><figcaption>Hình: Thắng sớm: bi 1 vào bi 9 (combination), hoặc cue ball dội từ bi 1 vào bi 9 (carom).</figcaption></figure>
 
-<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<h2 id="later">Để sau (chỉ cần biết là có)</h2>
 <ul>
 <li><strong>Còn một bi ở chỗ xấu.</strong> Mười phương án, cả công lẫn thủ, cho bi cuối nằm sát hoặc gần rail ngắn mà không có cú dễ. → <a href="https://youtu.be/HXX-0HfiJKE" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/faq/strategy/end-game/" target="_blank" rel="noopener">end-game situations</a></li>
 <li><strong>Tới game ball từ bất cứ đâu.</strong> Các đường lấy position cho bi cuối, và một bài tập theo mặt đồng hồ. → <a href="https://youtu.be/6XHsp9se3mI" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/end-game-patterns/" target="_blank" rel="noopener">end-game patterns</a></li>
@@ -203,13 +203,13 @@
 <li><strong>Danh sách luật của người khác.</strong> 13 luật của Byrne và vài danh sách từ diễn đàn được trích trên trang 8-ball của ông. → <a href="https://drdavepoolinfo.com/faq/strategy/8-ball/" target="_blank" rel="noopener">8-ball strategy</a></li>
 <li><strong>One-pocket.</strong> Ông chỉ dẫn tới một trang ngoài. → <a href="https://drdavepoolinfo.com/faq/strategy/one-pocket/" target="_blank" rel="noopener">one-pocket</a></li>
 </ul>
-<h2 id="thu-o-ban">Thử ở bàn</h2>
+<h2 id="try">Thử ở bàn</h2>
 <ul>
 <li><strong>&quot;What would you do here?&quot;</strong> Trong video pattern play của ông, dừng hình ở mỗi thế bi mới và tự quyết định trước khi ông trả lời. Ông nói cách này cải thiện chiến thuật ngay cả khi không có bàn. (<a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>8-ball pattern drills.</strong> Ba bi sọc và bi 8. Chọn thứ tự trước, rồi dọn. Mỗi bi sọc một điểm, bi 8 hai điểm; mỗi thế đánh năm lần. (<a href="https://youtu.be/1mMqLP36sCQ" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2012/nov12.pdf" target="_blank" rel="noopener">bài báo</a>)</li>
 <li><strong>Placement Pool Challenge.</strong> Mười tám thế 9-ball và 8-ball, mỗi thế bắt đầu bằng ball in hand. Đánh một thế tới khi dọn hết, xem lời giải của ông cho riêng thế đó, rồi dọn lại. (<a href="https://drdavepoolinfo.com/faq/drill/ppc/" target="_blank" rel="noopener">cách tập</a>, <a href="https://billiarduniversity.org/documents/BU_Exam-V_Placement_Pool_Challenge.pdf" target="_blank" rel="noopener">các thế bi</a>)</li>
 </ul>
-<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<h2 id="check">Tự kiểm tra</h2>
 <ol>
 <li>8-ball. Nhóm bi của bạn có ba bi dễ và một cluster bạn không chắc phá được. Bạn đưa ba bi dễ vào lỗ, rồi thất bại ở cluster. Hãy nêu hai thứ bạn đã đánh mất.</li>
 <li>Bạn có ball in hand. Một hanger là bi dễ nhất trên bàn. Vì sao nó có thể là cú đầu sai?</li>
@@ -222,7 +222,7 @@
 <li>Safety, nếu nó làm tăng khả năng thắng ván. Nếu cả hai đều khó thì thường nên đánh: bạn có thể vào, và nếu hụt thì đối thủ vẫn có thể gặp thế xấu (Bước 4).</li>
 </ol>
 </details>
-<section class="sources"><h2 id="nguon">Nguồn</h2>
+<section class="sources"><h2 id="sources">Nguồn</h2>
 <ul>
 <li>Phần 1: <a href="https://youtu.be/92Mx7jmef6I" target="_blank" rel="noopener">Top 10 strategy errors</a>, <a href="https://drdavepoolinfo.com/bd_articles/2019/may19.pdf" target="_blank" rel="noopener">bài báo đi kèm</a>, <a href="https://drdavepoolinfo.com/faq/strategy/8-ball/" target="_blank" rel="noopener">8-ball strategy</a>, <a href="https://youtu.be/FWQ1SpGZdPo" target="_blank" rel="noopener">Defensive strategy in 9-ball and 10-ball</a>, <a href="https://youtu.be/HXX-0HfiJKE" target="_blank" rel="noopener">Top 10 end-game options</a>, <a href="https://youtu.be/8tL2g9p0hOY" target="_blank" rel="noopener">How to select key balls</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a> (play the percentages, problem ball, run out, safety, sell out, two-way shot)</li>
 <li>Phần 2: <a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">Top 10 pattern play principles</a>, <a href="https://youtu.be/92Mx7jmef6I" target="_blank" rel="noopener">Top 10 strategy errors</a>, <a href="https://drdavepoolinfo.com/faq/strategy/8-ball/" target="_blank" rel="noopener">8-ball strategy</a>, <a href="https://youtu.be/6XHsp9se3mI" target="_blank" rel="noopener">How to get shape on the game ball</a>, <a href="https://youtu.be/8tL2g9p0hOY" target="_blank" rel="noopener">How to select key balls</a>, <a href="https://youtu.be/eGAEfE71WPc" target="_blank" rel="noopener">8-ball run-outs 2020</a>, <a href="https://youtu.be/L3cF-3Sb4og" target="_blank" rel="noopener">How to run out in 8-ball 2022</a>, <a href="https://youtu.be/k0MLqZWPjVM" target="_blank" rel="noopener">Smart runout pool, part 1</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a> (game ball, key ball, insurance ball, hooked)</li>

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>14. Pocket · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,61 +21,61 @@
 <li>The best point to aim at inside the pocket also changes. The middle is right only for straight-in shots.</li>
 <li>Once you know this, you can choose the easier pocket, avoid rattles, and aim off center on purpose to steer the <strong>cue ball</strong> (the white ball).</li>
 </ul>
-<h2 id="part-1-how-big-the-pocket-really-is">Part 1. How big the pocket really is <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-mouth-size-and-effective-size">Step 1. Mouth size and effective size</h3>
+<h2 id="part-1">Part 1. How big the pocket really is <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Mouth size and effective size</h3>
 <ul>
 <li><strong>Mouth</strong> = the opening from point to point across the pocket. A <strong>point</strong> is the tip of the rail at each side of the opening.</li>
 <li>Typical mouths: side pocket about 5 1/2 inches, corner pocket about 5 inches. Tables vary a lot.</li>
 <li><strong>Effective target size</strong> = the width between the two extreme paths that still drop, for one direction of approach.</li>
 <li><strong>Target center</strong> = the line halfway between those two extreme paths. It is often not the pocket&#39;s geometric center.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-mouth.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-mouth.svg" alt="Corner pocket: the mouth runs point to point; the two extreme paths that still drop set the effective size, and the target center lies halfway between them." loading="lazy"></a><figcaption>Figure: Corner pocket: the mouth runs point to point; the two extreme paths that still drop set the effective size, and the target center lies halfway between them.</figcaption></figure>
+<figure id="fig-14-mouth"><a class="zoom" href="../img/14-mouth.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-mouth.svg" alt="Corner pocket: the mouth runs point to point; the two extreme paths that still drop set the effective size, and the target center lies halfway between them." width="290" height="178" loading="lazy"></a><figcaption>Figure: Corner pocket: the mouth runs point to point; the two extreme paths that still drop set the effective size, and the target center lies halfway between them.</figcaption></figure>
 
-<h3 id="step-2-the-angle-to-the-pocket">Step 2. The angle to the pocket</h3>
+<h3 id="step-2">Step 2. The angle to the pocket</h3>
 <ul>
 <li><strong>Pocket centerline</strong> = the straight-in direction into the pocket.</li>
 <li><strong>Angle to the pocket</strong> = the angle between the <strong>object ball</strong>&#39;s path (the ball you want to pocket) and that centerline.</li>
 <li>For a corner pocket the largest angle is 45°: the ball rolls along the rail into the pocket.</li>
 <li>Larger angle → usually a smaller effective size. Side pockets shrink the most.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-angle.svg" alt="Angle to the pocket, measured from the pocket centerline: ball 1 comes in at 25°; ball 2 rolls along the rail at 45°, the largest angle." loading="lazy"></a><figcaption>Figure: Angle to the pocket, measured from the pocket centerline: ball 1 comes in at 25°; ball 2 rolls along the rail at 45°, the largest angle.</figcaption></figure>
+<figure id="fig-14-angle"><a class="zoom" href="../img/14-angle.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-angle.svg" alt="Angle to the pocket, measured from the pocket centerline: ball 1 comes in at 25°; ball 2 rolls along the rail at 45°, the largest angle." width="366" height="293" loading="lazy"></a><figcaption>Figure: Angle to the pocket, measured from the pocket centerline: ball 1 comes in at 25°; ball 2 rolls along the rail at 45°, the largest angle.</figcaption></figure>
 
-<h3 id="step-3-slower-speed-bigger-pocket">Step 3. Slower speed, bigger pocket</h3>
+<h3 id="step-3">Step 3. Slower speed, bigger pocket</h3>
 <ul>
 <li>Slow ball → the pocket accepts paths far off center on both sides.</li>
 <li>Fast ball → the effective size is much smaller, and the ball rattles out more easily.</li>
 <li>Your stroke is also more accurate at slower speed.</li>
 <li>→ When the next position allows, use slower speed and accept a slightly harder next shot.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-speed-size.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-speed-size.svg" alt="Effective size of the pocket against the angle to the pocket, for a slow and a fast ball: the slow ball gets a bigger pocket from every direction, most of all in a corner pocket near the rail. Values read from his graphs, approximate." loading="lazy"></a><figcaption>Figure: Effective size of the pocket against the angle to the pocket, for a slow and a fast ball: the slow ball gets a bigger pocket from every direction, most of all in a corner pocket near the rail. Values read from his graphs, approximate.</figcaption></figure>
+<figure id="fig-14-speed-size"><a class="zoom" href="../img/14-speed-size.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-speed-size.svg" alt="Effective size of the pocket against the angle to the pocket, for a slow and a fast ball: the slow ball gets a bigger pocket from every direction, most of all in a corner pocket near the rail. Values read from his graphs, approximate." width="100000" height="115457" loading="lazy"></a><figcaption>Figure: Effective size of the pocket against the angle to the pocket, for a slow and a fast ball: the slow ball gets a bigger pocket from every direction, most of all in a corner pocket near the rail. Values read from his graphs, approximate.</figcaption></figure>
 
-<h3 id="step-4-side-pocket-or-corner-pocket">Step 4. Side pocket or corner pocket?</h3>
+<h3 id="step-4">Step 4. Side pocket or corner pocket?</h3>
 <ul>
 <li>Side pockets are bigger, especially for small angles to the pocket. Their size falls off sharply as the angle grows.</li>
 <li>A corner pocket can be bigger for slow balls close to the rail: the ball can glance off the near rail and still drop.</li>
 <li>Slow shot, corner pocket: at 43° the effective size is 3.4 inches, the largest of any direction. At 31° it is 2.4 inches.</li>
 <li>At fast speed the corner pocket is smaller than the side pocket from every direction.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-slow-corner.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-slow-corner.svg" alt="Slow shots into a corner pocket: from direction A (43°) it plays 3.4 inches wide, from B (31°) only 2.4 inches." loading="lazy"></a><figcaption>Figure: Slow shots into a corner pocket: from direction A (43°) it plays 3.4 inches wide, from B (31°) only 2.4 inches.</figcaption></figure>
+<figure id="fig-14-slow-corner"><a class="zoom" href="../img/14-slow-corner.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-slow-corner.svg" alt="Slow shots into a corner pocket: from direction A (43°) it plays 3.4 inches wide, from B (31°) only 2.4 inches." width="471" height="280" loading="lazy"></a><figcaption>Figure: Slow shots into a corner pocket: from direction A (43°) it plays 3.4 inches wide, from B (31°) only 2.4 inches.</figcaption></figure>
 
-<h3 id="step-5-closer-to-the-pocket-is-better">Step 5. Closer to the pocket is better</h3>
+<h3 id="step-5">Step 5. Closer to the pocket is better</h3>
 <ul>
 <li>The margin for error (sheet 13) shrinks fast as the object ball moves away from the pocket.</li>
 <li>Position matters too: two straight shots, same distance from a side pocket, can have 3° and 1.5° of margin.</li>
 <li>→ The 1.5° shot is twice as hard.</li>
 <li>Same cut angle to a side and a corner pocket? Choose the one where your ball sits deeper inside the margin.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-margin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-margin.svg" alt="The margin for error shrinks fast as the object ball moves away from the pocket." loading="lazy"></a><figcaption>Figure: The margin for error shrinks fast as the object ball moves away from the pocket.</figcaption></figure>
+<figure id="fig-13-margin"><a class="zoom" href="../img/13-margin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-margin.svg" alt="The margin for error shrinks fast as the object ball moves away from the pocket." width="204000" height="115344" loading="lazy"></a><figcaption>Figure: The margin for error shrinks fast as the object ball moves away from the pocket.</figcaption></figure>
 
-<h2 id="part-2-where-in-the-pocket-to-aim">Part 2. Where in the pocket to aim <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-6-why-a-ball-rattles-out">Step 6. Why a ball rattles out</h3>
+<h2 id="part-2">Part 2. Where in the pocket to aim <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-6">Step 6. Why a ball rattles out</h3>
 <ul>
 <li>A fast ball touches the near rail or near point first.</li>
 <li>→ The cushion gives it sidespin → it bounces off the far side of the pocket outward → it rattles out.</li>
 <li>This can happen even after the ball was already over the edge of the pocket.</li>
 <li>Hit softly, the same ball usually drops. Rattle is of little or no concern at slow speed.</li>
 </ul>
-<h3 id="step-7-aim-away-from-the-near-point">Step 7. Aim away from the near point</h3>
+<h3 id="step-7">Step 7. Aim away from the near point</h3>
 <ul>
 <li>Aim at the pocket&#39;s geometric center only for straight-in shots.</li>
 <li>Coming in at an angle → shift the aim from center toward the far inside wall of the pocket.</li>
@@ -83,25 +83,25 @@
 <li>Fast shot into a corner pocket: aim carefully into the heart, closer to the far side. Do not risk the near point.</li>
 <li>Side pocket: target the far wall and avoid the near point. Most important at higher speed, but true at any speed.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-near-point.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-near-point.svg" alt="Fast shots: touching the near point or the near rail puts spin on the ball and it rattles out (red); aimed toward the far side it drops (green)." loading="lazy"></a><figcaption>Figure: Fast shots: touching the near point or the near rail puts spin on the ball and it rattles out (red); aimed toward the far side it drops (green).</figcaption></figure>
+<figure id="fig-14-near-point"><a class="zoom" href="../img/14-near-point.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-near-point.svg" alt="Fast shots: touching the near point or the near rail puts spin on the ball and it rattles out (red); aimed toward the far side it drops (green)." width="204000" height="112843" loading="lazy"></a><figcaption>Figure: Fast shots: touching the near point or the near rail puts spin on the ball and it rattles out (red); aimed toward the far side it drops (green).</figcaption></figure>
 
-<h2 id="part-3-using-the-pocket-on-purpose">Part 3. Using the pocket on purpose <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-8-cheating-the-pocket">Step 8. Cheating the pocket</h3>
+<h2 id="part-3">Part 3. Using the pocket on purpose <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-8">Step 8. Cheating the pocket</h3>
 <ul>
 <li><strong>Cheating the pocket</strong> = aiming the object ball at one side of the pocket instead of its center, to change the cue ball&#39;s path.</li>
 <li>Example: a straight-in ball gives no angle. Hit it slightly to one side → a small cut angle → the cue ball can leave sideways.</li>
 <li>Add <strong>draw</strong> (backspin) or follow, and sidespin → the cue ball can go almost anywhere.</li>
 </ul>
-<figure><a class="zoom" href="../img/14-cheat.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-cheat.svg" alt="Cheating the pocket: a straight-in ball sent to one side of the pocket becomes a small cut, so the cue ball leaves sideways." loading="lazy"></a><figcaption>Figure: Cheating the pocket: a straight-in ball sent to one side of the pocket becomes a small cut, so the cue ball leaves sideways.</figcaption></figure>
+<figure id="fig-14-cheat"><a class="zoom" href="../img/14-cheat.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/14-cheat.svg" alt="Cheating the pocket: a straight-in ball sent to one side of the pocket becomes a small cut, so the cue ball leaves sideways." width="396" height="330" loading="lazy"></a><figcaption>Figure: Cheating the pocket: a straight-in ball sent to one side of the pocket becomes a small cut, so the cue ball leaves sideways.</figcaption></figure>
 
-<h3 id="step-9-small-cheat-big-change">Step 9. Small cheat, big change</h3>
+<h3 id="step-9">Step 9. Small cheat, big change</h3>
 <ul>
 <li>With good action draw, the cue ball comes back 3 × the cut angle (<a href="17-draw.html">17. Draw</a>, Step 13).</li>
 <li>→ A slightly fuller hit comes back much shorter. A slightly thinner hit comes back much wider.</li>
 <li>Practicing the 3-times-the-angle rule? Narrow the pocket with <strong>sentinel balls</strong> (balls placed at its sides). Then you cannot cheat by accident.</li>
 <li>On a stun shot, sidespin does not change the cue ball&#39;s direction off the object ball. Apparent sidespin effects are often pocket cheating.</li>
 </ul>
-<h3 id="step-10-a-blocked-pocket-go-through-it">Step 10. A blocked pocket: go through it</h3>
+<h3 id="step-10">Step 10. A blocked pocket: go through it</h3>
 <ul>
 <li><strong>Pocket blocker</strong> = an opponent&#39;s ball sitting in or in front of the pocket you need.</li>
 <li>Straight in and far enough: just roll the object ball; it follows the blocker in.</li>
@@ -109,14 +109,14 @@
 <li>Or <strong>kiss</strong> your ball off the blocker (two balls touching), or <strong>carom</strong> a ball off it (bounce off another ball), often clearing the pocket too.</li>
 <li>Very fast speed can compress the pocket point enough to let a ball through that would rattle out at moderate speed.</li>
 </ul>
-<h3 id="step-11-a-blocked-pocket-go-around-it">Step 11. A blocked pocket: go around it</h3>
+<h3 id="step-11">Step 11. A blocked pocket: go around it</h3>
 <ul>
 <li><strong>Bank</strong> the ball (off a rail first) into another pocket, or bank it and clear the blocker with the cue ball.</li>
 <li>Play a <strong>safety</strong> (a defensive shot): hide behind the blocker, or replace their blocker with your own ball.</li>
 <li>A two-way shot: try for the ball, and leave the opponent hooked if you miss.</li>
 <li><strong>Jump shots</strong>, when nothing else is reasonable. One took him 17 tries: not a game option unless there is no alternative.</li>
 </ul>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Getting help from transferred spin.</strong> Spin given to the object ball can in theory help it drop. He says it is not very effective in practice. → <a href="https://drdavepoolinfo.com/faq/pocket/get-in-spin/" target="_blank" rel="noopener">get-in spin</a></li>
 <li><strong>Smaller pockets that play bigger.</strong> His new pockets went from a 5-inch to a 4 5/8-inch mouth, with facings at 50° instead of 55°. They played bigger at a moderate angle, much bigger at fast speed: balls rattled less. → <a href="https://youtu.be/s5rbS2vuwdI" target="_blank" rel="noopener">video</a></li>
@@ -127,13 +127,13 @@
 <li><strong>Balls bouncing out.</strong> A pocketed ball can bounce back out, sometimes off a ball already in the pocket. → <a href="https://drdavepoolinfo.com/faq/pocket/ball-ejected/" target="_blank" rel="noopener">ball ejected</a></li>
 <li><strong>The numbers.</strong> Graphs of effective size and margin regions for every angle, slow and fast, side and corner. → <a href="https://drdavepoolinfo.com/bd_articles/2004/dec04.pdf" target="_blank" rel="noopener">Just How Big are the Pockets – Part II</a>, <a href="https://drdavepoolinfo.com/bd_articles/2005/jan05.pdf" target="_blank" rel="noopener">Part III</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-6.pdf" target="_blank" rel="noopener">slow corner pocket analysis</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Measure your pocket.</strong> Pick a corner pocket. At slow speed and then fast speed, roll balls from straight in, about 15° off the rail, and about 5° off the rail. Find the two extreme paths that still drop each time. (<a href="https://youtu.be/s5rbS2vuwdI" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Near point vs. far wall.</strong> Shoot a ball down the rail into a corner pocket fast, first glancing the near rail, then aimed at the far facing. Repeat slowly. (<a href="https://youtu.be/B9Aaspp7sy8" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Cheat for shape.</strong> A straight-in ball, with the next ball off to one side. Hit the first ball slightly to one side with a little draw to get an angle on the next. (<a href="https://youtu.be/XtkUPbCyoQo" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>Object ball close to the long rail, 3 diamonds from a corner pocket, shot slowly along the rail. Why might this pocket play bigger than a side pocket here, and what changes if you must hit it hard?</li>
 <li>You must hit a ball fast into a side pocket from an angle. Where in the pocket do you aim, and why?</li>

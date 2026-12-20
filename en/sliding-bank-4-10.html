@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>34+. Worked example: the 4-10 sliding bank chart · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -17,53 +17,53 @@
 <li>The &quot;10 nút số&quot; picture is a ready-made lookup table for that question.</li>
 <li>What follows starts from zero. Each step uses only the steps before it.</li>
 </ul>
-<h2 id="step-1-what-a-bank-shot-is">Step 1. What a bank shot is</h2>
+<h2 id="step-1">Step 1. What a bank shot is</h2>
 <ul>
 <li><strong>Bank shot</strong> = the object ball hits a <strong>rail</strong> (cushion) first, and then goes into a <strong>pocket</strong>.</li>
 <li>In the picture: the ball leaves the bottom rail → hits the top rail → bounces back to the side pocket on the bottom rail.</li>
 </ul>
-<h2 id="step-2-the-diamonds-are-a-ruler">Step 2. The diamonds are a ruler</h2>
+<h2 id="step-2">Step 2. The diamonds are a ruler</h2>
 <ul>
 <li><strong>Diamonds</strong> = the marks on the rail, evenly spaced.</li>
 <li>The target pocket = 0. Count diamonds away from it: 1, 2, 3, 4.</li>
 <li>→ Every position on a rail is now a number.</li>
 </ul>
-<h2 id="step-3-name-two-unknowns-a-and-b">Step 3. Name two unknowns, a and b</h2>
+<h2 id="step-3">Step 3. Name two unknowns, a and b</h2>
 <ul>
 <li>Draw the ball&#39;s path. It crosses the two rails at two places.</li>
 <li><strong>a</strong> = where it crosses the near rail (the rail with the target pocket), in diamonds.</li>
 <li><strong>b</strong> = where the ball hits the far rail, in diamonds.</li>
 <li>→ The problem becomes: given a, find b.</li>
 </ul>
-<h2 id="step-4-the-ideal-case-the-rail-is-a-mirror">Step 4. The ideal case: the rail is a mirror</h2>
+<h2 id="step-4">Step 4. The ideal case: the rail is a mirror</h2>
 <ul>
 <li>A mirror: angle in = angle out.</li>
 <li>On the way out, the ball moves sideways by (a − b). On the way back it moves sideways by the same amount and must arrive at 0 → a − b = b.</li>
 <li>→ <strong>b = a / 2</strong>. Example: a = 2 → aim at diamond 1.</li>
 <li>The name: <strong>2-to-1 system</strong>.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror.svg" alt="Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1)." loading="lazy"></a><figcaption>Figure: Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1).</figcaption></figure>
+<figure id="fig-34-mirror"><a class="zoom" href="../img/34-mirror.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-mirror.svg" alt="Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1)." width="512" height="544" loading="lazy"></a><figcaption>Figure: Mirror: angle in = angle out, so b = a / 2 (here a = 2, b = 1).</figcaption></figure>
 
-<h2 id="step-5-a-real-rail-is-not-a-mirror">Step 5. A real rail is not a mirror</h2>
+<h2 id="step-5">Step 5. A real rail is not a mirror</h2>
 <ul>
 <li>A rail is rubber, more like a mattress than a mirror → it holds the ball back sideways.</li>
 <li>→ The ball comes off &quot;straighter&quot; than a mirror would send it → it does not reach the pocket. This is called <strong>short</strong>. Going past the pocket is called <strong>long</strong>.</li>
 <li>→ To make the shot, hit the rail closer to the pocket: <strong>b &lt; a / 2</strong>.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-short.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-short.svg" alt="Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green)." loading="lazy"></a><figcaption>Figure: Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green).</figcaption></figure>
+<figure id="fig-34-short"><a class="zoom" href="../img/34-short.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-short.svg" alt="Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green)." width="512" height="633" loading="lazy"></a><figcaption>Figure: Aim at the mirror point → short (red). Hit the rail closer to the pocket → in (green).</figcaption></figure>
 
-<h2 id="step-6-how-short-it-depends-on-sliding-or-rolling">Step 6. How short? It depends on sliding or rolling</h2>
+<h2 id="step-6">Step 6. How short? It depends on sliding or rolling</h2>
 <ul>
 <li><strong>Sliding</strong> = the ball slides, with no topspin when it reaches the rail. This happens when you hit hard, or when the ball is close to the rail or <strong>frozen</strong> to it (touching it).</li>
 <li><strong>Rolling</strong> = the ball rolls, with topspin. This happens when you hit softly and the ball is far from the rail.</li>
 <li>Sliding → clearly short, and consistent → <strong>b ≈ 0.4 × a</strong>.</li>
 <li>Rolling → topspin makes the ball curve forward after the bounce → it goes longer again → use b ≈ a / 2 (Step 4).</li>
 </ul>
-<figure><a class="zoom" href="../img/34-roll-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-roll-distance.svg" alt="Side view, equal time steps: far and slow, the ball reaches the rail rolling; fast, or close to the rail, it is still sliding." loading="lazy"></a><figcaption>Figure: Side view, equal time steps: far and slow, the ball reaches the rail rolling; fast, or close to the rail, it is still sliding.</figcaption></figure>
+<figure id="fig-34-roll-distance"><a class="zoom" href="../img/34-roll-distance.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-roll-distance.svg" alt="Side view, equal time steps: far and slow, the ball reaches the rail rolling; fast, or close to the rail, it is still sliding." width="809" height="490" loading="lazy"></a><figcaption>Figure: Side view, equal time steps: far and slow, the ball reaches the rail rolling; fast, or close to the rail, it is still sliding.</figcaption></figure>
 
-<figure><a class="zoom" href="../img/34-rebound-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-rebound-spin.svg" alt="Same path into the rail: sliding comes off short and almost straight, rolling curves forward." loading="lazy"></a><figcaption>Figure: Same path into the rail: sliding comes off short and almost straight, rolling curves forward.</figcaption></figure>
+<figure id="fig-34-rebound-spin"><a class="zoom" href="../img/34-rebound-spin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-rebound-spin.svg" alt="Same path into the rail: sliding comes off short and almost straight, rolling curves forward." width="100000" height="216061" loading="lazy"></a><figcaption>Figure: Same path into the rail: sliding comes off short and almost straight, rolling curves forward.</figcaption></figure>
 
-<h2 id="step-7-the-10-nut-so-picture-the-formula-b-0-4-a">Step 7. The &quot;10 nút số&quot; picture = the formula b = 0.4 × a</h2>
+<h2 id="step-7">Step 7. The &quot;10 nút số&quot; picture = the formula b = 0.4 × a</h2>
 <ul>
 <li>Near rail: each diamond counts <strong>4</strong> → 4, 8, 12, 16.</li>
 <li>Far rail: each diamond counts <strong>10</strong> → 10, 20, 30, 40.</li>
@@ -71,28 +71,28 @@
 <li>Check: 8 on the near rail is a = 2 diamonds. 8 on the far rail is b = 0.8 diamonds. And 0.8 = 0.4 × 2. ✓</li>
 <li>→ The two different scales work like a precomputed lookup table: you never multiply by 0.4 in your head.</li>
 </ul>
-<figure><a class="zoom" href="../img/34-4-10.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-4-10.svg" alt="The chart redrawn: near rail 4, 8, 12, 16; far rail 10, 20, 30, 40; aim at the same number." loading="lazy"></a><figcaption>Figure: The chart redrawn: near rail 4, 8, 12, 16; far rail 10, 20, 30, 40; aim at the same number.</figcaption></figure>
+<figure id="fig-34-4-10"><a class="zoom" href="../img/34-4-10.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/34-4-10.svg" alt="The chart redrawn: near rail 4, 8, 12, 16; far rail 10, 20, 30, 40; aim at the same number." width="556" height="630" loading="lazy"></a><figcaption>Figure: The chart redrawn: near rail 4, 8, 12, 16; far rail 10, 20, 30, 40; aim at the same number.</figcaption></figure>
 
-<h2 id="step-8-how-to-use-it-at-the-table">Step 8. How to use it at the table</h2>
+<h2 id="step-8">Step 8. How to use it at the table</h2>
 <ol>
 <li>Choose the pocket. That is 0.</li>
 <li>Lay the cue over the object ball. Turn the cue until the number at the near rail = the number at the far rail.</li>
 <li>Shoot along that line, hard enough for the ball to slide.</li>
 <li>The rule is most accurate when the <strong>cue ball</strong> is on that same line and has no <strong>sidespin</strong>.</li>
 </ol>
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Tables differ.</strong> Every table banks a little shorter or longer → test one familiar line first, then shift your aim point.</li>
 <li><strong>Cut or sidespin.</strong> Hitting the object ball off-center (a cut) or with sidespin → the object ball picks up spin → the bounce changes.</li>
 <li><strong>Twice-plus-tenths.</strong> The system Dr. Dave recommends most for sliding banks. Same idea as Step 7, different ruler: measure at the <strong>rail groove</strong> (the worn line in the cloth where a ball sits when it touches the rail), and a = 2b plus that many tenths (b = 1 → a = 2.2). The result differs from the picture&#39;s system by only a few percent → pick one.</li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li>Put the object ball close to the far rail, on the 8 ↔ 8 line. Put the cue ball on the same line. Shoot straight.</li>
 <li>Ball goes in → this table matches the picture.</li>
 <li>Ball comes up short → move the aim point a little closer to the pocket (a smaller b, as in Step 5). Ball goes long → move it away from the pocket (a larger b).</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ul>
 <li>You aim correctly along the 12 ↔ 12 line but hit too softly, and the object ball rolls slowly to the rail. Will it go short or long? Why?</li>
 </ul>

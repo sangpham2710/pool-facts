@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>13. Cut shot · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
-<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<script>try{var d=document.documentElement,p=new URLSearchParams(location.search),th=p.get("theme")||localStorage.getItem("theme"),v=p.get("view");if(th==="light"||th==="dark")d.dataset.theme=th;if(v==="figs"||(v!=="text"&&localStorage.getItem("figsOnly")==="1"))d.classList.add("figs-only")}catch(e){}</script></head>
 <body data-lang="en">
 <header class="top"><button class="menu" id="menu" aria-label="Contents">☰</button>
 <a class="brand" href="index.html">Pool Facts</a>
@@ -21,17 +21,17 @@
 <li>This sheet asks the next questions: how much harder does the angle make the shot, how do you judge the angle, and why do cuts miss?</li>
 <li>Knowing this lets you pick easier shots and fix your misses in the right direction.</li>
 </ul>
-<h2 id="part-1-how-hard-is-a-cut">Part 1. How hard is a cut? <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-1-two-kinds-of-error">Step 1. Two kinds of error</h3>
+<h2 id="part-1">Part 1. How hard is a cut? <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-1">Step 1. Two kinds of error</h3>
 <ul>
 <li><strong>Margin for error</strong> = how far the object ball&#39;s path can be off the ideal line and still go in, as an angle.</li>
 <li>That is the object ball&#39;s error. Your own error is in the aiming line of the <strong>cue ball</strong> (the white ball).</li>
 <li>A small error in the cue ball&#39;s aim → a much larger error in the object ball&#39;s direction.</li>
 <li>→ The bigger the cut angle, the more your aim error is magnified.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-aim-error.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-aim-error.svg" alt="A 45° cut, drawn to scale (cue ball about 14 in from the object ball): aiming 1° off at the cue ball sends the object ball about 8° off, and it misses. The 8° is measured on this drawing; closer or straighter, it is less." loading="lazy"></a><figcaption>Figure: A 45° cut, drawn to scale (cue ball about 14 in from the object ball): aiming 1° off at the cue ball sends the object ball about 8° off, and it misses. The 8° is measured on this drawing; closer or straighter, it is less.</figcaption></figure>
+<figure id="fig-13-aim-error"><a class="zoom" href="../img/13-aim-error.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-aim-error.svg" alt="A 45° cut, drawn to scale (cue ball about 14 in from the object ball): aiming 1° off at the cue ball sends the object ball about 8° off, and it misses. The 8° is measured on this drawing; closer or straighter, it is less." width="330" height="280" loading="lazy"></a><figcaption>Figure: A 45° cut, drawn to scale (cue ball about 14 in from the object ball): aiming 1° off at the cue ball sends the object ball about 8° off, and it misses. The 8° is measured on this drawing; closer or straighter, it is less.</figcaption></figure>
 
-<h3 id="step-2-three-things-shrink-the-margin">Step 2. Three things shrink the margin</h3>
+<h3 id="step-2">Step 2. Three things shrink the margin</h3>
 <ul>
 <li>A longer distance from the object ball to the <strong>pocket</strong> → a smaller margin for error.</li>
 <li>A longer distance from the cue ball to the object ball → a smaller margin.</li>
@@ -39,92 +39,92 @@
 <li>All three growing together → the margin shrinks dramatically.</li>
 <li>→ When you have a choice, prefer close balls and small angles.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-margin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-margin.svg" alt="The wedge of paths that still drop (the margin for error): wide when the object ball is near the pocket, much narrower three times as far." loading="lazy"></a><figcaption>Figure: The wedge of paths that still drop (the margin for error): wide when the object ball is near the pocket, much narrower three times as far.</figcaption></figure>
+<figure id="fig-13-margin"><a class="zoom" href="../img/13-margin.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-margin.svg" alt="The wedge of paths that still drop (the margin for error): wide when the object ball is near the pocket, much narrower three times as far." width="204000" height="115344" loading="lazy"></a><figcaption>Figure: The wedge of paths that still drop (the margin for error): wide when the object ball is near the pocket, much narrower three times as far.</figcaption></figure>
 
-<h3 id="step-3-straight-shots-are-easier-than-they-feel">Step 3. Straight shots are easier than they feel</h3>
+<h3 id="step-3">Step 3. Straight shots are easier than they feel</h3>
 <ul>
 <li>Compare fairly: same cue-ball-to-object-ball distance, same object-ball-to-pocket distance.</li>
 <li>Then a straight shot is easier than any cut. No aiming is needed: every straight shot is the same.</li>
 <li>They only feel harder: every error shows, and you are under pressure because you expect to make them.</li>
 <li>People also compare a long straight shot with a short cut. That is not a fair test.</li>
 </ul>
-<h3 id="step-4-the-hardest-place-for-a-straight-shot">Step 4. The hardest place for a straight shot</h3>
+<h3 id="step-4">Step 4. The hardest place for a straight shot</h3>
 <ul>
 <li>For a straight shot, difficulty grows with the product of the two distances: (cue ball to object ball) × (object ball to pocket).</li>
 <li>With the total length fixed, that product is largest when the object ball is exactly halfway.</li>
 <li>Example: total 6 feet. Halfway gives 3 × 3 = 9. Object ball 1 foot from the pocket gives 1 × 5 = 5.</li>
 <li>→ Same length, but the halfway shot is almost twice as hard.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-halfway.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-halfway.svg" alt="Straight shot, 6 ft in total: the object ball halfway (3 × 3 = 9) is the hardest; 1 ft from the pocket gives 5 × 1 = 5." loading="lazy"></a><figcaption>Figure: Straight shot, 6 ft in total: the object ball halfway (3 × 3 = 9) is the hardest; 1 ft from the pocket gives 5 × 1 = 5.</figcaption></figure>
+<figure id="fig-13-halfway"><a class="zoom" href="../img/13-halfway.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-halfway.svg" alt="Straight shot, 6 ft in total: the object ball halfway (3 × 3 = 9) is the hardest; 1 ft from the pocket gives 5 × 1 = 5." width="100000" height="103144" loading="lazy"></a><figcaption>Figure: Straight shot, 6 ft in total: the object ball halfway (3 × 3 = 9) is the hardest; 1 ft from the pocket gives 5 × 1 = 5.</figcaption></figure>
 
-<h2 id="part-2-judging-the-angle">Part 2. Judging the angle <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-5-three-reference-angles">Step 5. Three reference angles</h3>
+<h2 id="part-2">Part 2. Judging the angle <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-5">Step 5. Three reference angles</h3>
 <ul>
 <li>Sheet 12 gives the three reference hits: 3/4-ball = 14.5°, 1/2-ball = 30°, 1/4-ball = 48.6°.</li>
 <li>Knowing these three well helps you estimate the angle of any shot.</li>
 <li>Each shot is near one of them or between two of them.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-hit-fractions.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-hit-fractions.svg" alt="The three reference hits: how much the two balls overlap gives the cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°)." loading="lazy"></a><figcaption>Figure: The three reference hits: how much the two balls overlap gives the cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°).</figcaption></figure>
+<figure id="fig-12-hit-fractions"><a class="zoom" href="../img/12-hit-fractions.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-hit-fractions.svg" alt="The three reference hits: how much the two balls overlap gives the cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°)." width="815" height="310" loading="lazy"></a><figcaption>Figure: The three reference hits: how much the two balls overlap gives the cut angle (3/4-ball 14.5°, 1/2-ball 30°, 1/4-ball 48.6°).</figcaption></figure>
 
-<h3 id="step-6-the-clock-face">Step 6. The clock face</h3>
+<h3 id="step-6">Step 6. The clock face</h3>
 <ul>
 <li>Picture a clock. 12 o&#39;clock is straight (0°). Each hour is 30°; each minute is 6°.</li>
 <li>11 and 1 = 30°, a 1/2-ball hit. 10 and 2 = 60°, about a 1/8-ball hit.</li>
 <li>Halfway between 12 and 1 = 15°, about a 3/4-ball hit. Halfway between 1 and 2 = 45°, about a 1/4-ball hit.</li>
 <li>You can also calibrate your hand to recognize the 1/4-, 1/2- and 3/4-ball hits.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-clock.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-clock.svg" alt="The clock at the ghost ball: 12 is straight on, each hour is 30°, each minute 6°." loading="lazy"></a><figcaption>Figure: The clock at the ghost ball: 12 is straight on, each hour is 30°, each minute 6°.</figcaption></figure>
+<figure id="fig-13-clock"><a class="zoom" href="../img/13-clock.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-clock.svg" alt="The clock at the ghost ball: 12 is straight on, each hour is 30°, each minute 6°." width="640" height="429" loading="lazy"></a><figcaption>Figure: The clock at the ghost ball: 12 is straight on, each hour is 30°, each minute 6°.</figcaption></figure>
 
-<h3 id="step-7-a-template-for-practice">Step 7. A template for practice</h3>
+<h3 id="step-7">Step 7. A template for practice</h3>
 <ul>
 <li>His handout is a printed cut angle template. Place its center over the <strong>ghost ball</strong> position, arrow toward the cue ball.</li>
 <li>Sight along it to the pocket → it shows the cut angle.</li>
 <li>His video shows a similar template that also gives the clock position, the ball overlap and the aim point.</li>
 <li>Use it in practice to train your eye for angles.</li>
 </ul>
-<h2 id="part-3-why-cuts-miss">Part 3. Why cuts miss <span class="lvl lvl-now">now</span></h2>
-<h3 id="step-8-two-directions-of-miss">Step 8. Two directions of miss</h3>
+<h2 id="part-3">Part 3. Why cuts miss <span class="lvl lvl-now">now</span></h2>
+<h3 id="step-8">Step 8. Two directions of miss</h3>
 <ul>
 <li><strong>Undercut</strong> = hit too full: the object ball turns too little (sheet 12, Step 4).</li>
 <li><strong>Overcut</strong> = hit too thin: the object ball turns too much.</li>
 <li>First find out which one you did. The causes are different.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-under-over.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-under-over.svg" alt="Undercut: the object ball turns too little and passes on one side of the pocket; overcut: it turns too much and passes on the other side." loading="lazy"></a><figcaption>Figure: Undercut: the object ball turns too little and passes on one side of the pocket; overcut: it turns too much and passes on the other side.</figcaption></figure>
+<figure id="fig-13-under-over"><a class="zoom" href="../img/13-under-over.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-under-over.svg" alt="Undercut: the object ball turns too little and passes on one side of the pocket; overcut: it turns too much and passes on the other side." width="466" height="335" loading="lazy"></a><figcaption>Figure: Undercut: the object ball turns too little and passes on one side of the pocket; overcut: it turns too much and passes on the other side.</figcaption></figure>
 
-<h3 id="step-9-causes-of-undercutting">Step 9. Causes of undercutting</h3>
+<h3 id="step-9">Step 9. Causes of undercutting</h3>
 <ul>
 <li>Seeing the contact point instead of the ghost ball&#39;s center → aim drifts toward the contact point → too full.</li>
 <li><strong>Throw</strong>: friction between the balls drags the object ball along with the cue ball → it turns a bit less → <a href="24-throw.html">24. Throw</a>.</li>
 <li><strong>Sidespin</strong> (left or right spin), especially inside spin, adds its own side effects → <a href="21-sidespin.html">21. Sidespin</a>.</li>
 <li>One fix is outside spin. He says it is not the best approach for everyone.</li>
 </ul>
-<figure><a class="zoom" href="../img/12-contact-miss.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-contact-miss.svg" alt="Aiming at the contact point instead of the ghost ball's center makes the hit too full: an undercut." loading="lazy"></a><figcaption>Figure: Aiming at the contact point instead of the ghost ball&#39;s center makes the hit too full: an undercut.</figcaption></figure>
+<figure id="fig-12-contact-miss"><a class="zoom" href="../img/12-contact-miss.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/12-contact-miss.svg" alt="Aiming at the contact point instead of the ghost ball's center makes the hit too full: an undercut." width="100000" height="131992" loading="lazy"></a><figcaption>Figure: Aiming at the contact point instead of the ghost ball&#39;s center makes the hit too full: an undercut.</figcaption></figure>
 
-<h3 id="step-10-causes-of-overcutting">Step 10. Causes of overcutting</h3>
+<h3 id="step-10">Step 10. Causes of overcutting</h3>
 <ul>
 <li>Sometimes the aim is just off.</li>
 <li>With sidespin, especially outside spin, the cue ball&#39;s curve or throw can be the cause.</li>
 <li>Firm follow shots and jump shots: the cue ball is in the air when it hits → the object ball is cut thinner.</li>
 <li>That airborne effect matters mostly at short distances or with the back of the cue raised a lot.</li>
 </ul>
-<figure><a class="zoom" href="../img/35-airborne-cut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/35-airborne-cut.svg" alt="A cue ball still in the air at contact cuts the object ball thinner than the 30° aimed on the cloth." loading="lazy"></a><figcaption>Figure: A cue ball still in the air at contact cuts the object ball thinner than the 30° aimed on the cloth.</figcaption></figure>
+<figure id="fig-35-airborne-cut"><a class="zoom" href="../img/35-airborne-cut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/35-airborne-cut.svg" alt="A cue ball still in the air at contact cuts the object ball thinner than the 30° aimed on the cloth." width="100000" height="110760" loading="lazy"></a><figcaption>Figure: A cue ball still in the air at contact cuts the object ball thinner than the 30° aimed on the cloth.</figcaption></figure>
 
-<h3 id="step-11-why-straight-shots-miss">Step 11. Why straight shots miss</h3>
+<h3 id="step-11">Step 11. Why straight shots miss</h3>
 <ul>
 <li>Your <strong>vision center</strong> (the head position from which a straight line looks straight) is off → <a href="11-eyes.html">11. Eyes</a>.</li>
 <li>The tip hits off the cue ball&#39;s vertical center line → unintended sidespin → the cue ball and object ball go off line.</li>
 <li>The cue is not as level as possible, or the stroke is not straight → <a href="10-stroke.html">10. Stroke</a>.</li>
 <li>A well-centered hit on a straight shot → none of these side effects to worry about.</li>
 </ul>
-<h2 id="part-4-back-cuts">Part 4. Back cuts <span class="lvl lvl-next">next</span></h2>
-<h3 id="step-12-what-a-back-cut-is">Step 12. What a back cut is</h3>
+<h2 id="part-4">Part 4. Back cuts <span class="lvl lvl-next">next</span></h2>
+<h3 id="step-12">Step 12. What a back cut is</h3>
 <ul>
 <li><strong>Back cut</strong> = a cut where the cue ball is sent well away from the target pocket.</li>
 <li>Typical case: the cue ball is nearer the pocket&#39;s rail than the object ball. You cut the ball back toward that rail.</li>
 <li>Down on the shot you look away from the pocket: a <strong>blind pocket</strong>.</li>
 <li>A ball near the rail, same cut angle: the rail shows the line to the pocket. A back cut in the open lacks it.</li>
 </ul>
-<h3 id="step-13-why-back-cuts-go-thin-and-what-to-do">Step 13. Why back cuts go thin, and what to do</h3>
+<h3 id="step-13">Step 13. Why back cuts go thin, and what to do</h3>
 <ul>
 <li>Looking away from the pocket, the cut can look bigger than it is → most people overcut back cuts.</li>
 <li>Beginners who cannot yet see the angle may instead hit them too full.</li>
@@ -132,9 +132,9 @@
 <li><strong>Ghost rail</strong>: lay the cue from the object ball&#39;s edge to the pocket&#39;s edge as a pretend rail. Aim it like a rail shot.</li>
 <li>Into a blind side pocket, an overcut is better than an undercut. An undercut has no chance of going in.</li>
 </ul>
-<figure><a class="zoom" href="../img/13-back-cut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-back-cut.svg" alt="Same cut angle, same distances. A: the rail shows the line. B: a back cut into a blind pocket; a cue on the cloth makes a ghost rail." loading="lazy"></a><figcaption>Figure: Same cut angle, same distances. A: the rail shows the line. B: a back cut into a blind pocket; a cue on the cloth makes a ghost rail.</figcaption></figure>
+<figure id="fig-13-back-cut"><a class="zoom" href="../img/13-back-cut.svg" target="_blank" rel="noopener" title="Open the figure to zoom in"><img src="../img/13-back-cut.svg" alt="Same cut angle, same distances. A: the rail shows the line. B: a back cut into a blind pocket; a cue on the cloth makes a ghost rail." width="512" height="544" loading="lazy"></a><figcaption>Figure: Same cut angle, same distances. A: the rail shows the line. B: a back cut into a blind pocket; a cue on the cloth makes a ghost rail.</figcaption></figure>
 
-<h2 id="later-enough-to-know-these-exist">Later (enough to know these exist)</h2>
+<h2 id="later">Later (enough to know these exist)</h2>
 <ul>
 <li><strong>Cutting more than 90°.</strong> With extreme outside spin, throw lets you hit a touch fuller and still make a near-90° cut. With a chalk mark at the contact point he reached about 95°. Rail, jump and bank shots can also cut past 90°. → <a href="https://drdavepoolinfo.com/faq/cut/impossible/" target="_blank" rel="noopener">&quot;impossible&quot; cut shots</a>, <a href="https://youtu.be/vVRyodnmIfc" target="_blank" rel="noopener">the 90° video</a></li>
 <li><strong>The margin numbers.</strong> Graphs of margin for error against distance and cut angle exist as a technical analysis. → <a href="https://drdavepoolinfo.com/faq/cut/margin-for-error/" target="_blank" rel="noopener">margin for error</a>, <a href="https://drdavepoolinfo.com/technical_proofs/TP_3-4.pdf" target="_blank" rel="noopener">technical analysis</a></li>
@@ -144,13 +144,13 @@
 <li><strong>Rail cut shots.</strong> A ball frozen to the rail has its own rules. → <a href="25-rail-cut.html">25. Rail cut shots</a></li>
 <li><strong>Pocket size.</strong> How the pocket&#39;s real size changes with angle and speed. → <a href="14-pocket.html">14. Pocket</a></li>
 </ul>
-<h2 id="try-it-at-the-table">Try it at the table</h2>
+<h2 id="try">Try it at the table</h2>
 <ul>
 <li><strong>Straight vs. cut.</strong> Object ball in the middle of the table, cue ball 3 feet away, straight in to a corner. Shoot many and count. Then shoot the same number with the cue ball on a 3-foot arc, at random cuts up to 30° or 45°, both ways. Compare. (<a href="https://drdavepoolinfo.com/faq/cut/straight-in/" target="_blank" rel="noopener">straight-in shots</a>)</li>
 <li><strong>Template practice.</strong> Print the cut angle template. Set up shots, read the angle off the template, then shoot. (<a href="https://drdavepoolinfo.com/resource_files/cut_angle_template.pdf" target="_blank" rel="noopener">template</a>, <a href="https://youtu.be/q_9Xl68rDVs" target="_blank" rel="noopener">video</a>)</li>
 <li><strong>Rail shot vs. back cut.</strong> Set two shots with the same cut angle and distances, one along the rail, one a back cut into a blind pocket. Try the ghost rail on the second. (<a href="https://youtu.be/hAYjgQN7bw8" target="_blank" rel="noopener">video</a>)</li>
 </ul>
-<h2 id="check-yourself">Check yourself</h2>
+<h2 id="check">Check yourself</h2>
 <ol>
 <li>You keep missing a long, thin cut. Name three things you could change to make the shot easier, other than aiming better.</li>
 <li>Total distance from cue ball to pocket is 8 feet, straight in. Where is the object ball when the shot is hardest, and why?</li>
