@@ -7,11 +7,10 @@
 
   /* ---------- state in the link ----------
      ?view=figs          "figures only"
-     ?theme=light|dark   colours
      ?q=words            what is typed in search
      #step-7 / #fig-…    where you are reading (the same ids in both languages)
      The link wins; without it, what this browser saved; else the default.
-     Pressing a button also saves the choice in this browser. Copy the address bar and the other person sees the same page. */
+     Pressing a button also saves the choice in this browser. The theme is not in the link: it stays this browser's own choice. Copy the address bar and the other person sees the same page. */
   var params = new URLSearchParams(location.search);
   var state = {
     view: root.classList.contains("figs-only") ? "figs" : "text",   // the <head> script already read the link
@@ -20,12 +19,10 @@
   };
   var place = decodeURIComponent(location.hash.slice(1));
   function savedView() { return saved("figsOnly") === "1" ? "figs" : "text"; }
-  function savedTheme() { var t = saved("theme"); return t === "light" || t === "dark" ? t : "auto"; }
-  // view and theme go into the link when they are not the default, or not what this browser would show without them
+  // the view goes into the link when it is not the default, or not what this browser would show without it
   function stateQuery() {
     var p = new URLSearchParams();
     if (state.view !== "text" || savedView() !== state.view) p.set("view", state.view);
-    if (state.theme !== "auto" || savedTheme() !== state.theme) p.set("theme", state.theme);
     return p.toString();
   }
   var BOOK_LINK = /^(?![a-z][a-z0-9+.-]*:|\/\/|#)[^?#]*\.html(#.*)?$/i;
@@ -33,7 +30,7 @@
     var m = href.match(/^([^#]*)(#.*)?$/), qs = stateQuery();
     return m[1] + (qs ? "?" + qs : "") + (m[2] || "");
   }
-  // links to other pages of the book carry view and theme along
+  // links to other pages of the book carry the view along
   function syncLinks() {
     var links = document.querySelectorAll("a[href]");
     for (var i = 0; i < links.length; i++) {
@@ -63,7 +60,6 @@
       state.theme = ORDER[(ORDER.indexOf(state.theme) + 1) % ORDER.length];
       showTheme(state.theme);
       save("theme", state.theme === "auto" ? null : state.theme);
-      sync();
     });
   }
 
