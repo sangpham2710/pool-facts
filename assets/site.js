@@ -39,7 +39,10 @@
   var figs = document.getElementById("figs");
   function setFigs(on) {
     root.classList.toggle("figs-only", on);
-    if (figs) figs.textContent = on ? figs.dataset.on : figs.dataset.off;
+    if (figs) {
+      figs.querySelector(".long").textContent = on ? figs.dataset.on : figs.dataset.off;
+      figs.querySelector(".short").textContent = on ? figs.dataset.onShort : figs.dataset.offShort;
+    }
     try { localStorage.setItem("figsOnly", on ? "1" : "0"); } catch (e) {}
   }
   if (figs) { setFigs(root.classList.contains("figs-only")); figs.addEventListener("click", function () { setFigs(!root.classList.contains("figs-only")); }); }
@@ -51,6 +54,16 @@
 
   // search: accents ignored, every word must match
   var q = document.getElementById("q"), box = document.getElementById("results"), data = null, sel = -1;
+  // on a phone the search box hides behind the ⌕ button and opens as a full-width bar under the header
+  var find = document.getElementById("find"), top = document.querySelector("header.top");
+  if (find && top) {
+    find.addEventListener("click", function () {
+      var open = !top.classList.contains("searching");
+      top.classList.toggle("searching", open);
+      if (open) q.focus(); else { q.blur(); box.hidden = true; }
+    });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && top.classList.contains("searching")) { top.classList.remove("searching"); box.hidden = true; } });
+  }
   var norm = function (s) { return s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase(); };
   function load(cb) {
     if (data) return cb();

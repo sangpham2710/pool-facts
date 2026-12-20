@@ -35,6 +35,9 @@ header.top { position: sticky; top: 0; z-index: 20; height: var(--top); display:
   background: var(--card); color: var(--fg); cursor: pointer; text-decoration: none; white-space: nowrap; }
 .figs-only #figs { background: var(--accent); color: #fff; border-color: var(--accent); }
 .theme .ic { display: inline-block; width: 1.1em; text-align: center; margin-right: .3em; }
+.short, .find { display: none; }
+.find { line-height: 0; padding: .38rem .55rem; }
+.find svg { display: block; }
 
 /* layout */
 .layout { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); max-width: 1240px; margin: 0 auto; }
@@ -103,4 +106,52 @@ details.answers summary { cursor: pointer; font-weight: 700; }
   main { padding: 1.1rem 1rem 4rem; }
   .brand { display: none; }
   .toggle, .lang { padding: .35rem .5rem; font-size: .78rem; }
+}
+
+/* phones: one short row of buttons; search opens under it; contents as cards; type stays large */
+a.zoom { display: block; position: relative; }
+@media (max-width: 640px) {
+  :root { --top: 52px; }
+  /* figures: edge to edge, and a hint that a tap opens them for pinch-zoom */
+  main figure { margin-left: -.95rem; margin-right: -.95rem; }
+  main figure img { border-radius: 0; }
+  main figure figcaption { padding: 0 .95rem; }
+  a.zoom::after { content: "⤢"; position: absolute; right: .45rem; bottom: .45rem; width: 1.9rem; height: 1.9rem; line-height: 1.9rem;
+    text-align: center; font-size: 1.05rem; color: #fff; background: rgba(0,0,0,.55); border-radius: 50%; pointer-events: none; }
+  header.top { gap: .35rem; padding: 0 .4rem; }
+  .menu { padding: .2rem .3rem; }
+  .find { display: inline-block; margin-left: auto; }
+  .search { display: none; position: absolute; top: var(--top); left: 0; right: 0; max-width: none; margin: 0;
+    padding: .55rem .7rem; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 8px 20px rgba(0,0,0,.12); }
+  header.searching .search { display: block; }
+  header.searching .find { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .search input { font-size: 1rem; padding: .6rem .8rem; }
+  .results { position: static; margin-top: .45rem; max-height: calc(100vh - var(--top) - 5rem); }
+  .results a { padding: .6rem .5rem; font-size: .92rem; }
+  .long { display: none; }
+  .short { display: inline; }
+  .toggle, .lang { padding: .42rem .55rem; font-size: .8rem; }
+  main { padding: 1rem .95rem 4rem; }
+  h1 { font-size: 1.55rem; line-height: 1.25; }
+  /* contents: each sheet a card (number, name, what it is about, level and figure count) */
+  table.toc-table { display: block; overflow: visible; border: 0; }
+  table.toc-table thead { display: none; }
+  table.toc-table tbody { display: block; }
+  table.toc-table tr { display: grid; grid-template-columns: 2.1rem 1fr auto; gap: .1rem .4rem; padding: .7rem .2rem; border-bottom: 1px solid var(--line); }
+  table.toc-table td { display: block; border: 0; padding: 0; }
+  table.toc-table td:nth-child(1) { grid-row: 1 / span 3; color: var(--muted); font-variant-numeric: tabular-nums; }
+  table.toc-table td:nth-child(2) { grid-column: 2 / span 2; font-weight: 700; font-size: 1.02rem; }
+  table.toc-table td:nth-child(3) { grid-column: 2 / span 2; color: var(--muted); font-size: .92rem; line-height: 1.4; }
+  table.toc-table td:nth-child(4) { grid-column: 2; font-size: .8rem; color: var(--muted); }
+  table.toc-table td:nth-child(5) { grid-column: 3; font-size: .8rem; color: var(--muted); }
+  table.toc-table td:nth-child(5)::after { content: " ▦"; }
+  .pager { flex-direction: column; gap: .6rem; }
+  .pager a { max-width: none; }
+  .pager .next { margin-left: 0; }
+}
+@media (min-width: 400px) and (max-width: 920px) {
+  .brand { display: inline; font-size: .98rem; }
+}
+@media (min-width: 641px) and (max-width: 920px) {
+  table.toc-table { display: table; width: 100%; }
 }
