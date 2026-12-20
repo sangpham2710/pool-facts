@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>04. Games · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
+<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<body data-lang="vi">
+<header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
+<a class="brand" href="index.html">Pool Facts</a>
+<div class="search"><input id="q" type="search" placeholder="Tìm trong sách…" autocomplete="off"><div id="results" class="results" hidden></div></div>
+<button class="toggle theme" id="theme" title="Giao diện" aria-label="Giao diện" data-auto="Tự động" data-light="Sáng" data-dark="Tối"><span class="ic">◐</span><span class="tl">Tự động</span></button>
+<button class="toggle" id="figs" data-on="Xem cả chữ" data-off="Chỉ xem hình">Chỉ xem hình</button>
+<a class="lang" id="lang" href="../en/04-game.html" data-lang="en">English</a></header>
+<div class="layout"><nav class="side" id="side"><a class="home" href="index.html">Mục lục</a><div class="grp"><div class="grp-name">01–05. Trò chơi và cách tiến bộ</div><a href="01-terminology.html" class=""><span class="n">01</span> Pool terminology<span class="ab">các từ cần biết</span></a><a href="02-fundamental.html" class=""><span class="n">02</span> Fundamentals<span class="ab">kỹ thuật nền tảng</span></a><a href="03-rules.html" class=""><span class="n">03</span> Pool rules<span class="ab">luật chơi</span></a><a href="04-game.html" class="cur"><span class="n">04</span> Games<span class="ab">các game trên bàn pool</span></a><a href="05-advice.html" class=""><span class="n">05</span> Advice<span class="ab">lời khuyên để tiến bộ</span></a></div><div class="grp"><div class="grp-name">06–11. Tư thế và cú ra cơ</div><a href="06-stance.html" class=""><span class="n">06</span> Stance<span class="ab">thế đứng</span></a><a href="07-grip.html" class=""><span class="n">07</span> Grip<span class="ab">tay cầm cơ</span></a><a href="08-bridge.html" class=""><span class="n">08</span> Bridge<span class="ab">tay đỡ cơ phía trước</span></a><a href="09-pre-shot-routine.html" class=""><span class="n">09</span> Pre-shot routine<span class="ab">chuỗi việc làm trước mỗi cú đánh</span></a><a href="10-stroke.html" class=""><span class="n">10</span> Stroke<span class="ab">cú ra cơ</span></a><a href="11-eyes.html" class=""><span class="n">11</span> Eyes and vision<span class="ab">mắt và cách nhìn</span></a></div><div class="grp"><div class="grp-name">12–14. Ngắm và đưa bi vào lỗ</div><a href="12-aiming.html" class=""><span class="n">12</span> Aiming<span class="ab">ngắm: tìm đường đưa cơ</span></a><a href="13-cut.html" class=""><span class="n">13</span> Cut shot<span class="ab">cú cắt: object ball đi lệch một góc</span></a><a href="14-pocket.html" class=""><span class="n">14</span> Pocket<span class="ab">lỗ: lỗ rộng thật bao nhiêu và nhắm vào đâu</span></a></div><div class="grp"><div class="grp-name">15–20. Điều khiển cue ball</div><a href="15-stun.html" class=""><span class="n">15</span> Stun<span class="ab">cue ball trượt, không xoáy tới, không xoáy lùi</span></a><a href="16-follow.html" class=""><span class="n">16</span> Follow shot<span class="ab">cue ball đi tiếp về phía trước</span></a><a href="17-draw.html" class=""><span class="n">17</span> Draw shot<span class="ab">kéo cue ball lùi lại</span></a><a href="18-speed.html" class=""><span class="n">18</span> Speed control<span class="ab">kiểm soát lực đánh: bi đi bao xa</span></a><a href="19-30-90-rules.html" class=""><span class="n">19</span> 30° and 90° rules<span class="ab">đoán hướng đi của cue ball sau khi chạm</span></a><a href="20-cue-ball-control.html" class=""><span class="n">20</span> Cue ball control và position play<span class="ab">điều khiển bi cái, chơi thế bi</span></a></div><div class="grp"><div class="grp-name">21–24. Sidespin và các hiệu ứng phụ</div><a href="21-sidespin.html" class=""><span class="n">21</span> Sidespin<span class="ab">xoáy ngang</span></a><a href="22-squirt.html" class=""><span class="n">22</span> Squirt and cue ball deflection<span class="ab">cue ball bị lệch hướng</span></a><a href="23-swerve.html" class=""><span class="n">23</span> Swerve<span class="ab">cue ball đi cong</span></a><a href="24-throw.html" class=""><span class="n">24</span> Throw<span class="ab">object ball bị đẩy lệch hướng do ma sát</span></a></div><div class="grp"><div class="grp-name">25–27. Các cú đặc biệt</div><a href="25-rail-cut.html" class=""><span class="n">25</span> Rail cut shots<span class="ab">cú cắt bi nằm sát băng</span></a><a href="26-combination.html" class=""><span class="n">26</span> Combination shots<span class="ab">cú đưa bi qua bi</span></a><a href="27-frozen.html" class=""><span class="n">27</span> Frozen balls<span class="ab">bi nằm sát nhau</span></a></div><div class="grp"><div class="grp-name">28–33. Chơi một ván</div><a href="28-strategy.html" class=""><span class="n">28</span> Strategy<span class="ab">chiến thuật: chọn đánh bi nào, theo thứ tự nào</span></a><a href="29-safety.html" class=""><span class="n">29</span> Safety play<span class="ab">đánh phòng thủ</span></a><a href="30-break.html" class=""><span class="n">30</span> Break shot<span class="ab">cú phá bi</span></a><a href="31-foul.html" class=""><span class="n">31</span> Fouls<span class="ab">lỗi</span></a><a href="33-lag.html" class=""><span class="n">33</span> Lag shot<span class="ab">cú đánh chọn người phá bi trước</span></a></div><div class="grp"><div class="grp-name">34–37. Bank, kick và cú nâng cao</div><a href="34-bank-kick.html" class=""><span class="n">34</span> Bank and kick shots<span class="ab">đánh bi dội băng</span></a><a href="sliding-bank-4-10.html" class=""><span class="n">34+</span> Ví dụ chi tiết: bảng 4-10 cho sliding bank<span class="ab">sheet mẫu đầu tiên</span></a><a href="35-jump.html" class=""><span class="n">35</span> Jump shot<span class="ab">cú nhảy bi</span></a><a href="36-masse.html" class=""><span class="n">36</span> Massé shot<span class="ab">cú cong mạnh với cơ dựng cao</span></a><a href="37-trick-shot.html" class=""><span class="n">37</span> Trick and proposition shots<span class="ab">cú biểu diễn và cú cá cược</span></a></div><div class="grp"><div class="grp-name">38–41. Tập luyện</div><a href="38-drill.html" class=""><span class="n">38</span> Drills<span class="ab">bài tập</span></a><a href="39-practice.html" class=""><span class="n">39</span> Practice<span class="ab">cách tập luyện</span></a><a href="40-rating.html" class=""><span class="n">40</span> Player Ratings<span class="ab">xếp hạng trình độ người chơi</span></a><a href="41-training.html" class=""><span class="n">41</span> Training aids<span class="ab">dụng cụ hỗ trợ luyện tập</span></a></div><div class="grp"><div class="grp-name">42–48. Dụng cụ và vật lý</div><a href="42-cue.html" class=""><span class="n">42</span> Cue<span class="ab">cây cơ: chọn và giữ gìn</span></a><a href="43-cue-tip.html" class=""><span class="n">43</span> Cue tip<span class="ab">đầu cơ: chọn, tạo dáng, thay</span></a><a href="44-chalk.html" class=""><span class="n">44</span> Chalk<span class="ab">lơ</span></a><a href="45-ball.html" class=""><span class="n">45</span> Balls<span class="ab">bi</span></a><a href="46-table.html" class=""><span class="n">46</span> Pool table<span class="ab">bàn bida</span></a><a href="47-physics.html" class=""><span class="n">47</span> Pool and billiards physics<span class="ab">vật lý của bi-a</span></a></div><a class="home" href="glossary.html">Thuật ngữ</a><a class="home" href="../pool-facts-vi.pdf">Tải PDF</a></nav><main class="sheet"><h1 id="04-games-cac-game-tren-ban-pool">04. Games (các game trên bàn pool)</h1>
+<ul>
+<li>Mức: <strong>học tiếp</strong></li>
+<li>Cần biết trước: <a href="01-terminology.html">01. Pool terminology</a> · <a href="03-rules.html">03. Pool rules</a></li>
+</ul>
+<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<ul>
+<li>Mọi game pool dùng cùng một cái bàn, cùng các cú đánh và cùng một danh sách foul (lỗi).</li>
+<li>Các game khác nhau ở ba điều: phải chạm bi nào trước, bi nào vào lỗ thì được tính, và thắng bằng cách nào.</li>
+<li>Một thứ tự hợp lý để làm quen: 8-ball → 9-ball → 10-ball → straight pool → one-pocket.</li>
+</ul>
+<h2 id="phan-1-hai-game-de-bat-dau">Phần 1. Hai game để bắt đầu <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="buoc-1-ba-cau-hoi-dinh-nghia-mot-game">Bước 1. Ba câu hỏi định nghĩa một game</h3>
+<ul>
+<li>Câu 1: <strong>cue ball</strong> (bi cái) phải chạm bi nào trước?</li>
+<li>Câu 2: bi nào vào lỗ thì được tính cho bạn?</li>
+<li>Câu 3: bạn thắng bằng cách nào?</li>
+<li>Cú đánh hợp lệ và các foul thì game nào cũng giống nhau. → <a href="03-rules.html">03. Pool rules</a></li>
+</ul>
+<h3 id="buoc-2-8-ball-hai-nhom-bi-roi-toi-bi-8">Bước 2. 8-ball: hai nhóm bi, rồi tới bi 8</h3>
+<ul>
+<li>Game phổ biến nhất. Dùng cả 15 <strong>object ball</strong> (bi mục tiêu), xếp hình tam giác.</li>
+<li>Hai nhóm, mỗi nhóm bảy bi: <strong>solids</strong> (bi 1–7) và <strong>stripes</strong> (bi 9–15). Mỗi người giữ một nhóm.</li>
+<li>Chạm trước: một bi thuộc nhóm của bạn. Được tính: viên bạn đã call (nói trước), vào đúng lỗ đã call.</li>
+<li>Trong nhóm của mình, bạn tự chọn thứ tự.</li>
+<li>Thắng: dọn hết nhóm của mình, rồi đưa bi 8 vào lỗ.</li>
+</ul>
+<figure><img src="../img/vi/04-racks.svg" alt="Ba cách xếp rack: 8-ball (solids, stripes, bi 8 ở giữa), 9-ball và 10-ball. Bi màu xám là bi nào cũng được." loading="lazy"><figcaption>Hình: Ba cách xếp rack: 8-ball (solids, stripes, bi 8 ở giữa), 9-ball và 10-ball. Bi màu xám là bi nào cũng được.</figcaption></figure>
+
+<h3 id="buoc-3-9-ball-bi-nho-nhat-truoc-bi-9-la-thang">Bước 3. 9-ball: bi nhỏ nhất trước, bi 9 là thắng</h3>
+<ul>
+<li>Chỉ dùng bi 1–9, xếp hình thoi.</li>
+<li>Game <strong>rotation</strong> = ở mọi cú, cue ball phải chạm trước tiên vào bi có số nhỏ nhất còn trên bàn.</li>
+<li>Được tính: bất kỳ bi nào vào lỗ trong một cú hợp lệ. Không cần call, nên <strong>slop</strong> (bi vào lỗ do tình cờ) cũng tính.</li>
+<li>Thắng: đưa bi 9 vào lỗ trong một cú hợp lệ, ở bất kỳ lúc nào.</li>
+<li>→ Bi 9 có thể thắng sớm: nhờ một combination (bi nhỏ nhất đẩy bi 9 vào lỗ), hoặc ngay ở cú break.</li>
+</ul>
+<figure><img src="../img/vi/04-nine-combo.svg" alt="9-ball: chạm bi số nhỏ nhất trước; bi 9 có thể vào nhờ nó, và thế là thắng." loading="lazy"><figcaption>Hình: 9-ball: chạm bi số nhỏ nhất trước; bi 9 có thể vào nhờ nó, và thế là thắng.</figcaption></figure>
+
+<h3 id="buoc-4-khac-biet-do-doi-cach-choi-the-nao">Bước 4. Khác biệt đó đổi cách chơi thế nào</h3>
+<ul>
+<li>8-ball: thứ tự tự do → bạn chọn pattern (thứ tự dọn bi). Ông nêu kỹ năng của nó là &quot;pattern play and safeties&quot;.</li>
+<li>9-ball: thứ tự cố định → sau mỗi bi, bạn cần position (thế bi) cho đúng một bi kế tiếp.</li>
+<li>Với 9-ball, ông nêu &quot;shot making, safeties and kicking&quot;, và gọi nó là một game tấn công.</li>
+<li>→ Cùng bàn, cùng foul, nhưng bài toán phải giải thì khác. → <a href="28-strategy.html">28. Strategy</a></li>
+</ul>
+<h2 id="phan-2-them-cac-game-khac">Phần 2. Thêm các game khác <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="buoc-5-10-ball-9-ball-voi-ba-luat-chat-hon">Bước 5. 10-ball: 9-ball với ba luật chặt hơn</h3>
+<ul>
+<li>Bi 1–10 xếp tam giác, bi 1 ở đầu, bi 10 ở giữa. Rotation, như 9-ball.</li>
+<li>Chặt hơn 1: phải call cú đánh. Slop không tính.</li>
+<li>Chặt hơn 2: bạn đưa vào lỗ một bi không call → đối thủ chọn: tự đánh, hoặc bắt bạn đánh tiếp.</li>
+<li>Chặt hơn 3: bi 10 chỉ thắng khi nó là bi cuối cùng. Vào lỗ sớm thì nó được spot (đặt lại lên foot spot).</li>
+<li>Một cú đã call mà làm bi 10 vào lỗ sớm theo: bi 10 được spot và bạn đánh tiếp.</li>
+</ul>
+<h3 id="buoc-6-straight-pool-14-1-moi-bi-la-mot-diem">Bước 6. Straight pool (14.1): mỗi bi là một điểm</h3>
+<ul>
+<li>Dùng cả 15 bi. Bi nào cũng được đưa vào lỗ, lúc nào cũng được, nhưng cú nào cũng phải call. Mỗi bi = 1 điểm.</li>
+<li>Khi 14 bi đã vào lỗ, cue ball và object ball cuối cùng nằm yên tại chỗ.</li>
+<li>14 bi kia được xếp lại thành tam giác, để trống vị trí đầu, và chính người đó đánh tiếp.</li>
+<li>→ Một <strong>inning</strong> (lượt đánh) có thể kéo qua nhiều rack.</li>
+<li>→ Chỗ bạn để lại bi cuối và cue ball quyết định chuỗi có đi tiếp được không. Luật đầy đủ: Phần 4.</li>
+</ul>
+<figure><img src="../img/vi/04-straight-rerack.svg" alt="Straight pool: còn một bi thì 14 bi kia được rack lại, chừa trống chỗ đầu." loading="lazy"><figcaption>Hình: Straight pool: còn một bi thì 14 bi kia được rack lại, chừa trống chỗ đầu.</figcaption></figure>
+
+<h3 id="buoc-7-one-pocket-moi-nguoi-mot-lo">Bước 7. One-pocket: mỗi người một lỗ</h3>
+<ul>
+<li>Dùng cả 15 bi. Người break chọn một trong hai corner pocket (lỗ góc) ở đầu foot; lỗ kia là của đối thủ.</li>
+<li>Bi nào rơi vào lỗ của bạn là điểm của bạn, bất kể ai đánh.</li>
+<li>Ai có 8 bi trước thì thắng: hơn một nửa của 15.</li>
+<li>Bi vào bất kỳ lỗ nào trong bốn lỗ còn lại thì được spot vào cuối inning.</li>
+<li>→ Không cần cú nào cũng đưa bi vào lỗ: hãy đưa bi về phía lỗ của mình và không để lại cú nào tốt cho đối thủ.</li>
+</ul>
+<figure><img src="../img/vi/04-one-pocket.svg" alt="One-pocket: mỗi người một corner pocket ở đầu foot; bi vào pocket khác thì được spot lại." loading="lazy"><figcaption>Hình: One-pocket: mỗi người một corner pocket ở đầu foot; bi vào pocket khác thì được spot lại.</figcaption></figure>
+
+<h3 id="buoc-8-one-pocket-foul-ton-mot-bi">Bước 8. One-pocket: foul tốn một bi</h3>
+<ul>
+<li>Foul nào cũng tốn của bạn một bi (một điểm). Chưa có bi để trả thì bạn nợ một bi: điểm thành −1.</li>
+<li>Bi vào lỗ trong cú bạn foul: vào lỗ của chính bạn thì không tính và được spot; vào lỗ của đối thủ thì thường vẫn tính cho đối thủ (WPA 12.5).</li>
+<li><strong>Scratch</strong> (cue ball rơi lỗ) → đối thủ có <strong>ball in hand</strong> trong <strong>kitchen</strong> (sau head string). Foul khác → cue ball nằm đâu đánh đó.</li>
+<li>Ba foul liên tiếp → bạn thua ván, như ở 9-ball.</li>
+<li>→ Ông ví nó như cờ: nhiều chiến thuật và sáng tạo hơn các game khác; người khôn và nhiều kinh nghiệm có lợi.</li>
+</ul>
+<h3 id="buoc-9-cutthroat-game-cho-ba-nguoi">Bước 9. Cutthroat: game cho ba người</h3>
+<ul>
+<li>Cho ba người chơi. Mỗi người giữ năm bi: 1–5, 6–10 hoặc 11–15.</li>
+<li>Bạn đưa bi của người khác vào lỗ. Người cuối cùng còn bi trên bàn là người thắng.</li>
+<li>Không cần call. Chạm bi nào trước cũng được. Bi nào vào lỗ, kể cả bi của bạn, cũng cho bạn đánh tiếp.</li>
+<li>Scratch → mỗi nhóm của đối thủ được trả một bi lên bàn, nếu nhóm đó đã có bi vào lỗ. Người kế tiếp: ball in hand trong kitchen.</li>
+<li>Quá dễ nếu có một người chơi giỏi → người đó chỉ được đánh &quot;fancy shot&quot;: kick, bank, combination, carom và tương tự.</li>
+</ul>
+<h2 id="phan-3-dat-cac-game-canh-nhau">Phần 3. Đặt các game cạnh nhau <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="buoc-10-tra-loi-ba-cau-hoi">Bước 10. Trả lời ba câu hỏi</h3>
+<ul>
+<li>8-ball: chạm nhóm của mình trước · bi đã call được tính · thắng ở bi 8, sau khi hết nhóm.</li>
+<li>9-ball: chạm bi nhỏ nhất trước · bi nào cũng tính · thắng ở bi 9, bất kỳ lúc nào.</li>
+<li>10-ball: chạm bi nhỏ nhất trước · bi đã call được tính · thắng ở bi 10, khi nó là bi cuối.</li>
+<li>Straight pool: chạm bi nào trước cũng được · bi đã call được tính · mỗi bi 1 điểm.</li>
+<li>One-pocket: chạm bi nào trước cũng được · bi vào lỗ của bạn được tính · thắng khi có 8 bi.</li>
+</ul>
+<h3 id="buoc-11-moi-game-luyen-gi-va-vi-sao-theo-thu-tu-nay">Bước 11. Mỗi game luyện gì, và vì sao theo thứ tự này</h3>
+<ul>
+<li>Straight pool: điều khiển cue ball và phá <strong>cluster</strong> (cụm bi nằm sát nhau). Ông gọi nó là bài luyện tập rất tốt.</li>
+<li>8-ball: pattern play và safety (cú phòng thủ).</li>
+<li>9-ball và 10-ball: shot making, safety và kick.</li>
+<li>10-ball &quot;gần như giống hệt 9-ball&quot; → học 9-ball trước.</li>
+<li>One-pocket dùng kỹ năng của mọi game khác → gặp nó sau cùng.</li>
+</ul>
+<h2 id="phan-4-luat-straight-pool-day-du-wpa">Phần 4. Luật straight pool đầy đủ (WPA) <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="buoc-12-diem-moi-bi-mot-diem-foul-bi-tru-diem">Bước 12. Điểm: mỗi bi một điểm, foul bị trừ điểm</h3>
+<ul>
+<li>Mỗi bi đã call vào lỗ hợp lệ = 1 điểm. Bi khác rơi thêm trong cùng cú hợp lệ cũng tính, mỗi bi 1 điểm.</li>
+<li>Ai chạm điểm đích trước thì thắng. Giải đấu đặt điểm đích.</li>
+<li>Foul bị trừ điểm. Điểm có thể xuống dưới 0.</li>
+<li>Còn đưa được bi đã call vào lỗ thì còn được đánh tiếp.</li>
+</ul>
+<h3 id="buoc-13-call-mot-cu">Bước 13. Call một cú</h3>
+<ul>
+<li>Call bi và lỗ, trừ khi cả hai đã quá rõ. Băng, kiss và các bi khác chạm vào thì không cần call.</li>
+<li>Mỗi lần call một bi. Bi đó phải vào đúng lỗ đã call thì cú mới tính.</li>
+<li>Bank, combination, kiss hay cú nào dễ gây nhầm → nói rõ bi và lỗ (WPA: người đánh &quot;should indicate&quot;), để không ai nghi ngờ được.</li>
+<li>Có thể call &quot;safety&quot; thay vào đó. Hết cú là hết lượt, bi nào rơi vào lỗ thì được spot lại.</li>
+</ul>
+<h3 id="buoc-14-cu-break-mo-dau">Bước 14. Cú break mở đầu</h3>
+<ul>
+<li>15 bi xếp tam giác, bi đầu ở foot spot. Cue ball được đặt tự do trong kitchen.</li>
+<li>Break hợp lệ: đưa một bi đã call vào lỗ, hoặc sau khi cue ball chạm rack, cue ball và 2 object ball đều phải chạm băng.</li>
+<li>Không được cả hai → <strong>breaking foul</strong>: −2 điểm.</li>
+<li>Đối thủ nhận bàn như đang có, hoặc bắt bạn break lại. Mỗi lần break hỏng lại −2 nữa.</li>
+<li>→ Vì vậy đa số người chơi break nhẹ: hai bi và cue ball chạm băng, rack gần như không mở.</li>
+</ul>
+<figure><img src="../img/vi/04-straight-break.svg" alt="Cú break mở đầu hợp lệ: cue ball (bi cái) chạm mỏng bi góc sau của rack; sau khi chạm rack, cue ball (1) và hai object ball (2, 3) đều chạm rail (băng)." loading="lazy"><figcaption>Hình: Cú break mở đầu hợp lệ: cue ball (bi cái) chạm mỏng bi góc sau của rack; sau khi chạm rack, cue ball (1) và hai object ball (2, 3) đều chạm rail (băng).</figcaption></figure>
+
+<h3 id="buoc-15-moi-cu-sau-cu-break">Bước 15. Mọi cú sau cú break</h3>
+<ul>
+<li>Cú hợp lệ: cue ball chạm một object ball. Sau đó có bi vào lỗ, hoặc có bi (cue ball hay object ball nào cũng được) chạm băng.</li>
+<li>Không được như vậy là foul: −1 điểm. Đối thủ đánh cue ball từ chỗ nó dừng.</li>
+<li>Trượt bi đã call nhưng bi khác rơi → không có điểm, bi đó được spot lại, hết lượt.</li>
+<li>Bi rơi trong cú foul hay cú safety, và bi văng khỏi bàn, cũng được spot lại. → <a href="03-rules.html">03. Luật</a>, Bước 8</li>
+</ul>
+<h3 id="buoc-16-scratch-ball-in-hand-trong-kitchen">Bước 16. Scratch: ball in hand trong kitchen</h3>
+<ul>
+<li>Scratch, hoặc cue ball văng khỏi bàn → −1 điểm. Đối thủ được ball in hand trong kitchen.</li>
+<li>Từ kitchen, cue ball phải vượt qua head string, hoặc chạm trước một bi nằm trên head string hay phía bên kia. Không thì là foul.</li>
+<li>Mọi object ball đều nằm trong kitchen → được xin spot bi gần head string nhất.</li>
+</ul>
+<h3 id="buoc-17-ba-foul-lien-tiep-mat-16-diem">Bước 17. Ba foul liên tiếp mất 16 điểm</h3>
+<ul>
+<li>Ba foul liên tiếp, không có cú hợp lệ nào xen giữa → foul thứ ba bị −1, cộng thêm −15.</li>
+<li>Trọng tài phải nhắc khi bạn vào bàn mà đang có hai foul. Không nhắc → foul thứ ba chỉ tính là foul thứ hai.</li>
+<li>Chỉ tính foul thường. Breaking foul không nằm trong ba foul đó.</li>
+<li>Sau khi phạt, số foul về 0. Cả 15 bi được rack lại, và bạn phải break theo luật break mở đầu (Bước 14).</li>
+<li>→ Đang có hai foul thì đánh cú chắc chắn hợp lệ, dù chỉ là một cú safety yếu.</li>
+</ul>
+<h3 id="buoc-18-sau-14-bi-rack-lai-va-danh-tiep">Bước 18. Sau 14 bi: rack lại và đánh tiếp</h3>
+<ul>
+<li>14 bi đã vào lỗ → dừng lại. 14 bi được xếp lại vào tam giác, để trống chỗ đầu.</li>
+<li>Cue ball và bi thứ 15 nằm yên. Chính người đó đánh tiếp, vào bi nào cũng được.</li>
+<li>Cách thường dùng: đưa bi thứ 15 (<strong>break ball</strong>) vào lỗ và cho cue ball lao vào cạnh rack để mở nó.</li>
+<li>Break ball tốt nhất: nằm sát rack, cut angle lớn nhất mà bạn vẫn đánh vào chắc. (<a href="https://youtu.be/BgBiT4yVeJw" target="_blank" rel="noopener">video</a>)</li>
+<li>Bi thứ 15 vào lỗ cùng bi thứ 14 → rack lại cả 15 bi. Cue ball nằm yên, hoặc được ball in hand trong kitchen nếu nó nằm trong rack.</li>
+</ul>
+<figure><img src="../img/vi/04-straight-map.svg" alt="Rack lại: 14 bi trong triangle (khung), chỗ bi đầu (apex) để trống; break ball (bi thứ 15) cạnh rack vào corner pocket, cue ball chạy vào cạnh rack." loading="lazy"><figcaption>Hình: Rack lại: 14 bi trong triangle (khung), chỗ bi đầu (apex) để trống; break ball (bi thứ 15) cạnh rack vào corner pocket, cue ball chạy vào cạnh rack.</figcaption></figure>
+
+<h3 id="buoc-19-co-bi-can-cho-rack-moi">Bước 19. Có bi cản chỗ rack mới</h3>
+<ul>
+<li><strong>Trong rack</strong> = nằm trong hoặc đè lên đường viền của rack. <strong>Head spot</strong> = điểm giữa head string. <strong>Center spot</strong> = điểm giữa bàn.</li>
+<li>Bi thứ 15 trong rack → đặt nó lên head spot (lên center spot nếu cue ball đang ở head spot).</li>
+<li>Cue ball trong rack, bi thứ 15 ngoài kitchen → ball in hand trong kitchen.</li>
+<li>Cue ball trong rack, bi thứ 15 trong kitchen → đặt cue ball lên head spot (center spot nếu bị chắn).</li>
+<li>Cả hai trong rack → rack lại cả 15 bi, ball in hand trong kitchen.</li>
+</ul>
+<figure><img src="../img/vi/04-straight-inway.svg" alt="Bi cản chỗ rack mới: vòng đỏ = chỗ bi đang nằm, vòng xanh = chỗ bi được đặt lại." loading="lazy"><figcaption>Hình: Bi cản chỗ rack mới: vòng đỏ = chỗ bi đang nằm, vòng xanh = chỗ bi được đặt lại.</figcaption></figure>
+
+<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<ul>
+<li><strong>15-ball rotation.</strong> Cả 15 bi, luật 9-ball. → <a href="https://drdavepoolinfo.com/faq/game/15-ball/" target="_blank" rel="noopener">15-ball</a></li>
+<li><strong>American Rotation.</strong> 15-ball rotation tính điểm: bi 1–10 mỗi bi 1 điểm, bi 11–15 mỗi bi 2 điểm; phải call; chơi tới một tổng điểm định trước, ví dụ 150. → <a href="https://drdavepoolinfo.com/faq/game/american-rotation/" target="_blank" rel="noopener">American Rotation</a></li>
+<li><strong>Bank pool.</strong> Chỉ bank shot mới có điểm. Có luật chính thức từ 2025. → <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a>, <a href="https://drdavepoolinfo.com/resource_files/2025_WPA_Rule_Change_Summary.pdf" target="_blank" rel="noopener">tóm tắt thay đổi 2025</a></li>
+<li><strong>Snooker.</strong> Một môn cơ khác: bàn 12 foot, miệng lỗ bo tròn, 15 bi đỏ và 6 bi màu. → <a href="https://drdavepoolinfo.com/faq/game/snooker/" target="_blank" rel="noopener">snooker</a>, <a href="https://youtu.be/66-Zao1OUWo" target="_blank" rel="noopener">pool vs. snooker</a></li>
+<li><strong>Kick Safe.</strong> Một game phòng thủ: cú nào cũng phải chạm bi 1 trước, và mỗi foul của đối thủ là một điểm cho bạn. → <a href="https://drdavepoolinfo.com/faq/game/kick-safe/" target="_blank" rel="noopener">Kick Safe</a></li>
+<li><strong>Các game nhỏ, chơi vui.</strong> 3-ball, golf, Saratoga, Bonus Ball, các game tính điểm kiểu bowling. → <a href="https://drdavepoolinfo.com/faq/game/" target="_blank" rel="noopener">games</a></li>
+<li><strong>Chấp và biến thể của 8-ball.</strong> Rotation 8-ball, &quot;last pocket&quot;, cấm side pocket, và nhiều kiểu khác. → <a href="https://drdavepoolinfo.com/faq/game/8-ball/" target="_blank" rel="noopener">8-ball</a></li>
+<li><strong>Biến thể của cutthroat.</strong> Cho 2 tới 15 người, trên bàn bỏ xu, theo kiểu rotation. → <a href="https://drdavepoolinfo.com/faq/game/cut-throat/" target="_blank" rel="noopener">cutthroat</a>, <a href="https://youtu.be/ZXTiZllEJlk" target="_blank" rel="noopener">video cutthroat</a></li>
+<li><strong>One-pocket kỹ hơn.</strong> Bi nợ và cách spot, các tình huống cuối ván, chiến thuật. → <a href="https://youtu.be/S99VkMOa4ow" target="_blank" rel="noopener">how to play one-pocket</a>, <a href="https://drdavepoolinfo.com/resource_files/VEOP_strategy_summary.pdf" target="_blank" rel="noopener">strategy summary</a></li>
+<li><strong>Kỷ lục straight pool.</strong> Chuỗi biểu diễn kỷ lục là 832 bi (Jayson Shaw, tháng 1 năm 2025). → <a href="https://drdavepoolinfo.com/faq/game/straight-pool/" target="_blank" rel="noopener">straight pool</a></li>
+<li><strong>Straight pool bế tắc (stalemate).</strong> Không ai tiến được → hai người lag lại để chọn người break mở đầu, điểm giữ nguyên (WPA 7.12).</li>
+<li><strong>Break và chiến thuật của từng game.</strong> → <a href="30-break.html">30. Break</a>, <a href="28-strategy.html">28. Strategy</a></li>
+</ul>
+<h2 id="thu-o-ban">Thử ở bàn</h2>
+<ul>
+<li><strong>Run your age.</strong> Straight pool một mình: rack 14 bi, đặt cue ball và một object ball ở chỗ bạn muốn. Đưa nó vào lỗ, phá rack, dọn tiếp và rack lại. Đếm số bi liên tiếp. Đích: bằng số tuổi của bạn. (<a href="https://youtu.be/BgBiT4yVeJw" target="_blank" rel="noopener">video</a>)</li>
+<li><strong>Playing the ghost.</strong> 9-ball với một đối thủ không bao giờ đánh hụt: dọn hết rack thì bạn thắng rack đó; hụt một cú thì bạn thua. (<a href="https://drdavepoolinfo.com/faq/rating/playing-the-ghost/" target="_blank" rel="noopener">rating drill</a>)</li>
+<li><strong>15-ball rotation.</strong> Rack cả 15 bi và đánh theo rotation với luật 9-ball. (<a href="https://drdavepoolinfo.com/faq/game/15-ball/" target="_blank" rel="noopener">15-ball</a>)</li>
+</ul>
+<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<ol>
+<li>Bạn chạm bi nhỏ nhất trước. Nó không vào lỗ, và một bi khác tình cờ rơi vào lỗ. Chuyện gì xảy ra tiếp theo ở 9-ball? Ở 10-ball?</li>
+<li>One-pocket, tỉ số 0–0. Bạn đưa một bi vào lỗ của chính mình và scratch trong cùng cú đó. Điểm của bạn là bao nhiêu, viên bi đi đâu, và đối thủ được gì?</li>
+<li>Một combination đưa bi 9 vào lỗ sớm ở 9-ball, và cùng cú đó đưa bi 10 vào lỗ sớm ở 10-ball. Vì sao chỉ một trong hai kết thúc ván?</li>
+<li>Straight pool. Bạn đã được nhắc là đang có hai foul, rồi bạn scratch. Mất bao nhiêu điểm, và chuyện gì xảy ra tiếp?</li>
+<li>Straight pool. Bi thứ 14 vào lỗ. Cue ball dừng trong đường viền rack; bi thứ 15 nằm gần lỗ giữa. Cue ball đặt ở đâu?</li>
+</ol>
+<details class="answers"><summary>Đáp án</summary>
+<ol>
+<li>9-ball: slop được tính, nên bạn đánh tiếp (Bước 3). 10-ball: bạn đưa vào lỗ một bi không call, nên đối thủ chọn tự đánh hoặc bắt bạn đánh tiếp (Bước 5).</li>
+<li>−1. Viên bi không tính và được spot; foul tốn một bi mà bạn chưa có bi nào, nên bạn nợ một bi. Đối thủ được ball in hand trong kitchen (Bước 8).</li>
+<li>Hai môn kết thúc theo cách khác nhau. 9-ball thắng ở bi 9 vào bất kỳ lúc nào (Bước 3). 10-ball chỉ thắng khi bi 10 là bi cuối cùng; bi 10 vào sớm thì được spot (Bước 5).</li>
+<li>−16: −1 cho foul cộng thêm −15. Số foul về 0, cả 15 bi được rack lại, và bạn phải break theo luật break mở đầu (Bước 17).</li>
+<li>Bi thứ 15 nằm ngoài kitchen, nên cú tiếp theo là ball in hand trong kitchen. 14 bi rack lại như thường (Bước 19).</li>
+</ol>
+</details>
+<section class="sources"><h2 id="nguon">Nguồn</h2>
+<ul>
+<li>Phần 1: <a href="https://youtu.be/5pAlv7RAaoo" target="_blank" rel="noopener">How to play pool and pool terminology</a> (mục 1), <a href="https://drdavepoolinfo.com/faq/game/8-ball/" target="_blank" rel="noopener">8-ball</a>, <a href="https://youtu.be/c-4URzvawhs" target="_blank" rel="noopener">How to play 8-ball</a> (call cú), <a href="https://drdavepoolinfo.com/faq/game/9-ball/" target="_blank" rel="noopener">9-ball</a>, <a href="https://youtu.be/WAr0maE00qA" target="_blank" rel="noopener">How to play 9-ball</a>, <a href="https://youtu.be/S99VkMOa4ow" target="_blank" rel="noopener">How to play one-pocket</a> (kỹ năng của từng game)</li>
+<li>Phần 2: <a href="https://drdavepoolinfo.com/faq/game/10-ball/" target="_blank" rel="noopener">10-ball</a>, <a href="https://youtu.be/TE3qExCjJG8" target="_blank" rel="noopener">How to play 10-ball</a>, <a href="https://drdavepoolinfo.com/faq/game/straight-pool/" target="_blank" rel="noopener">straight pool</a>, <a href="https://youtu.be/BgBiT4yVeJw" target="_blank" rel="noopener">Straight pool strategy</a>, <a href="https://drdavepoolinfo.com/faq/game/one-pocket/" target="_blank" rel="noopener">one-pocket</a>, <a href="https://youtu.be/S99VkMOa4ow" target="_blank" rel="noopener">How to play one-pocket</a>, <a href="https://drdavepoolinfo.com/faq/game/cut-throat/" target="_blank" rel="noopener">cutthroat</a>, <a href="https://youtu.be/ZXTiZllEJlk" target="_blank" rel="noopener">Cutthroat rules and variations</a>, và <a href="https://wpapool.com/rules-of-play/" target="_blank" rel="noopener">WPA Rules of Play</a> 12.5 (one-pocket: bi rơi vào lỗ đối thủ trong cú foul)</li>
+<li>Phần 3: <a href="https://youtu.be/S99VkMOa4ow" target="_blank" rel="noopener">How to play one-pocket</a> (0:25), <a href="https://youtu.be/TE3qExCjJG8" target="_blank" rel="noopener">How to play 10-ball</a></li>
+<li>Phần 4: <a href="https://wpapool.com/rules-of-play/" target="_blank" rel="noopener">WPA Rules of Play</a>, hiệu lực từ 2026-10-21 (không phải tài liệu của ông; trang straight pool của ông dẫn tới nó): 7.1–7.12 (14.1 Continuous), 1.5 (spot bi), 1.6 (ball in hand), 1.7 (call cú), 2.7 (chạm băng), 3.3 (không bi nào chạm băng), 3.11 (đánh từ kitchen), 3.13 (ba foul). Break ball: <a href="https://youtu.be/BgBiT4yVeJw" target="_blank" rel="noopener">Straight pool strategy</a> (2:40).</li>
+<li>Hai nguồn khác nhau ở một chữ: trang straight pool viết 14 bi được rack lại theo &quot;diamond pattern&quot;, video straight pool nói &quot;triangle shape&quot;. Tờ này theo video; luật WPA (7.2) cũng ghi tam giác.</li>
+<li>Mô hình đơn giản của người viết: &quot;đa số người chơi break nhẹ&quot; và &quot;đang có hai foul thì đánh cú chắc chắn hợp lệ&quot; (Bước 14 và 17) là lời khuyên của người viết, không phải của ông; &quot;ba câu hỏi&quot; và danh sách đặt cạnh nhau (Bước 1 và 10); 8-ball ở Bước 2 bỏ qua chuyện bàn &quot;open&quot; (chưa chia nhóm) sau cú break, và &quot;được tính&quot; ở đó nghĩa là &quot;được đánh tiếp&quot; (bi khác rơi vào lỗ thì vẫn nằm trong lỗ); &quot;thứ tự tự do&quot; so với &quot;thứ tự cố định&quot; (Bước 4); &quot;chạm bi nào trước cũng được&quot; cho straight pool và one-pocket (Bước 10); thứ tự học, dựng từ các nhận xét của ông: 8-ball là game phổ biến nhất, 10-ball gần như giống hệt 9-ball, và one-pocket dùng kỹ năng của mọi game khác.</li>
+</ul>
+</section>
+<nav class="pager"><a class="prev" href="03-rules.html"><span>← Trước</span>03. Pool rules</a><a class="next" href="05-advice.html"><span>Tiếp →</span>05. Advice</a></nav></main></div>
+<script>window.NO_RESULTS="Không tìm thấy.";</script><script src="../assets/site.js"></script></body></html>

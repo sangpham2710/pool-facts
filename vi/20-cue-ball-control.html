@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>20. Cue ball control và position play · Pool Facts</title><link rel="stylesheet" href="../assets/site.css">
+<script>try{var d=document.documentElement,th=localStorage.getItem("theme");if(th==="light"||th==="dark")d.dataset.theme=th;if(localStorage.getItem("figsOnly")==="1")d.classList.add("figs-only")}catch(e){}</script></head>
+<body data-lang="vi">
+<header class="top"><button class="menu" id="menu" aria-label="Mục lục">☰</button>
+<a class="brand" href="index.html">Pool Facts</a>
+<div class="search"><input id="q" type="search" placeholder="Tìm trong sách…" autocomplete="off"><div id="results" class="results" hidden></div></div>
+<button class="toggle theme" id="theme" title="Giao diện" aria-label="Giao diện" data-auto="Tự động" data-light="Sáng" data-dark="Tối"><span class="ic">◐</span><span class="tl">Tự động</span></button>
+<button class="toggle" id="figs" data-on="Xem cả chữ" data-off="Chỉ xem hình">Chỉ xem hình</button>
+<a class="lang" id="lang" href="../en/20-cue-ball-control.html" data-lang="en">English</a></header>
+<div class="layout"><nav class="side" id="side"><a class="home" href="index.html">Mục lục</a><div class="grp"><div class="grp-name">01–05. Trò chơi và cách tiến bộ</div><a href="01-terminology.html" class=""><span class="n">01</span> Pool terminology<span class="ab">các từ cần biết</span></a><a href="02-fundamental.html" class=""><span class="n">02</span> Fundamentals<span class="ab">kỹ thuật nền tảng</span></a><a href="03-rules.html" class=""><span class="n">03</span> Pool rules<span class="ab">luật chơi</span></a><a href="04-game.html" class=""><span class="n">04</span> Games<span class="ab">các game trên bàn pool</span></a><a href="05-advice.html" class=""><span class="n">05</span> Advice<span class="ab">lời khuyên để tiến bộ</span></a></div><div class="grp"><div class="grp-name">06–11. Tư thế và cú ra cơ</div><a href="06-stance.html" class=""><span class="n">06</span> Stance<span class="ab">thế đứng</span></a><a href="07-grip.html" class=""><span class="n">07</span> Grip<span class="ab">tay cầm cơ</span></a><a href="08-bridge.html" class=""><span class="n">08</span> Bridge<span class="ab">tay đỡ cơ phía trước</span></a><a href="09-pre-shot-routine.html" class=""><span class="n">09</span> Pre-shot routine<span class="ab">chuỗi việc làm trước mỗi cú đánh</span></a><a href="10-stroke.html" class=""><span class="n">10</span> Stroke<span class="ab">cú ra cơ</span></a><a href="11-eyes.html" class=""><span class="n">11</span> Eyes and vision<span class="ab">mắt và cách nhìn</span></a></div><div class="grp"><div class="grp-name">12–14. Ngắm và đưa bi vào lỗ</div><a href="12-aiming.html" class=""><span class="n">12</span> Aiming<span class="ab">ngắm: tìm đường đưa cơ</span></a><a href="13-cut.html" class=""><span class="n">13</span> Cut shot<span class="ab">cú cắt: object ball đi lệch một góc</span></a><a href="14-pocket.html" class=""><span class="n">14</span> Pocket<span class="ab">lỗ: lỗ rộng thật bao nhiêu và nhắm vào đâu</span></a></div><div class="grp"><div class="grp-name">15–20. Điều khiển cue ball</div><a href="15-stun.html" class=""><span class="n">15</span> Stun<span class="ab">cue ball trượt, không xoáy tới, không xoáy lùi</span></a><a href="16-follow.html" class=""><span class="n">16</span> Follow shot<span class="ab">cue ball đi tiếp về phía trước</span></a><a href="17-draw.html" class=""><span class="n">17</span> Draw shot<span class="ab">kéo cue ball lùi lại</span></a><a href="18-speed.html" class=""><span class="n">18</span> Speed control<span class="ab">kiểm soát lực đánh: bi đi bao xa</span></a><a href="19-30-90-rules.html" class=""><span class="n">19</span> 30° and 90° rules<span class="ab">đoán hướng đi của cue ball sau khi chạm</span></a><a href="20-cue-ball-control.html" class="cur"><span class="n">20</span> Cue ball control và position play<span class="ab">điều khiển bi cái, chơi thế bi</span></a></div><div class="grp"><div class="grp-name">21–24. Sidespin và các hiệu ứng phụ</div><a href="21-sidespin.html" class=""><span class="n">21</span> Sidespin<span class="ab">xoáy ngang</span></a><a href="22-squirt.html" class=""><span class="n">22</span> Squirt and cue ball deflection<span class="ab">cue ball bị lệch hướng</span></a><a href="23-swerve.html" class=""><span class="n">23</span> Swerve<span class="ab">cue ball đi cong</span></a><a href="24-throw.html" class=""><span class="n">24</span> Throw<span class="ab">object ball bị đẩy lệch hướng do ma sát</span></a></div><div class="grp"><div class="grp-name">25–27. Các cú đặc biệt</div><a href="25-rail-cut.html" class=""><span class="n">25</span> Rail cut shots<span class="ab">cú cắt bi nằm sát băng</span></a><a href="26-combination.html" class=""><span class="n">26</span> Combination shots<span class="ab">cú đưa bi qua bi</span></a><a href="27-frozen.html" class=""><span class="n">27</span> Frozen balls<span class="ab">bi nằm sát nhau</span></a></div><div class="grp"><div class="grp-name">28–33. Chơi một ván</div><a href="28-strategy.html" class=""><span class="n">28</span> Strategy<span class="ab">chiến thuật: chọn đánh bi nào, theo thứ tự nào</span></a><a href="29-safety.html" class=""><span class="n">29</span> Safety play<span class="ab">đánh phòng thủ</span></a><a href="30-break.html" class=""><span class="n">30</span> Break shot<span class="ab">cú phá bi</span></a><a href="31-foul.html" class=""><span class="n">31</span> Fouls<span class="ab">lỗi</span></a><a href="33-lag.html" class=""><span class="n">33</span> Lag shot<span class="ab">cú đánh chọn người phá bi trước</span></a></div><div class="grp"><div class="grp-name">34–37. Bank, kick và cú nâng cao</div><a href="34-bank-kick.html" class=""><span class="n">34</span> Bank and kick shots<span class="ab">đánh bi dội băng</span></a><a href="sliding-bank-4-10.html" class=""><span class="n">34+</span> Ví dụ chi tiết: bảng 4-10 cho sliding bank<span class="ab">sheet mẫu đầu tiên</span></a><a href="35-jump.html" class=""><span class="n">35</span> Jump shot<span class="ab">cú nhảy bi</span></a><a href="36-masse.html" class=""><span class="n">36</span> Massé shot<span class="ab">cú cong mạnh với cơ dựng cao</span></a><a href="37-trick-shot.html" class=""><span class="n">37</span> Trick and proposition shots<span class="ab">cú biểu diễn và cú cá cược</span></a></div><div class="grp"><div class="grp-name">38–41. Tập luyện</div><a href="38-drill.html" class=""><span class="n">38</span> Drills<span class="ab">bài tập</span></a><a href="39-practice.html" class=""><span class="n">39</span> Practice<span class="ab">cách tập luyện</span></a><a href="40-rating.html" class=""><span class="n">40</span> Player Ratings<span class="ab">xếp hạng trình độ người chơi</span></a><a href="41-training.html" class=""><span class="n">41</span> Training aids<span class="ab">dụng cụ hỗ trợ luyện tập</span></a></div><div class="grp"><div class="grp-name">42–48. Dụng cụ và vật lý</div><a href="42-cue.html" class=""><span class="n">42</span> Cue<span class="ab">cây cơ: chọn và giữ gìn</span></a><a href="43-cue-tip.html" class=""><span class="n">43</span> Cue tip<span class="ab">đầu cơ: chọn, tạo dáng, thay</span></a><a href="44-chalk.html" class=""><span class="n">44</span> Chalk<span class="ab">lơ</span></a><a href="45-ball.html" class=""><span class="n">45</span> Balls<span class="ab">bi</span></a><a href="46-table.html" class=""><span class="n">46</span> Pool table<span class="ab">bàn bida</span></a><a href="47-physics.html" class=""><span class="n">47</span> Pool and billiards physics<span class="ab">vật lý của bi-a</span></a></div><a class="home" href="glossary.html">Thuật ngữ</a><a class="home" href="../pool-facts-vi.pdf">Tải PDF</a></nav><main class="sheet"><h1 id="20-cue-ball-control-va-position-play-dieu-khien-bi-cai-choi-the-bi">20. Cue ball control và position play (điều khiển bi cái, chơi thế bi)</h1>
+<ul>
+<li>Mức: <strong>học ngay</strong></li>
+<li>Cần biết trước: <a href="15-stun.html">15. Stun</a> · <a href="16-follow.html">16. Follow</a> · <a href="17-draw.html">17. Draw</a> · <a href="18-speed.html">18. Speed Control</a> · <a href="19-30-90-rules.html">19. 30° and 90° Rules</a></li>
+</ul>
+<h2 id="buc-tranh-lon">Bức tranh lớn</h2>
+<ul>
+<li>Mục tiêu thứ nhất của mọi cú đánh là đưa bi vào lỗ. Mục tiêu thứ hai là để <strong>cue ball</strong> (bi cái) nằm ở chỗ tốt cho cú sau.</li>
+<li>Bạn đã đoán được hướng đi của nó (sheet 19) và quãng đường của nó (sheet 18). Sheet này ghép hai thứ thành một kế hoạch.</li>
+<li>Sợi chỉ xuyên suốt: chọn đường đi vẫn dùng được khi lực đánh hơi sai.</li>
+</ul>
+<h2 id="phan-1-mot-position-play-la-gi">Phần 1. Một position play là gì <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="buoc-1-position-va-shape-zone">Bước 1. Position và shape zone</h3>
+<ul>
+<li><strong>Position</strong>, còn gọi là <strong>shape</strong> (thế bi cho cú sau) = chỗ cue ball dừng, xét theo cú đánh nó để lại cho bạn.</li>
+<li><strong>Shape zone</strong> = vùng mà cue ball dừng trong đó thì bạn vẫn đưa được bi kế tiếp vào lỗ.</li>
+<li>→ Một position play = đưa <strong>object ball</strong> (bi mục tiêu) này vào lỗ và đưa cue ball vào shape zone của bi kế tiếp.</li>
+<li>Có lúc một vùng là quá mơ hồ: đi quanh bàn và chọn hẳn một điểm để đánh tới.</li>
+</ul>
+<figure><img src="../img/vi/20-position-play.svg" alt="Pocket bi 1 và đưa cue ball vào shape zone của bi 2, hoặc tới một điểm chính xác trong đó." loading="lazy"><figcaption>Hình: Pocket bi 1 và đưa cue ball vào shape zone của bi 2, hoặc tới một điểm chính xác trong đó.</figcaption></figure>
+
+<h3 id="buoc-2-ke-hoach-duong-di-cong-luc-danh">Bước 2. Kế hoạch = đường đi cộng lực đánh</h3>
+<ul>
+<li>Stun → <strong>tangent line</strong> (đường vuông góc với hướng đi của object ball). Rolling → lệch khoảng 30° so với đường ngắm.</li>
+<li>Good-action draw → lùi về ở góc 3 × <strong>cut angle</strong> (góc cắt: cú đánh lệch khỏi đường thẳng bao nhiêu). Cả ba: <a href="19-30-90-rules.html">19. 30° and 90° Rules</a>, Bước 3 tới 6.</li>
+<li>Ở giữa: <strong>tweener</strong> (ít xoáy hơn một cú mốc). Đánh mạnh hơn thì đường đi dời dọc theo tangent line (sheet 19, Bước 11 và 13).</li>
+<li>Quãng đường: độ dài stroke (cú ra cơ), và phần tốc độ mà cú chạm để lại cho cue ball (<a href="18-speed.html">18. Speed Control</a>, Bước 5 và 7).</li>
+<li>→ Trước mỗi cú: tìm vùng, tìm hướng dẫn tới đó, rồi chọn lực đánh.</li>
+</ul>
+<figure><img src="../img/vi/19-three-paths.svg" alt="Ba hướng mốc: lăn (rolling) khoảng 30°, stun theo tangent line, draw tốt." loading="lazy"><figcaption>Hình: Ba hướng mốc: lăn (rolling) khoảng 30°, stun theo tangent line, draw tốt.</figcaption></figure>
+
+<h3 id="buoc-3-giu-cho-don-gian">Bước 3. Giữ cho đơn giản</h3>
+<ul>
+<li>Cho cue ball di chuyển ít nhất mà thế bi cho phép: đường ngắn thì dễ đoán.</li>
+<li>Đường dài, nhất là qua nhiều <strong>rail</strong> (băng), khó kiểm soát hơn cả về hướng lẫn quãng đường.</li>
+<li>Lăn tới được thì cứ lăn tới: cue ball rolling là dễ điều khiển nhất (<a href="16-follow.html">16. Follow</a>, Bước 8).</li>
+<li>Đừng đuổi theo shape hoàn hảo bằng một cú rủi ro. Có lúc nên nhận cái bàn cho: cú này dễ, cú sau khó hơn.</li>
+</ul>
+<h2 id="phan-2-hai-quy-tac-tao-san-khoang-sai-so">Phần 2. Hai quy tắc tạo sẵn khoảng sai số <span class="lvl lvl-hoc-ngay">học ngay</span></h2>
+<h3 id="buoc-4-de-lai-mot-goc">Bước 4. Để lại một góc</h3>
+<ul>
+<li><strong>Straight-in shot</strong> = cue ball, object ball và <strong>pocket</strong> (lỗ) nằm trên một đường thẳng: cut angle bằng 0.</li>
+<li>Straight-in → cue ball chỉ có thể dừng, lăn thẳng tới, hoặc lùi thẳng về: ba lựa chọn trên một đường.</li>
+<li>Có góc → cue ball rời đi sang ngang, tới được các rail, và đi được gần như mọi nơi.</li>
+<li>→ Đánh mỗi cú sao cho cú sau có góc, trừ khi cú sau chỉ cần stop, follow hoặc draw là đủ.</li>
+</ul>
+<figure><img src="../img/vi/20-leave-angle.svg" alt="Straight-in vào bi sau = một đường; có góc = cả mặt bàn." loading="lazy"><figcaption>Hình: Straight-in vào bi sau = một đường; có góc = cả mặt bàn.</figcaption></figure>
+
+<h3 id="buoc-5-dung-phia-dung-do-lon">Bước 5. Đúng phía, đúng độ lớn</h3>
+<ul>
+<li>Góc có hai phía: cue ball có thể nằm bên này hoặc bên kia đường thẳng qua bi kế tiếp và lỗ của nó.</li>
+<li>Đúng phía = phía mà từ đó một cú đơn giản, thường chỉ cần lăn, đi về hướng bi sau nữa.</li>
+<li>Sai phía → cue ball phải đi xa, qua nhiều rail, thường phải đánh mạnh: dễ hỏng hơn.</li>
+<li>Góc quá nhỏ → phải dùng lực ép cue ball đi. Góc quá lớn → khó giữ nó lại: chạm mỏng lấy đi rất ít tốc độ.</li>
+<li>Vậy góc trên bi kế tiếp được chọn vì bi sau nữa: ba bi trong một lần nghĩ → <a href="28-strategy.html">28. Strategy</a>.</li>
+</ul>
+<figure><img src="../img/vi/20-correct-side.svg" alt="Đúng phía: một cú lăn đơn giản đi về bi kế tiếp. Sai phía: cue ball quẹo đi hướng khác, ra rail." loading="lazy"><figcaption>Hình: Đúng phía: một cú lăn đơn giản đi về bi kế tiếp. Sai phía: cue ball quẹo đi hướng khác, ra rail.</figcaption></figure>
+
+<h3 id="buoc-6-duong-cua-cu-sau">Bước 6. Đường của cú sau</h3>
+<ul>
+<li><strong>Line of a shot</strong> (đường của cú đánh) = đường mà bạn sẽ đánh bi kế tiếp dọc theo đó, từ chỗ cue ball tới bi ấy.</li>
+<li>Shape zone nằm dọc theo đường này: gần hơn hay xa hơn một chút trên đường đó thì vẫn còn cú đánh.</li>
+<li>Vùng này có phần hẹp và phần rộng. Trong hình của ông, nó hẹp ở gần bi và rộng ở xa hơn.</li>
+<li>→ Cue ball có thể tới theo hai cách: cắt ngang đường đó, hoặc đi dọc theo nó.</li>
+</ul>
+<figure><img src="../img/vi/20-line-of-shot.svg" alt="Line của cú kế tiếp, shape zone nằm dọc theo nó: hẹp gần bi, rộng ở xa." loading="lazy"><figcaption>Hình: Line của cú kế tiếp, shape zone nằm dọc theo nó: hẹp gần bi, rộng ở xa.</figcaption></figure>
+
+<h3 id="buoc-7-di-vao-duong-dung-cat-ngang">Bước 7. Đi vào đường, đừng cắt ngang</h3>
+<ul>
+<li>Cắt ngang → chỉ một đoạn ngắn trên đường đi của cue ball nằm trong vùng.</li>
+<li>→ Nó phải dừng trong đoạn đó. Hơi nhẹ hoặc hơi mạnh là mất cú đánh.</li>
+<li>Đi dọc → đường đi nằm trong vùng suốt một quãng dài → lực mạnh nhẹ khác nhau nhiều vẫn được.</li>
+<li>Trên những đường như vậy, ông đã dừng hụt khá xa, hoặc lố khá xa, mà vẫn còn cú đánh.</li>
+<li>Buộc phải cắt ngang? Cắt qua phần rộng. Và đường gần đúng là đủ: gần đường lý tưởng vẫn cho nhiều chỗ hơn hẳn.</li>
+</ul>
+<figure><img src="../img/vi/20-come-into-line.svg" alt="Cắt ngang đường: chỉ một đoạn ngắn nằm trong shape zone; đi vào đường: một đoạn dài." loading="lazy"><figcaption>Hình: Cắt ngang đường: chỉ một đoạn ngắn nằm trong shape zone; đi vào đường: một đoạn dài.</figcaption></figure>
+
+<h3 id="buoc-8-cac-loi-di-vao-duong">Bước 8. Các lối đi vào đường</h3>
+<ul>
+<li>Không qua rail: stun shot đi dọc tangent line, thẳng vào đường.</li>
+<li>Qua một, hai hoặc ba rail: chọn lối mà đoạn cuối chạy dọc theo đường. Hai rail là lối hay gặp.</li>
+<li>Một rail ở cuối lối đi còn hãm cue ball lại (<a href="18-speed.html">18. Speed Control</a>, Bước 11).</li>
+<li>Trước khi đánh, chọn một điểm trên rail làm đích cho cue ball.</li>
+<li><strong>Ball in hand</strong> (được đặt cue ball ở bất cứ đâu) → đặt sao cho hướng 30° của cú rolling chạy vào đường.</li>
+</ul>
+<figure><img src="../img/vi/20-large-part.svg" alt="Draw cắt qua mũi hẹp của vùng (khoảng sai số nhỏ), hoặc follow qua hai rail vào phần rộng (khoảng sai số lớn)." loading="lazy"><figcaption>Hình: Draw cắt qua mũi hẹp của vùng (khoảng sai số nhỏ), hoặc follow qua hai rail vào phần rộng (khoảng sai số lớn).</figcaption></figure>
+
+<h2 id="phan-3-dung-rail">Phần 3. Dùng rail <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="buoc-9-phanh-khong-phai-cho-dau">Bước 9. Phanh, không phải chỗ đậu</h3>
+<ul>
+<li>Rail lấy đi khoảng một nửa tốc độ của cue ball → khoảng sai số về lực rộng gấp đôi (sheet 18, Bước 10 và 11).</li>
+<li>→ Đích nằm trước rail một đoạn: đừng cố lăn nhẹ cue ball tới đó. Đánh qua rail.</li>
+<li>Nhưng đừng để cue ball nằm sát rail: cú sau bạn khó điều khiển hơn.</li>
+<li>Và để nó ở chỗ bạn với tới được mà không phải rướn người.</li>
+</ul>
+<figure><img src="../img/vi/18-cushion-brake.svg" alt="Điểm đến gần rail: đi vào rail rồi ra lại thì khoảng tốc độ dùng được rộng gấp đôi." loading="lazy"><figcaption>Hình: Điểm đến gần rail: đi vào rail rồi ra lại thì khoảng tốc độ dùng được rộng gấp đôi.</figcaption></figure>
+
+<h3 id="buoc-10-goc-huong-vao-rail-tot-hon-goc-huong-ra-xa-rail">Bước 10. Góc hướng vào rail tốt hơn góc hướng ra xa rail</h3>
+<ul>
+<li>Object ball gần một rail, cùng một cut angle: cue ball có thể đi tiếp vào rail đó, hoặc rời xa nó, ngang qua bàn.</li>
+<li>Rời xa rail (ông gọi là <strong>back cut</strong>) → hướng đi chỉ nằm giữa hướng lăn chậm và hướng draw, một phần trong đó cần draw.</li>
+<li>Hướng vào rail → rail bẻ hướng cue ball: xuống xa dọc bàn, thẳng ngang bàn, hoặc ngược lên bàn.</li>
+<li>Rail còn hãm nó lại, nên giữ cue ball gần rail đó rất dễ, bằng lăn chậm hoặc stun chậm.</li>
+<li>Các hướng rộng nhất cần <strong>sidespin</strong> (xoáy ngang) → <a href="21-sidespin.html">21. Sidespin</a>. Cú stun ngang bàn thì không cần.</li>
+</ul>
+<figure><img src="../img/vi/20-into-rail.svg" alt="Cùng góc cut gần rail. Đi ra xa rail (back cut): chỉ giữa roll và draw. Đi vào rail: xuống xa, thẳng ngang, hoặc dốc lên." loading="lazy"><figcaption>Hình: Cùng góc cut gần rail. Đi ra xa rail (back cut): chỉ giữa roll và draw. Đi vào rail: xuống xa, thẳng ngang, hoặc dốc lên.</figcaption></figure>
+
+<h3 id="buoc-11-45-rule-loi-di-qua-giua-ban">Bước 11. 45° rule: lối đi qua giữa bàn</h3>
+<ul>
+<li>Cue ball đi vào rail ngắn ở khoảng 45° → sau hai rail nó đi tới, hoặc đi qua, giữa bàn.</li>
+<li>Cách thấy góc 45°: đường qua hai <strong>diamond</strong> (nút trên băng) cùng số trên hai rail của một góc bàn, ví dụ nút thứ hai với nút thứ hai.</li>
+<li>Vì sao nên đi lối đó: đường này không thể <strong>scratch</strong> (cue ball rơi lỗ), và từ giữa bàn thường nhìn thấy mọi bi.</li>
+<li>Cú nào cho 45°? Đặt các hướng mốc lên bàn. Tangent line vào rail ngắn ở 45° → stun.</li>
+</ul>
+<figure><img src="../img/vi/20-45-rule.svg" alt="Vào rail ngắn ở 45° → qua giữa bàn. Shallow hơn (góc nhỏ hơn so với băng) thì hụt giữa bàn, steep hơn (góc lớn hơn) thì lố." loading="lazy"><figcaption>Hình: Vào rail ngắn ở 45° → qua giữa bàn. Shallow hơn (góc nhỏ hơn so với băng) thì hụt giữa bàn, steep hơn (góc lớn hơn) thì lố.</figcaption></figure>
+
+<h3 id="buoc-12-di-qua-ben-nay-hay-ben-kia-giua-ban">Bước 12. Đi qua bên này hay bên kia giữa bàn</h3>
+<ul>
+<li>Vào rail ngắn <strong>shallow</strong> hơn 45° (góc nhỏ hơn so với băng) → cue ball đi hụt, không tới giữa bàn. <strong>Steep</strong> hơn (góc lớn hơn) → lố.</li>
+<li>Bắt đầu từ cú stun ở Bước 11: thêm chút draw → shallow hơn → hụt. Thêm chút follow → steep hơn → lố.</li>
+<li>→ Có bi nằm giữa bàn: vòng qua chúng ở phía bạn chọn.</li>
+<li>Giữa bàn quan trọng tới mức đó: ông dọn bi khỏi giữa bàn sớm trong một lượt đánh.</li>
+</ul>
+<h2 id="phan-4-scratch-bi-can-cluster">Phần 4. Scratch, bi cản, cluster <span class="lvl lvl-hoc-tiep">học tiếp</span></h2>
+<h3 id="buoc-13-scratch-chon-cach-tranh-ma-van-duoc-position">Bước 13. Scratch: chọn cách tránh mà vẫn được position</h3>
+<ul>
+<li>Cách kiểm tra ở sheet 19, Bước 10: một hướng mốc chỉ vào lỗ nghĩa là scratch với kiểu xoáy đó.</li>
+<li>Điều mới ở đây: có nhiều cú tránh được. Chọn cú cũng đưa cue ball về phía shape zone kế tiếp.</li>
+<li><strong>Cheat the pocket</strong> = ngắm object ball vào một bên miệng lỗ → đường đi của cue ball đổi hướng (<a href="14-pocket.html">14. Pocket</a>).</li>
+<li>Follow thẳng hoặc draw thẳng vào lỗ → cho cue ball dừng, hoặc cheat the pocket sang một trong hai bên.</li>
+<li>Draw gần lỗ: sai số ngắm bị nhân ba (sheet 19, Bước 12) → chạm dày hơn một chút hoặc tip (đầu cơ) thấp hơn một chút là có thể scratch.</li>
+</ul>
+<figure><img src="../img/vi/20-scratch-fix.svg" alt="Follow thẳng thì scratch; cheat the pocket thì cue ball quẹo vào rail." loading="lazy"><figcaption>Hình: Follow thẳng thì scratch; cheat the pocket thì cue ball quẹo vào rail.</figcaption></figure>
+
+<h3 id="buoc-14-bi-can">Bước 14. Bi cản</h3>
+<ul>
+<li><strong>Traffic</strong> = các bi cản đường, để lại cho cue ball ít chỗ để lọt qua.</li>
+<li>Kiểm tra giống như với scratch: đặt hướng mốc lên bàn và xem nó gặp gì.</li>
+<li>Cách vòng qua: một hướng mốc khác, một tweener, thêm lực để dời đường đi, cheat the pocket, một lối khác qua các rail.</li>
+<li>Đừng chạm vào bi khác khi không có lý do: sau đó chuyện gì xảy ra rất khó đoán.</li>
+<li>Tập nhiều lối tới cùng một chỗ. Trong trận, bi khác thường chắn mất lối đầu tiên.</li>
+</ul>
+<figure><img src="../img/vi/20-traffic.svg" alt="Đường stun đụng bi 5; đường lăn, lệch 30° so với đường ngắm, đi qua được." loading="lazy"><figcaption>Hình: Đường stun đụng bi 5; đường lăn, lệch 30° so với đường ngắm, đi qua được.</figcaption></figure>
+
+<h3 id="buoc-15-pha-cluster-ngam-cue-ball">Bước 15. Phá cluster: ngắm cue ball</h3>
+<ul>
+<li><strong>Cluster</strong> = cụm bi nằm sát nhau. <strong>Break-out shot</strong> = đưa một bi vào lỗ và cho cue ball đi tiếp vào cluster để mở nó ra.</li>
+<li>Ngắm nó như mọi position play: cluster nằm trên tangent line, trên hướng 30°, hay trên hướng draw?</li>
+<li>Giữa tangent line và 30° → chưa lăn hết. Giữa tangent line và hướng draw → ít draw hơn (ví dụ của ông: khoảng một nửa).</li>
+<li>Thêm lực thì đường đi dời một chút, có khi không đủ.</li>
+<li>Chọn chạm vào phía nào của bi trong cluster: nó quyết định cue ball đi đâu sau đó.</li>
+</ul>
+<figure><img src="../img/vi/20-cluster.svg" alt="Cluster nằm trên hướng 30°: cú lăn tự nhiên pocket bi 1 và phá cluster." loading="lazy"><figcaption>Hình: Cluster nằm trên hướng 30°: cú lăn tự nhiên pocket bi 1 và phá cluster.</figcaption></figure>
+
+<h3 id="buoc-16-pha-nhe-tay-va-co-bao-hiem">Bước 16. Phá nhẹ tay, và có bảo hiểm</h3>
+<ul>
+<li>Dùng lực nhỏ nhất mà vẫn cho kết quả kiểm soát được. Đánh quá mạnh thì bi có thể nằm chắn lỗ và chắn lẫn nhau.</li>
+<li><strong>Insurance ball</strong> = một bi dễ mà bạn để yên tới khi cần, ví dụ bi nằm ngay miệng lỗ.</li>
+<li>Phá khi insurance ball còn trên bàn → cluster bung ra kiểu gì bạn cũng còn một cú đánh.</li>
+<li>Ball in hand là lúc lý tưởng: đặt cue ball sao cho hướng 30° của cú rolling chỉ vào cluster.</li>
+<li>Khi nào nên phá, và khi nào một <strong>safety</strong> (cú phòng thủ) tốt hơn → <a href="28-strategy.html">28. Strategy</a>, <a href="29-safety.html">29. Safety Play</a>.</li>
+</ul>
+<h3 id="buoc-17-khi-khong-co-goc">Bước 17. Khi không có góc</h3>
+<ul>
+<li>Bị straight-in ở một bi mà bạn cần có góc: trở lại với stop, follow và draw (Bước 4).</li>
+<li>Cheat the pocket cho một góc nhỏ → cue ball đi sang ngang một chút.</li>
+<li>Dùng lực để ép là cách sửa rủi ro: đánh nhanh thì lỗ &quot;nhỏ lại&quot; và bi có thể nảy ra khỏi miệng lỗ.</li>
+<li>Thường thì nước an toàn là thứ ông gọi là &quot;take your medicine&quot; (chịu uống thuốc đắng): một cú lăn hoặc draw đơn giản, và một cú sau khó hơn.</li>
+</ul>
+<h3 id="buoc-18-sidespin-khi-nao-khong-dung">Bước 18. Sidespin: khi nào không dùng</h3>
+<ul>
+<li>Sidespin (còn gọi là english) không đổi hướng cue ball rời object ball (sheet 19, Bước 15).</li>
+<li>Nó đổi cách bi dội khỏi rail → thường thì bạn chỉ cần nó khi phải đổi góc dội.</li>
+<li>Cái giá: cue ball không còn đi đúng hướng cơ chỉ, nên phải chỉnh điểm ngắm → <a href="22-squirt.html">22. Squirt</a>.</li>
+<li>→ Dùng khi không cần thì nó chỉ thêm rủi ro. Ở một cú cut mỏng và dài, ông bỏ nó: không đáng rủi ro.</li>
+<li>Chỗ nó có ích: lăn tự nhiên cộng sidespin qua rail đáng tin hơn là ép bằng stun hoặc draw → <a href="21-sidespin.html">21. Sidespin</a>.</li>
+</ul>
+<h2 id="de-sau-chi-can-biet-la-co">Để sau (chỉ cần biết là có)</h2>
+<ul>
+<li><strong>Pocket hanger.</strong> Bi nằm ngay miệng lỗ. Hãy tới gần nó; chạm mỏng hơn hay dày hơn làm hướng và tốc độ của cue ball đổi nhiều. Lăn chậm, half-ball hit, đánh dọc theo rail thì cue ball đi theo đường chéo về phía lỗ giữa bên kia. → <a href="https://drdavepoolinfo.com/faq/cue-ball-control/hanger/" target="_blank" rel="noopener">pocket hangers</a>, <a href="https://youtu.be/QSltfCgKUtw" target="_blank" rel="noopener">video</a></li>
+<li><strong>Cross-table system.</strong> Lăn chậm, half-ball hit, đánh thẳng vào một bi nằm gần rail dài thì cue ball dời 4 diamond khi sang bên kia bàn; chạm 1/4 bi thì 3 diamond. → <a href="https://youtu.be/kTU-YqcO_Rg" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/bd_articles/2024/sept24.pdf" target="_blank" rel="noopener">bài viết</a></li>
+<li><strong>Thêm lối đi vào đường.</strong> Từ phía sau đường, qua ba hoặc bốn rail, và đi vào đường của các bi chắn khi đánh safety. → <a href="https://youtu.be/lLF2U10hEi0" target="_blank" rel="noopener">video</a></li>
+<li><strong>Shape cho bi cuối.</strong> Các lối tới bi quyết định ván từ mọi phía. → <a href="https://youtu.be/6XHsp9se3mI" target="_blank" rel="noopener">video</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/end-game-patterns/" target="_blank" rel="noopener">end-game patterns</a></li>
+<li><strong>Chơi shape cho lỗ nào.</strong> Lỗ góc trước lỗ giữa, phía dài trước phía ngắn, trừ khi phía kia mới là lối tự nhiên và dễ. → <a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">video</a></li>
+<li><strong>Rail cut shot.</strong> Đúng lượng draw và sidespin phía ngoài thì cue ball quay về dọc theo đường đánh. Với good-action draw, nó rời rail ở góc gấp đôi góc nó đi vào. → <a href="25-rail-cut.html">25. Rail Cut Shots</a>, <a href="https://youtu.be/B9Aaspp7sy8" target="_blank" rel="noopener">video</a></li>
+<li><strong>Stun arc.</strong> Nếu ghost ball (bi ma: chỗ cue ball nằm lúc chạm object ball) nằm trên cung tròn qua các lỗ và điểm spot, stun shot sẽ scratch. Hình học: góc vuông tại ghost ball đặt nó trên đường tròn có đường kính nối hai lỗ. → <a href="https://youtu.be/Th_6fHzWz4k" target="_blank" rel="noopener">danh mục scratch</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/scratch-avoid/" target="_blank" rel="noopener">cách tránh scratch</a></li>
+<li><strong>45° rule với sidespin phía ngoài.</strong> Xoáy tự sửa một đường hơi steep quá hoặc hơi shallow quá. → <a href="https://drdavepoolinfo.com/faq/cue-ball-control/45-degree-rule/" target="_blank" rel="noopener">45° rule</a></li>
+<li><strong>Clock system.</strong> Mỗi giờ của vị trí tip trên mặt đồng hồ dời cue ball khoảng một diamond trên rail thứ hai. → <a href="21-sidespin.html">21. Sidespin</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/clock-system/" target="_blank" rel="noopener">clock system</a></li>
+<li><strong>Kiss-back shot.</strong> Cue ball bật ngược lại từ một bi nằm sát rail. Với stun shot nhẹ, nó bật về ở góc tổng cộng 3 × cut angle. → <a href="https://drdavepoolinfo.com/faq/cue-ball-control/kiss-back/" target="_blank" rel="noopener">kiss-back</a>, <a href="https://youtu.be/do3dxgiqqaE" target="_blank" rel="noopener">video</a></li>
+<li><strong>Mẹo cho cú gần straight-in.</strong> Sidespin, chạm rail trước, cho cue ball nhảy lên rail. → <a href="https://drdavepoolinfo.com/faq/cue-ball-control/straight/" target="_blank" rel="noopener">straight shot cue ball control</a></li>
+<li><strong>Chạm rất dày và rất mỏng; một hệ thống cho mọi cut.</strong> → <a href="19-30-90-rules.html">19. 30° and 90° Rules</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/where-cb-goes/" target="_blank" rel="noopener">cue ball đi đâu</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/back-of-the-ball-aiming/" target="_blank" rel="noopener">back-of-the-ball aiming</a></li>
+<li><strong>Đánh bi nào tiếp theo.</strong> Nghĩ trước ba bi, key ball, nhóm bi, xử lý chỗ khó trước. → <a href="28-strategy.html">28. Strategy</a></li>
+<li><strong>Lỗ bị chắn.</strong> → <a href="14-pocket.html">14. Pocket</a>, <a href="https://youtu.be/frpCZ1YFzP4" target="_blank" rel="noopener">video</a></li>
+<li><strong>Các pattern hai rail và các lượt dọn bàn mẫu.</strong> → <a href="https://drdavepoolinfo.com/bd_articles/2018/feb18.pdf" target="_blank" rel="noopener">two-rail position plays</a>, <a href="https://youtu.be/k0MLqZWPjVM" target="_blank" rel="noopener">Smart runout pool, phần 1</a>, <a href="https://youtu.be/p7jzfMagRIo" target="_blank" rel="noopener">phần 2</a>, <a href="https://youtu.be/UUuMRvJ0yGQ" target="_blank" rel="noopener">phần 3</a></li>
+</ul>
+<h2 id="thu-o-ban">Thử ở bàn</h2>
+<ul>
+<li><strong>Target pool.</strong> Đưa bi vào lỗ góc và cho cue ball dừng trên từng đích trong năm đích bằng giấy, mỗi đích bốn lần thử. Sau đó thử một lối thứ hai tới cùng đích ấy. (<a href="https://youtu.be/0NQmuVuTD8I" target="_blank" rel="noopener">video</a>, <a href="https://billiarduniversity.org/documents/BU_Exam-I_Fundamentals.pdf" target="_blank" rel="noopener">đề thi</a>, <a href="https://billiarduniversity.org/documents/BU_Rectangular_Target.pdf" target="_blank" rel="noopener">mẫu đích</a>)</li>
+<li><strong>Quanh mặt đồng hồ.</strong> Hai bi: bi cuối, và một bi trước nó. Đặt cue ball ở từng hướng giờ đồng hồ quanh bi thứ nhất và tìm lối tốt nhất đi vào đường của bi cuối. (<a href="https://youtu.be/6XHsp9se3mI" target="_blank" rel="noopener">video</a>)</li>
+<li><strong>Đánh lại cú shape bị hỏng.</strong> Dọn một thế bi cho sẵn. Mỗi lần shape xấu, bày lại đúng cú đó và lặp lại tới khi bạn biết vì sao. (<a href="https://billiarduniversity.org/documents/BU_Exam-V_Placement_Pool_Challenge.pdf" target="_blank" rel="noopener">các thế bi</a>, <a href="https://billiarduniversity.org/testing/exams/" target="_blank" rel="noopener">cách dùng</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/drills/" target="_blank" rel="noopener">thêm bài tập</a>)</li>
+</ul>
+<h2 id="tu-kiem-tra">Tự kiểm tra</h2>
+<ol>
+<li>Có hai đường tới cùng một shape zone: một đường ngắn cắt thẳng ngang đường của cú sau, và một đường dài hơn, qua một rail, chạy dọc theo đường đó. Vì sao ông chọn đường dài hơn?</li>
+<li>Ball in hand, còn hai bi. Bạn có thể đặt cue ball straight-in vào bi thứ nhất. Khi nào làm vậy là đúng, khi nào là sai?</li>
+<li>Tangent line của bạn chỉ vào rail ngắn ở khoảng 45°, nhưng có hai bi nằm giữa bàn. Hai thay đổi nhỏ nào đưa cue ball vòng qua chúng, và mỗi cái qua phía nào?</li>
+</ol>
+<details class="answers"><summary>Đáp án</summary>
+<ol>
+<li>Đi dọc theo đường thì đường đi nằm trong vùng suốt một quãng dài, nên lực mạnh nhẹ khác nhau nhiều vẫn để lại cú đánh (Bước 7). Rail còn lấy đi khoảng một nửa tốc độ, tức khoảng sai số gấp đôi (Bước 9). Cái lợi đó lớn hơn cái hại của đường đi dài ở Bước 3.</li>
+<li>Đúng nếu một cú stop, follow thẳng hoặc draw thẳng đã kết thúc trong vùng của bi cuối. Còn lại là sai: straight-in chỉ cho ba lựa chọn trên một đường (Bước 4). Hãy để lại một góc ở đúng phía (Bước 5), đặt sao cho hướng 30° của cú rolling chạy vào đường (Bước 8).</li>
+<li>Thêm chút draw → shallow hơn 45° → hụt, không tới giữa bàn. Thêm chút follow → steep hơn → lố, vượt quá giữa bàn (Bước 12).</li>
+</ol>
+</details>
+<section class="sources"><h2 id="nguon">Nguồn</h2>
+<ul>
+<li>Phần 1: <a href="https://drdavepoolinfo.com/tutorial/cue-ball-control/" target="_blank" rel="noopener">cue ball control tutorial</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/lines/" target="_blank" rel="noopener">reference lines</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/tweener/" target="_blank" rel="noopener">tweener shots</a>, <a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">Top 10 pattern play principles</a>, <a href="https://youtu.be/92Mx7jmef6I" target="_blank" rel="noopener">Top 10 strategy errors</a>, <a href="https://youtu.be/fhy-77D_uds" target="_blank" rel="noopener">Playing for exact position</a>, <a href="https://drdavepoolinfo.com/glossary/" target="_blank" rel="noopener">glossary</a></li>
+<li>Phần 2: <a href="https://drdavepoolinfo.com/faq/cue-ball-control/leaving-an-angle/" target="_blank" rel="noopener">leaving an angle</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/coming-into-the-line/" target="_blank" rel="noopener">coming into the line</a>, <a href="https://youtu.be/lLF2U10hEi0" target="_blank" rel="noopener">Coming into the line of a shot</a>, <a href="https://youtu.be/valaQdHSgYM" target="_blank" rel="noopener">Leaving an angle and coming into the line</a>, <a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">Top 10 pattern play principles</a>, <a href="https://youtu.be/92Mx7jmef6I" target="_blank" rel="noopener">Top 10 strategy errors</a>, <a href="https://youtu.be/k0MLqZWPjVM" target="_blank" rel="noopener">Smart runout pool, phần 1</a>, <a href="https://youtu.be/p7jzfMagRIo" target="_blank" rel="noopener">phần 2</a>, <a href="https://drdavepoolinfo.com/resource_files/position_play_principles.pdf" target="_blank" rel="noopener">tờ position play principles</a></li>
+<li>Phần 3: <a href="https://drdavepoolinfo.com/faq/cue-ball-control/using-the-rails/" target="_blank" rel="noopener">using the rails</a>, <a href="https://youtu.be/FlQoXanbYFs" target="_blank" rel="noopener">Using the rail for more position options</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/45-degree-rule/" target="_blank" rel="noopener">45° rule</a>, <a href="https://youtu.be/9OD5TsWrByI" target="_blank" rel="noopener">video 45° rule</a>, <a href="https://drdavepoolinfo.com/bd_articles/2010/march10.pdf" target="_blank" rel="noopener">English and position control</a>, <a href="https://youtu.be/B9Aaspp7sy8" target="_blank" rel="noopener">Top 10 shots amateurs play wrong</a>, <a href="https://youtu.be/DMlQGu_pRNU" target="_blank" rel="noopener">Top 10 pattern play principles</a></li>
+<li>Phần 4: <a href="https://drdavepoolinfo.com/faq/cue-ball-control/scratch-avoid/" target="_blank" rel="noopener">how to avoid a scratch</a>, <a href="https://youtu.be/Th_6fHzWz4k" target="_blank" rel="noopener">danh mục scratch</a>, <a href="https://drdavepoolinfo.com/faq/cue-ball-control/clusters/" target="_blank" rel="noopener">cluster break-outs</a>, <a href="https://youtu.be/Y1Ovk0Mi6ik" target="_blank" rel="noopener">Breaking out clusters with the 30° and 90° rules</a>, <a href="https://youtu.be/jgHc5AE1fGo" target="_blank" rel="noopener">cue ball path control examples</a>, <a href="https://youtu.be/B9Aaspp7sy8" target="_blank" rel="noopener">Top 10 shots amateurs play wrong</a>, <a href="https://youtu.be/92Mx7jmef6I" target="_blank" rel="noopener">Top 10 strategy errors</a>, <a href="https://youtu.be/fPQEBxbByD4" target="_blank" rel="noopener">Cue ball control: everything you need to know</a>, <a href="https://youtu.be/PajpsoPEnjA" target="_blank" rel="noopener">Top 10 reasons for missing</a>, <a href="https://youtu.be/6-vNQwD5WDw" target="_blank" rel="noopener">Sidespin: everything you need to know</a>, <a href="https://youtu.be/p7jzfMagRIo" target="_blank" rel="noopener">Smart runout pool, phần 2</a>, <a href="https://youtu.be/UUuMRvJ0yGQ" target="_blank" rel="noopener">phần 3</a></li>
+<li>Hình: bốn dòng đánh dấu hình mô tả chính các hình của ông trong thư mục <code>images</code> của thư viện (position_leave_angle, position_come_into_line, position_enter_large_part_of_shape_zone, 45-degree_rule). Vị trí bi tính bằng diamond là ước lượng bằng mắt từ các hình đó.</li>
+<li>Mô hình đơn giản của người viết: &quot;kế hoạch = đường đi cộng lực đánh&quot; (Bước 2); &quot;chỉ một đoạn ngắn của đường đi nằm trong vùng&quot; như lý do cho khoảng sai số nhỏ của ông (Bước 7); &quot;chạm mỏng lấy đi rất ít tốc độ&quot; như lý do góc lớn thì khó giữ bi (Bước 5, từ sheet 18, Bước 7); &quot;phanh, không phải chỗ đậu&quot; (Bước 9); định nghĩa line of a shot (Bước 6) được viết theo các hình của ông. Nhận xét hình học về stun arc ở mục Để sau là của người viết, suy từ 90° rule của ông.</li>
+</ul>
+</section>
+<nav class="pager"><a class="prev" href="19-30-90-rules.html"><span>← Trước</span>19. 30° and 90° rules</a><a class="next" href="21-sidespin.html"><span>Tiếp →</span>21. Sidespin</a></nav></main></div>
+<script>window.NO_RESULTS="Không tìm thấy.";</script><script src="../assets/site.js"></script></body></html>
